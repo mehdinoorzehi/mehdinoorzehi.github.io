@@ -8,7 +8,8 @@
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
   image.alt=photos[index].firstElementChild.alt;
-  image.src=photos[index].href;
+  const photo=photos[index].firstElementChild;
+  image.src=photo.naturalWidth ? photo.src : photos[index].href;
   viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
  }
  photos.forEach((a,n)=>a.onclick=e=>{

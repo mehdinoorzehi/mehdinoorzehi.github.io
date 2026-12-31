@@ -59,6 +59,8 @@ for en in (0,1):
   out.parent.mkdir(exist_ok=True,parents=True)
   if 'class="gallery"' in body:
    body+=f'''<dialog aria-label="{t('نمایش تصاویر','Image viewer')}"><div class="row" dir="ltr"><button aria-label="{t('قبلی','Previous')}">←</button><output aria-live="polite"></output><button aria-label="{t('بعدی','Next')}">→</button><button aria-label="{t('بستن','Close')}">×</button></div></dialog><script>{Path('_portfolio/gallery.js').read_text()}</script>'''
+  if '<img' in body and '/assets/' in body:
+   body+='<script>'+Path('_portfolio/recovery.js').read_text()+'</script>'
   out.write_text(f'''<!doctype html>
 <html lang="{lang}" dir="{t('rtl','ltr')}"><head>
 <meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">

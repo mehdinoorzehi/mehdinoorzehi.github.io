@@ -122,7 +122,8 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
   image.alt=photos[index].firstElementChild.alt;
-  image.src=photos[index].href;
+  const photo=photos[index].firstElementChild;
+  image.src=photo.naturalWidth ? photo.src : photos[index].href;
   viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
  }
  photos.forEach((a,n)=>a.onclick=e=>{
@@ -139,6 +140,38 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+})();
+</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+(() => {
+ if (!('IntersectionObserver' in window)) return;
+ const backup='https://mehdinoorzehi.github.io';
+ const observer=new IntersectionObserver(entries=>{
+  for(const {target:img,isIntersecting} of entries){
+   if(!isIntersecting) continue;
+   observer.unobserve(img);
+   if(img.naturalWidth) continue;
+   const original=img.src;
+   let timer;
+   function clear(){
+    clearTimeout(timer);
+    img.removeEventListener('error',retry);
+    img.removeEventListener('load',clear);
+   }
+   function retry(){
+    clear();
+    if(img.src===original&&!img.naturalWidth) img.src=backup+new URL(original).pathname;
+   }
+   if(img.complete) retry();
+   else{
+    img.addEventListener('error',retry);
+    img.addEventListener('load',clear);
+    timer=setTimeout(retry,4500);
+   }
+  }
+ });
+ for(const img of document.images){
+  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+ }
 })();
 </script></main>
 <footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
