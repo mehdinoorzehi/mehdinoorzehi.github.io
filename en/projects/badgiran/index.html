@@ -4,8 +4,82 @@
 <title>Badgiran | A local travel guide for hotel guests | Mehdi Noorzehi</title><meta name="description" content="Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans.">
 <link rel="canonical" href="https://mehdinoorzehi.ir/en/projects/badgiran/"><link rel="alternate" hreflang="fa" href="https://mehdinoorzehi.ir/projects/badgiran/"><link rel="alternate" hreflang="en" href="https://mehdinoorzehi.ir/en/projects/badgiran/"><link rel="alternate" hreflang="x-default" href="https://mehdinoorzehi.ir/projects/badgiran/">
 <meta property="og:title" content="Badgiran | A local travel guide for hotel guests | Mehdi Noorzehi"><meta property="og:description" content="Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans."><meta property="og:url" content="https://mehdinoorzehi.ir/en/projects/badgiran/"><meta property="og:image" content="https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://mehdinoorzehi.ir/assets/work/main.fbe783f183.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/badgiran/", "name": "Badgiran | A local travel guide for hotel guests | Mehdi Noorzehi", "description": "Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans.", "image": "https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
+<style>@font-face{font-family:V;src:url(https://mehdinoorzehi.ir/assets/work/vazir.v1.woff2) format("woff2");font-display:swap;font-weight:100 900;unicode-range:U+0600-06FF,U+200C-200F}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,91%);font:17px/1.95 V,Arial,sans-serif;color:#14253b;background:#f8f9fc}
+a{color:inherit;text-decoration:none}
+a:hover,nav a[aria-current]{color:#2353df}
+header,nav,.row,footer,.tags{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header,footer{padding:24px 0;border-bottom:1px solid #dce1eb;font-size:15px}
+.logo{font:bold 24px Arial;letter-spacing:-1px}
+em,.logo span,small,.more{color:#254ee2;font-style:normal}
+.lang,.tags span{padding:3px 14px;border-radius:30px;border:1px solid #cbd3e2;font-size:14px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;padding:66px 0 84px}
+.photo{position:relative;isolation:isolate;margin:0 18px}
+.photo:before{content:"";position:absolute;inset:0;background:#2455eb;transform:rotate(-6deg);z-index:-1;border-radius:46% 46% 26px 26px}
+.photo img{width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;display:block;border-radius:46% 46% 26px 26px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(38px,5.2vw,73px);line-height:1.38;letter-spacing:-.045em;margin:10px 0 16px}
+h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.035em}
+h3{font-size:24px}
+p{color:#495b73;max-width:740px;margin:12px 0 20px}
+small{font-weight:700;letter-spacing:.03em}
+.btn{display:inline-block;background:#244ddd;color:white!important;padding:11px 24px;border-radius:13px;margin:8px 0;margin-inline-end:12px}
+.btn:hover{background:#1639ae}
+.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px;margin-top:28px}
+.card{display:block;background:white;border-radius:24px;overflow:hidden;border:1px solid #e2e7f0;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card section{padding:18px 24px 22px}
+.card p{font-size:16px;margin:3px 0 12px}
+.media{background:#e7ecf6;display:flex;justify-content:center;gap:3%;aspect-ratio:1.76;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;min-width:0}
+.phones{padding:4% 0;background:linear-gradient(120deg,#dbe1fc,#f5e8d6)}
+.phones img{width:25%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 9px #0a214530)}
+.intro{padding:62px 0 28px}
+.tags{justify-content:flex-start;flex-wrap:wrap;gap:8px}
+.gallery a{background:#e5eaf3;display:grid;place-items:center;border-radius:18px;overflow:hidden}
+.gallery img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain}
+.gallery .wide{grid-column:1/-1}
+.gallery .vertical{padding:18px}
+article{margin:48px auto;max-width:800px}
+article p{font-size:19px}
+footer{margin-top:70px;padding:36px 0;border-top:1px solid #dce1eb;flex-wrap:wrap}
+@media(max-width:760px){header{flex-wrap:wrap;gap:12px;padding:14px 0}nav{order:3;width:100%;gap:6px}.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:28px;padding:36px 0 55px}.photo{grid-row:1;width:50%;margin:auto}.row{gap:8px}.more{font-size:14px}.intro{padding:35px 0 15px}.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}}
+.pages{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px auto}
+.pages a{border:1px solid #ccd6e5;padding:6px 16px;border-radius:12px}
+.pages a[aria-current]{background:#244ddd;color:white}
+.gallery a{align-self:start}
+.gallery .wide img{max-height:none}
+.gallery .vertical img{width:auto;max-width:100%}
+.card .media:not(.phones) img{object-position:top}
+.card .media{aspect-ratio:1.6}
+@media(min-width:761px){.grid .card{content-visibility:auto;contain-intrinsic-size:auto 525px}}
+@media(max-width:760px){.gallery .vertical img{width:100%;height:auto}.intro{padding-bottom:20px}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/badgiran/", "name": "Badgiran | A local travel guide for hotel guests | Mehdi Noorzehi", "description": "Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans.", "image": "https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
 <body><header><a class="logo" dir="ltr" href="/en/">Mehdi<span>.dev</span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" >Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/badgiran/">فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Badgiran</a><h1>Badgiran</h1><h2>A local travel guide for hotel guests</h2><p>Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp"><img src="https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp" width="1340" height="668" alt="Badgiran — A local travel guide for hotel guests · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran.1.v1.webp"><img src="https://mehdinoorzehi.ir/assets/work/badgiran.1.v1.webp" width="1440" height="718" alt="Badgiran — A local travel guide for hotel guests · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran.2.v2.webp"><img src="https://mehdinoorzehi.ir/assets/work/badgiran.2.v2.webp" width="1340" height="668" alt="Badgiran — A local travel guide for hotel guests · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/tainer/">Next project · Farm Tainer ↗</a></article></main>
+<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Badgiran</a><h1>Badgiran</h1><h2>A local travel guide for hotel guests</h2><p>Guests start at their hotel page and browse nearby sights and tours. Each destination has a photo preview and a dedicated page where visitors can explore the stop before making plans.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran.0.v2.webp" width="1340" height="668" alt="Badgiran — A local travel guide for hotel guests · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran.1.v1.webp" width="1440" height="718" alt="Badgiran — A local travel guide for hotel guests · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran.2.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran.2.v2.webp" width="1340" height="668" alt="Badgiran — A local travel guide for hotel guests · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/tainer/">Next project · Farm Tainer ↗</a></article></main>
 <footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
-<script defer src="https://mehdinoorzehi.ir/assets/js/metrics.0e0aed62c5d8.js"></script></body></html>
+<script>// Send timings only, once per visit. No cookies or visitor IDs.
+(() => {
+  if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;
+  const metrics = new URLSearchParams({site: location.hostname.endsWith('.ir') ? 'ir' : 'gh'});
+  if (window.PerformanceObserver?.supportedEntryTypes.includes('largest-contentful-paint')) {
+    new PerformanceObserver(list => {
+      for (const entry of list.getEntries()) metrics.set('lcp', Math.round(entry.startTime));
+    }).observe({type: 'largest-contentful-paint', buffered: true});
+  }
+  function report() {
+    if (!document.hidden) return;
+    document.removeEventListener('visibilitychange', report);
+    const nav = performance.getEntriesByType('navigation')[0];
+    if (!nav) return;
+    metrics.set('ttfb', Math.round(nav.responseStart));
+    metrics.set('load', Math.round(nav.loadEventEnd));
+    fetch('https://mehdinoorzehi.ir/metrics?' + metrics, {
+      method: 'POST', keepalive: true, credentials: 'omit', mode: 'no-cors',
+      referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(4000)
+    }).catch(() => {});
+  }
+  document.addEventListener('visibilitychange', report);
+})();
+</script></body></html>

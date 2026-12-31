@@ -1,18 +1,34 @@
 from pathlib import Path
 from html import escape
-import json,hashlib
+import json,hashlib,base64,io
+from functools import lru_cache
 from PIL import Image
 base='https://mehdinoorzehi.ir'
 assets=Path('assets/work')
-css=Path('_portfolio/main.css').read_bytes()
-style=assets/('main.'+hashlib.sha256(css).hexdigest()[:10]+'.css')
-style.write_bytes(css)
+css=Path('_portfolio/main.css').read_text().replace('url(vazir.v1.woff2)',f'url({base}/assets/work/vazir.v1.woff2)')
+metrics=Path('assets/js/metrics.0e0aed62c5d8.js').read_text()
+thumbs=Path('assets/thumbs')
+thumbs.mkdir(exist_ok=True)
+@lru_cache(None)
+def preview(path,width,inline):
+ with Image.open(path) as im:
+  im.thumbnail((width, width*2))
+  buf=io.BytesIO()
+  im.save(buf,'WEBP',quality=73)
+  data=buf.getvalue()
+ if inline:
+  return 'data:image/webp;base64,'+base64.b64encode(data).decode()
+ dest=thumbs/(hashlib.sha256(data).hexdigest()[:16]+'.webp')
+ dest.write_bytes(data)
+ return '/'+str(dest)
 work=[s.split('|') for s in Path('_portfolio/work.txt').read_text().splitlines()]
 urls=[]
 profile='assets/img/profile.fb919b215f04.webp'
-def image(path,alt,lazy=True):
+def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
- return f'<img src="/{path}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
+ if path==profile:src=preview(path,410,True)
+ src=src or "/"+str(path)
+ return f'<img decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
 for en in (0,1):
  def t(f,e):return (f,e)[en]
  lang=t('fa','en')
@@ -41,11 +57,12 @@ for en in (0,1):
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}/{photo}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/{style}"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
+<style>{css}</style><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
 <body><header><a class="logo" dir="ltr" href="{root}">Mehdi<span>.dev</span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{t('English','فارسی')}</a></header>
 <main>{body}</main>
 <footer><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
-<script defer src="/assets/js/metrics.0e0aed62c5d8.js"></script></body></html>''')
+<script>{metrics}</script></body></html>''')
+ per_page=8
  cards=[]
  for i,row in enumerate(work):
   key,fa,eng,tech,short,long,detail,text=row
@@ -54,23 +71,46 @@ for en in (0,1):
   desc=t(detail,text)
   paths=sorted(assets.glob(key+'.*.webp'))
   portrait=Image.open(paths[0]).height>Image.open(paths[0]).width
-  cover=''.join(image(x,label+' — '+sub,i>1) for x in paths[:3 if portrait else 1])
+  archive=tech=='archive'
+  if archive:tech=t('تصاویر آرشیوی','Archived screens')
+  # Lightweight card previews. The original screenshots stay on detail pages.
+  cover=''.join(image(x,label+' — '+sub,True,preview(x,180 if portrait else 560,False)) for x in paths[:3 if portrait else 1])
   slug='projects/'+key+'/'
+  back='projects/'+(f'page/{i//per_page+1}/' if i>=per_page else '')
   cards.append(f'<a class="card" href="{root}{slug}"><div class="media {"phones" if portrait else ""}">{cover}</div><section><div class="row"><h3>{label}</h3><em>↗</em></div><p>{sub}</p><small dir="ltr">{tech.replace(",", " · ")}</small></section></a>')
+  note=''
+  if key in ('behyar','behyar-doctor','behyar-admin','behyar-technician','behyar-equipment','badgiran-admin','admin-panel','kama-workspace','sekanik-admin','merinos-admin','kariminia-admin','shahryar-support','yazd60-admin','mining','shahryar-operator'):
+   note='<small>'+t('نمایش آزمایشی با داده‌های ساختگی','Demo screens with sample data')+'</small>'
   tags=''.join(f'<span>{x}</span>' for x in tech.split(','))
   gallery=''
   for n,x in enumerate(paths):
    w,h=Image.open(x).size
    cls='vertical' if h>w else 'wide' if n==0 else ''
-   gallery+=f'<a class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),n>0)+'</a>'
+   placeholder=f' style="background:center/contain no-repeat url({preview(x,240,True)})"' if n==0 and h<=w else ''
+   gallery+=f'<a{placeholder} class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),True)+'</a>'
   nxt=work[(i+1)%len(work)]
-  page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}projects/">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2><div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
- def grid(n):return '<div class="grid">'+''.join(cards[:n])+'</div>'
+  page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}{back}">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('منبع تصاویر','Image source') if archive else t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2>{note}<div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
+ def grid(n,start=0):return '<div class="grid">'+''.join(cards[start:start+n])+'</div>'
  cta=f'<a class="btn" href="{root}contact/">{t("گفت‌وگو درباره پروژه","Discuss a project")} ↗</a>'
  allwork=t('همهٔ پروژه‌ها','All projects')
  page('',name+' | '+role,bio,f'''<div class="hero"><div><small dir="ltr">FLUTTER ・ WEB ・ MOBILE</small><h1>{name}</h1><h2>{role}</h2><p>{bio}</p><a class="btn" href="{root}projects/">{t('مشاهده نمونه‌کارها','Explore my work')} ↗</a> <a href="{root}about/">{about}</a></div><div class="photo">{image(profile,name,False)}</div></div><div class="row"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more" href="{root}projects/">{allwork} ↗</a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
- lead=t('از حمل‌ونقل شهری و کشاورزی هوشمند تا گردشگری و امنیت خانه. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','From urban mobility and smart farming to tourism and home security. Open a project for screenshots and technical details.')
- page('projects/',allwork+' | '+name,lead,f'<div class="intro"><h1>{allwork}</h1><p>{lead}</p></div>'+grid(len(cards)),kind='CollectionPage')
+ lead=t('از بهیار و پنل‌های مدیریتی تا حمل‌ونقل شهری، کشاورزی و فروشگاه‌های آنلاین. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','Explore healthcare, business dashboards, urban mobility, farming and online stores. Open a project for screenshots and technical details.')
+ catalog=['projects/'+(f'page/{n+1}/' if n else '') for n in range((len(cards)+per_page-1)//per_page)]
+ for n,route in enumerate(catalog):
+  pager='<nav class="pages" aria-label="'+t('صفحات پروژه‌ها','Project pages')+'">'
+  for j,target in enumerate(catalog):
+   current=' aria-current="page"' if j==n else ''
+   pager+=f'<a href="{root}{target}"{current}>{j+1}</a>'
+  pager+='</nav>'
+  start=n*per_page
+  heading=allwork+(' · '+t('صفحه ','Page ')+str(n+1) if n else '')
+  summary=t('نمونه‌کارهای این صفحه','On this page')+' — '+', '.join(item[1+en] for item in work[start:start+per_page])
+  listing=grid(per_page,start)
+  # Inline just the first small preview on catalog pages.
+  first=sorted(assets.glob(work[start][0]+'.*.webp'))[0]
+  w,h=Image.open(first).size
+  listing=listing.replace(preview(first,180 if h>w else 560,False),preview(first,180 if h>w else 460,True),1)
+  page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+pager+listing+pager,kind='CollectionPage')
  page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div><div class="photo">{image(profile,name,False)}</div></div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
  msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
  page('contact/',contact+' | '+name,msg,f'''<article><small>{name}</small><h1>{t('از پروژه‌تان بگویید','Tell me about your project')}</h1><p>{msg}</p><a class="btn" href="https://t.me/mehdinoorzehi">Telegram ↗</a><a class="btn" href="https://www.linkedin.com/in/mehdi-noorzehi-b90419281/">LinkedIn ↗</a><p><a href="https://cvbuilder.me/Resume/en/42879b9f-c877-4532-ac4d-8799b276d8b8?template=Template20">{t('مشاهده رزومه','View résumé')} ↗</a></p></article>''',kind='ContactPage')
