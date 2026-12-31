@@ -132,3 +132,9 @@ main:focus{outline:none}
 .section-head{flex-direction:column;align-items:stretch;text-align:center}.section-head .more{width:100%;font-size:20px}
 }
 @media(max-width:370px){.ventures a{padding:8px 5px;font-size:12px;gap:4px}}
+.gallery figure{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.gallery figure a{border:0;border-radius:0}
+.gallery figure img{aspect-ratio:3/2;object-fit:cover;object-position:50% 22%;background-size:cover}
+.gallery figure:nth-child(n+3) img{aspect-ratio:4/5}
+.gallery figcaption{padding:14px 22px 20px}
+.stats,footer{flex-wrap:wrap}

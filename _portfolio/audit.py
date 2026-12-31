@@ -50,7 +50,7 @@ def audit(url):
         src=re.search('src="([^"]+)"',img)[1]
         if not src.startswith('data:'):
             assert Path('.'+src.removeprefix('https://mehdinoorzehi.github.io')).is_file(),src
-    links=set(base+h for h in re.findall('<a [^>]*href="(/[^"]*)"',html))
+    links=set(base+h for h in re.findall('<a [^>]*href="(/[^"]*)"',html) if not h.startswith("/assets/"))
     assert links.issubset(urls),url
     return [url,lang,title,desc,h1,schema['@type'],len(links)],links
 
@@ -69,3 +69,17 @@ assert found==set(urls),set(urls)-found
 writer=csv.writer(sys.stdout)
 writer.writerow(['URL','Language','Title','Description','H1','Schema','Internal links'])
 writer.writerows(rows)
+
+gallery_map = ElementTree.parse('image-sitemap.xml').getroot()
+assert {item.find('{*}loc').text for item in gallery_map} == {base+'/photos/',base+'/en/photos/'}
+if live:
+    verify(base+'/image-sitemap.xml',Path('image-sitemap.xml'))
+for item in gallery_map:
+    images = item.findall('{*}image/{*}loc')
+    assert len({entry.text for entry in images})==4
+    gallery = (Path('.'+item.find('{*}loc').text.removeprefix(base))/'index.html').read_text()
+    for entry in images:
+        file = entry.text.removeprefix(base)
+        assert file in gallery and Path('.'+file).is_file()
+        if live:
+            verify(entry.text,Path('.'+file))

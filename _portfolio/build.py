@@ -24,10 +24,11 @@ def preview(path,width,inline,quality=73):
  return '/'+str(dest)
 work=[s.split('|') for s in Path('_portfolio/work.txt').read_text().splitlines()]
 urls=[]
-profile='assets/img/profile.fb919b215f04.webp'
+portraits=['assets/portraits/mehdi-noorzehi-'+key+'.v1.webp' for key in ('office','courtyard','formal','arch')]
+profile=portraits[2]
 def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
- if path==profile:src=preview(path,250,True,60)
+ if path==profile and not src:src=preview(path,250,True,60)
  src=src or "/"+str(path)
  bg=f' style="background-image:url({preview(path,32,True,30)})"' if src.startswith('/') else ''
  return f'<img{bg} decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
@@ -58,6 +59,9 @@ for en in (0,1):
    for org,site in [(t('کاما','Kama'),'https://kamateam.ir/'),(t('سکانیک','Sekanik'),'https://sekanik.ir/')]
   ]})
   data={'@context':'https://schema.org','@type':kind,'url':url,'name':title,'description':desc,'image':base+'/'+str(photo),'inLanguage':lang,'author':person}
+  if kind=='ImageGallery':
+   data['about']=person
+   data['hasPart']=[{'@type':'ImageObject','contentUrl':base+'/'+file,'caption':caption,'about':{'@id':base+'/#mehdi'}} for file,caption in zip(portraits,captions)]
   if kind=='ProfilePage':data['mainEntity']=person
   out=Path((root+path).lstrip('/'))/'index.html'
   out.parent.mkdir(exist_ok=True,parents=True)
@@ -65,14 +69,14 @@ for en in (0,1):
    body+=f'''<dialog aria-label="{t('نمایش تصاویر','Image viewer')}"><div class="row" dir="ltr"><button aria-label="{t('قبلی','Previous')}">←</button><output aria-live="polite"></output><button aria-label="{t('بعدی','Next')}">→</button><button aria-label="{t('بستن','Close')}">×</button></div></dialog>'''
   out.write_text(f'''<!doctype html>
 <html lang="{lang}" dir="{t('rtl','ltr')}"><head>
-<meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="robots" content="max-image-preview:large"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}/{photo}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>{css}</style><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
 <body><header><a class="logo" dir="ltr" href="{root}">{mark}<span>MEHDI <b>NOORZEHI</b></span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{globe}{t('English','فارسی')}</a></header>
 <main>{body}</main>
-<footer><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
+<footer><a href="{root}photos/">{t("گالری تصاویر","Photos")}</a><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
 <script>{''.join(Path('_portfolio/'+n+'.js').read_text() for n in ('gallery','search','recovery','navigation'))}</script>
 <script>{metrics}</script></body></html>''')
  per_page=8
@@ -111,6 +115,18 @@ for en in (0,1):
  def grid(n,start=0):return '<div class="grid">'+''.join(cards[start:start+n])+'</div>'
  cta=f'<a class="btn" href="{root}contact/">{t("گفت‌وگو درباره پروژه","Discuss a project")} ↗</a>'
  allwork=t('همهٔ پروژه‌ها','All projects')
+ captions=[
+  t('مهدی نورزهی با کت خاکستری در قاب دفتر کار','Mehdi Noorzehi in a grey suit against a studio backdrop'),
+  t('مهدی نورزهی با عینک آفتابی در حیاطی با طاق‌های سفید','Mehdi Noorzehi in sunglasses against white courtyard arches'),
+  t('پرترهٔ رسمی مهدی نورزهی، توسعه‌دهنده نرم‌افزار','Formal portrait of software developer Mehdi Noorzehi'),
+  t('مهدی نورزهی در حال قدم زدن زیر طاق آجری','Mehdi Noorzehi walking under a brick arch')]
+ photos=''
+ for i,(file,caption) in enumerate(zip(portraits,captions)):
+  mode=t('بازطراحی با هوش مصنوعی','AI-assisted edit') if i<2 else t('عکس ارسالی','Original portrait')
+  photos+=f'<figure><a href="/{file}">{image(file,caption,i>1,"/"+file)}</a><figcaption><small>{mode}</small><br>{caption}</figcaption></figure>'
+ heading=t('تصاویر مهدی نورزهی','Photos of Mehdi Noorzehi')
+ intro=t('پرتره‌های مهدی نورزهی، مؤسس کاما و سکانیک. دو قاب اول با هوش مصنوعی و بر اساس دو عکس پایین صفحه ساخته شده‌اند.','Portraits of Mehdi Noorzehi, founder of Kama and Sekanik. The first two scenes are AI-assisted edits based on the two photos below.')
+ page('photos/',heading+' | '+t('گالری شخصی','Portrait gallery'),intro,f'<div class="intro"><h1>{heading}</h1><p>{intro}</p></div><div class="gallery">{photos}</div>',profile,'ImageGallery')
  home_desc=t('مهدی نورزهی، مؤسس کاما و سکانیک، توسعه‌دهنده نرم‌افزار و متخصص فلاتر. نمونه‌کارهای موبایل، وب و پنل‌های مدیریت را با تصاویر و جزئیات فنی ببینید.','Mehdi Noorzehi, founder of Kama and Sekanik, software developer and Flutter specialist. Explore mobile apps, websites and dashboards with screenshots.')
  page('',name+' | '+role,home_desc,f'''<section class="ventures">
  <h2>{t('مؤسس کاما و سکانیک','Founder of Kama and Sekanik')}</h2>
@@ -121,7 +137,7 @@ for en in (0,1):
  <h1>{name}</h1><h2>{role}</h2>
  <p>{t('برای اندروید و iOS اپلیکیشن می‌سازم و فروشگاه‌های آنلاین و پنل‌های مدیریتی توسعه می‌دهم. نمونه‌کارهایم را ببینید یا دربارهٔ پروژه‌تان با من صحبت کنید.','I build Android and iOS apps, online stores and dashboards. Explore my work or tell me about the product you have in mind.')}</p>
  <div class="actions"><a class="btn" href="{root}projects/">{t('مشاهده پروژه‌ها','Explore projects')} <span>↗</span></a><a class="secondary" href="{root}contact/">{t('ارتباط با من','Contact me')}</a></div>
- <div class="stats"><span><strong>{t(str(len(work)).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹')),len(work))}</strong>{t('نمونه‌کار','projects')}</span><span>{t('فعال از ','Since ')}<strong>{t('۲۰۲۲','2022')}</strong></span></div>
+ <div class="stats"><a class="more" href="{root}photos/">{t('گالری تصاویر','Photos')} ↗</a><span><strong>{t(str(len(work)).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹')),len(work))}</strong>{t('نمونه‌کار','projects')}</span><span>{t('فعال از ','Since ')}<strong>{t('۲۰۲۲','2022')}</strong></span></div>
  </div>{device()}</div><div class="row section-head"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more btn" href="{root}projects/">{allwork} <span>↗</span></a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
  lead=t('از بهیار و پنل‌های مدیریتی تا حمل‌ونقل شهری، کشاورزی و فروشگاه‌های آنلاین. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','Explore healthcare, business dashboards, urban mobility, farming and online stores. Open a project for screenshots and technical details.')
  catalog=['projects/'+(f'page/{n+1}/' if n else '') for n in range((len(cards)+per_page-1)//per_page)]
@@ -143,6 +159,8 @@ for en in (0,1):
  msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
  page('contact/',contact+' | '+name,msg,f'''<article><small>{name}</small><h1>{t('از پروژه‌تان بگویید','Tell me about your project')}</h1><p>{msg}</p><a class="btn" href="https://t.me/mehdinoorzehi">Telegram ↗</a><a class="btn" href="https://www.linkedin.com/in/mehdi-noorzehi-b90419281/">LinkedIn ↗</a><p><a href="https://cvbuilder.me/Resume/en/42879b9f-c877-4532-ac4d-8799b276d8b8?template=Template20">{t('مشاهده رزومه','View résumé')} ↗</a></p></article>''',kind='ContactPage')
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+x+'</loc></url>\n' for x in urls)+'</urlset>')
+image_nodes=''.join('<image:image><image:loc>'+base+'/'+file+'</image:loc></image:image>' for file in portraits)
+Path('image-sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+''.join('<url><loc>'+base+route+'</loc>'+image_nodes+'</url>' for route in ('/photos/','/en/photos/'))+'</urlset>')
 # Both hosts share the same versioned CDN assets.
 if __import__('os').environ.get('LOCAL') != '1':
  for url in urls:

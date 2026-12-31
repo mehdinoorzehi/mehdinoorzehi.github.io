@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mehdinoorzehi.ir/sitemap.xml
+Sitemap: https://mehdinoorzehi.ir/image-sitemap.xml
