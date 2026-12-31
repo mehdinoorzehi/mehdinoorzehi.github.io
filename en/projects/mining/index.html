@@ -1,62 +1,145 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mine Operations | Role-specific dashboards for mining crews | Mehdi Noorzehi</title><meta name="description" content="The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.">
 <link rel="canonical" href="https://mehdinoorzehi.ir/en/projects/mining/"><link rel="alternate" hreflang="fa" href="https://mehdinoorzehi.ir/projects/mining/"><link rel="alternate" hreflang="en" href="https://mehdinoorzehi.ir/en/projects/mining/"><link rel="alternate" hreflang="x-default" href="https://mehdinoorzehi.ir/projects/mining/">
 <meta property="og:title" content="Mine Operations | Role-specific dashboards for mining crews | Mehdi Noorzehi"><meta property="og:description" content="The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size."><meta property="og:url" content="https://mehdinoorzehi.ir/en/projects/mining/"><meta property="og:image" content="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>*{box-sizing:border-box}
-body{margin:auto;width:min(1120px,91%);font:17px/1.95 V,Arial,sans-serif;color:#14253b;background:#f8f9fc}
+:root{color-scheme:dark;--blue:#65d6ff;--line:#253344;--dim:#a9b9cf;--panel:#101a28}
+body{margin:auto;width:min(1150px,90%);background:#080f19;color:#f2f7ff;font:17px/1.95 V,Arial,sans-serif}
+body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 27% 35%,#0a385675,transparent 50%),linear-gradient(180deg,#0d1928,transparent)}
+:lang(en) body:before{transform:scaleX(-1)}
 a{color:inherit;text-decoration:none}
-a:hover,nav a[aria-current]{color:#2353df}
-header,nav,.row,footer,.tags{display:flex;align-items:center;justify-content:space-between;gap:22px}
-header,footer{padding:24px 0;border-bottom:1px solid #dce1eb;font-size:15px}
-.logo{font:bold 24px Arial;letter-spacing:-1px}
-em,.logo span,small,.more{color:#254ee2;font-style:normal}
-.lang,.tags span{padding:3px 14px;border-radius:30px;border:1px solid #cbd3e2;font-size:14px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;padding:66px 0 84px}
-.photo{position:relative;isolation:isolate;margin:0 18px}
-.photo:before{content:"";position:absolute;inset:0;background:#2455eb;transform:rotate(-6deg);z-index:-1;border-radius:46% 46% 26px 26px}
-.photo img{width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;display:block;border-radius:46% 46% 26px 26px}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(38px,5.2vw,73px);line-height:1.38;letter-spacing:-.045em;margin:10px 0 16px}
-h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.035em}
-h3{font-size:24px}
-p{color:#495b73;max-width:740px;margin:12px 0 20px}
-small{font-weight:700;letter-spacing:.03em}
-.btn{display:inline-block;background:#244ddd;color:white!important;padding:11px 24px;border-radius:13px;margin:8px 0;margin-inline-end:12px}
-.btn:hover{background:#1639ae}
-.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px;margin-top:28px}
-.card{display:block;background:white;border-radius:24px;overflow:hidden;border:1px solid #e2e7f0;transition:transform .2s}
-.card:hover{transform:translateY(-4px)}
-.card section{padding:18px 24px 22px}
-.card p{font-size:16px;margin:3px 0 12px}
-.media{background:#e7ecf6;display:flex;justify-content:center;gap:3%;aspect-ratio:1.76;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;min-width:0}
-.phones{padding:4% 0;background:linear-gradient(120deg,#dbe1fc,#f5e8d6)}
-.phones img{width:25%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 9px #0a214530)}
-.intro{padding:62px 0 28px}
-.tags{justify-content:flex-start;flex-wrap:wrap;gap:8px}
-.gallery a{background:#e5eaf3;display:grid;place-items:center;border-radius:18px;overflow:hidden}
+a:hover,nav a[aria-current],small,.more,em{color:var(--blue);font-style:normal}
+:focus-visible{outline:3px solid #fcd874;outline-offset:5px}
+header,nav,.row,footer,.tags,.logo,.lang,.actions,.stats{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,footer{padding:20px 0;border-bottom:1px solid var(--line);font-size:15px}
+header nav{gap:38px;color:#c0cde0}
+header nav a{position:relative;padding:6px 0}
+header nav a[aria-current]:after{content:"";position:absolute;inset:auto 20% -20px;height:2px;background:var(--blue);box-shadow:0 0 12px #3cf}
+.logo{font:bold 24px Arial;letter-spacing:-1px;gap:9px}
+.logo b{color:var(--blue)}
+.logo svg{width:36px}
+.lang,.tags span,.secondary{border-radius:11px;border:1px solid #344861;background:#122032;padding:5px 14px;font-size:14px;gap:9px}
+.lang svg{width:17px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:5%;padding:76px 0 80px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(40px,5vw,68px);line-height:1.4;letter-spacing:-.03em;margin:12px 0 4px}
+.hero h1{background:linear-gradient(110deg,#63a1ff,#59e5ff 80%);color:transparent;background-clip:text;font-size:clamp(50px,6vw,84px)}
+h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.025em}
+.hero h2{font-size:clamp(22px,2.15vw,31px)}
+h3{font-size:23px;line-height:1.65}
+p{color:var(--dim);max-width:735px;margin:14px 0 23px;text-wrap:pretty}
+.hero p{max-width:540px;font-size:18px}
+small{font-size:14px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#8cdbff;direction:ltr;font:600 12px monospace;letter-spacing:.12em}
+.eyebrow:before{content:"";width:26px;height:2px;background:#40c6fd}
+.btn,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:9px 23px;border-radius:13px;font-size:16px;font-weight:bold;transition:transform .2s}
+.btn{background:linear-gradient(120deg,#56dcff,#58a5ff);color:#041525!important;box-shadow:0 6px 32px #2caff52b}
+.btn+.btn{margin-inline-start:10px}
+.btn:hover,.secondary:hover,.card:hover{transform:translateY(-4px)}
+.actions,.stats{justify-content:flex-start;gap:12px;flex-wrap:wrap}
+.stats{margin-top:32px;gap:25px;color:var(--dim);font-size:14px}
+.stats strong{color:white;font:700 22px Arial;vertical-align:middle;margin-inline-end:6px}
+.stats span+span{border-inline-start:1px solid #334358;padding-inline-start:25px}
+.stage{position:relative;display:grid;place-items:center;isolation:isolate;min-height:460px;direction:ltr}
+.stage:before,.stage:after{content:"";position:absolute;z-index:-2}
+.stage:before{inset:-12% -5%;background:linear-gradient(#63c7ff18 1px,transparent 1px),linear-gradient(90deg,#63c7ff18 1px,transparent 1px),radial-gradient(#0869a670,transparent 67%);background-size:36px 36px,36px 36px,100% 100%;mask-image:radial-gradient(ellipse,#000 25%,transparent 72%)}
+.stage:after{width:86%;aspect-ratio:1;border:1px solid #55ceff50;border-radius:50%;box-shadow:0 0 0 34px #4fc7ff0a,0 0 0 69px #4fc7ff06}
+.phone{width:245px;padding:8px;border-radius:39px;background:linear-gradient(140deg,#6489a8,#111925 30%,#1e354a 75%,#5c7f9f);box-shadow:0 30px 55px #0009,inset 0 0 0 2px #9ecbec80;transform:rotate(-6deg)}
+.screen{overflow:hidden;border:4px solid #050911;background:#0b1524;border-radius:32px;position:relative}
+.screen:before{content:"";position:absolute;top:9px;left:35%;width:30%;height:16px;border-radius:20px;background:#080e16;z-index:2}
+.screen img{width:100%;height:273px;display:block;object-fit:cover;mask-image:linear-gradient(black 74%,transparent)}
+.code{padding:0 16px 22px;font:13px/1.9 monospace;color:#c3cfe3}
+.code b{color:#69dfef}.code i{color:#c1a7ff;font-style:normal}.code span{color:#92ebbd}
+.screen:after{content:"";height:4px;width:70px;background:#adc4d8;display:block;margin:0 auto 10px;border-radius:8px}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;background:#12253afa;border:1px solid #376186;border-radius:16px;box-shadow:0 14px 36px #0006;font:bold 16px Arial}
+.chip svg{width:30px}.chip.flutter{top:17%;right:0}.chip.dev{bottom:16%;left:0}.dev b{color:#72ddff;font:700 23px monospace}
+.row{gap:14px}
+.section-head{border-top:1px solid var(--line);padding-top:38px}
+.more{font-size:15px}
+.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:26px 0}
+.card{display:block;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--panel);transition:transform .22s,border-color .22s}
+.card:hover{border-color:#3ea6d8}
+.card section{padding:19px 24px 23px}
+.card p{font-size:16px;margin:4px 0 12px}
+.card em{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1b3048;font-size:21px}
+.card small{display:block;font:13px/1.65 monospace;text-align:start;direction:ltr}
+.media{display:flex;justify-content:center;gap:3%;aspect-ratio:1.86;overflow:hidden;padding:6% 6% 0;background:linear-gradient(125deg,#193f5b,#47687f)}
+.card:nth-child(4n+2) .media{background:linear-gradient(120deg,#4c457d,#313659)}
+.card:nth-child(4n+3) .media{background:linear-gradient(120deg,#195768,#338789)}
+.card:nth-child(4n+4) .media{background:linear-gradient(120deg,#484058,#996c51)}
+.media img{width:100%;height:100%;object-fit:cover;object-position:top;min-width:0;border-radius:12px 12px 0 0;box-shadow:0 0 32px #07132266}
+.phones{padding:4% 0 0}.phones img{width:25%;object-fit:contain;box-shadow:none}
+.intro{padding:55px 0 32px}
+.intro h2{font-size:clamp(20px,2.3vw,29px);color:#91daff}
+.intro h3{font-size:16px}
+.tags{justify-content:flex-start;flex-wrap:wrap;gap:9px;margin:10px 0}
+.tags span{color:#a6e4ff;font:14px/1.65 monospace}
+.gallery a{display:grid;place-items:center;align-self:start;background:var(--panel);border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
 .gallery img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain}
-.gallery .wide{grid-column:1/-1}
-.gallery .vertical{padding:18px}
-article{margin:48px auto;max-width:800px}
+.gallery .wide{grid-column:1/-1}.gallery .wide img{max-height:none}
+.gallery .vertical{padding:18px}.gallery .vertical img{width:auto;max-width:100%}
+article{margin:65px auto;max-width:800px}
 article p{font-size:19px}
-footer{margin-top:70px;padding:36px 0;border-top:1px solid #dce1eb;flex-wrap:wrap}
-@media(max-width:760px){header{flex-wrap:wrap;gap:12px;padding:14px 0}nav{order:3;width:100%;gap:6px}.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:28px;padding:36px 0 55px}.photo{grid-row:1;width:50%;margin:auto}.row{gap:8px}.more{font-size:14px}.intro{padding:35px 0 15px}.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}}
-.pages{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px auto}
-.pages a{border:1px solid #ccd6e5;padding:6px 16px;border-radius:12px}
-.pages a[aria-current]{background:#244ddd;color:white}
-.gallery a{align-self:start}
-.gallery .wide img{max-height:none}
-.gallery .vertical img{width:auto;max-width:100%}
-.card .media:not(.phones) img{object-position:top}
-.card .media{aspect-ratio:1.6}
-@media(min-width:761px){.grid .card{content-visibility:auto;contain-intrinsic-size:auto 525px}}
-@media(max-width:760px){.gallery .vertical img{width:100%;height:auto}.intro{padding-bottom:20px}}
+footer{margin-top:70px;padding:34px 0;border-top:1px solid var(--line);flex-wrap:wrap;color:#b5cae4}
+.pages{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:16px auto 30px}
+.pages a{display:grid;place-items:center;border:1px solid #344760;width:44px;height:44px;border-radius:12px}
+.pages a[aria-current]{background:#65d6ff;color:#071223}
+dialog{border:1px solid #394c64;border-radius:18px;background:#081321;max-width:96vw;padding:10px}
+dialog::backdrop{background:#02070eea}
+dialog img{display:block;max-height:77dvh;max-width:90vw;margin:auto}
+dialog button{cursor:pointer;font:24px Arial;color:white;width:46px;height:46px;background:#1b3048;border:none;border-radius:50%}
+dialog .row{margin-top:10px}body:has(dialog[open]){overflow:hidden}
+@media(max-width:970px){.chip{font-size:13px;padding:9px}.phone{width:218px}.screen img{height:248px}.code{font-size:12px}.hero{gap:2%}.stage:after{width:80%}}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;gap:6px}header nav a[aria-current]:after{bottom:-7px}
+.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:24px;padding:38px 0 48px;text-align:center}
+.hero h1{margin-top:4px}.hero p{font-size:16px;margin:10px auto 20px}.actions,.stats{justify-content:center}.stats{margin-top:22px}
+.stage{min-height:330px;max-width:400px;width:100%;margin:auto}.stage:before{inset:-6% 0}.stage:after{width:78%;max-width:290px}
+.phone{width:181px;border-radius:29px;padding:6px}.screen{border-radius:25px}.screen img{height:195px}.code{font-size:10px;padding:0 10px 12px}.chip svg{width:24px}.chip.dev b{font-size:18px}
+.btn,.secondary{padding:8px 16px;font-size:15px}.section-head{padding-top:24px}.more{font-size:14px}.intro{padding:32px 0 14px}
+.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.lookup{position:relative;max-width:660px;margin:0 auto 22px}
+.lookup input{font:inherit;width:100%;padding:10px 16px;background:var(--panel);border:1px solid #374960;border-radius:14px;padding-inline-end:105px}
+.lookup input::placeholder{color:#a4b5cc;font-size:15px}
+.lookup output{position:absolute;inset-inline-end:16px;top:12px;color:var(--blue);font-size:14px}
+#matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
+#matches p{margin:0;color:var(--dim)}
+@media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/mining/", "name": "Mine Operations | Role-specific dashboards for mining crews | Mehdi Noorzehi", "description": "The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.", "image": "https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/">Mehdi<span>.dev</span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" >Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mining/">فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Mine Operations</a><h1>Mine Operations</h1><h2>Role-specific dashboards for mining crews</h2><p>The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span><span>Flutter</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp" width="1380" height="884" alt="Mine Operations — Role-specific dashboards for mining crews · 5" loading="lazy"></a></div><article><a class="btn" href="/en/projects/behyar-doctor/">Next project · Behyar for Doctors ↗</a></article></main>
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mining/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Mine Operations</a><h1>Mine Operations</h1><h2>Role-specific dashboards for mining crews</h2><p>The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span><span>Flutter</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp" width="1380" height="884" alt="Mine Operations — Role-specific dashboards for mining crews · 5" loading="lazy"></a></div><article><a class="btn" href="/en/projects/behyar-doctor/">Next project · Behyar for Doctors ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+ const viewer=document.querySelector('dialog');
+ const photos=[...document.querySelectorAll('.gallery a')];
+ const image=new Image();
+ const buttons=viewer.querySelectorAll('button');
+ let index=0;
+ function show(n){
+  index=(n+photos.length)%photos.length;
+  if(!image.parentNode)viewer.prepend(image);
+  image.alt=photos[index].firstElementChild.alt;
+  image.src=photos[index].href;
+  viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
+ }
+ photos.forEach((a,n)=>a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!viewer.showModal)return;
+  e.preventDefault();
+  show(n);
+  viewer.showModal();
+ });
+ buttons[0].onclick=()=>show(index-1);
+ buttons[1].onclick=()=>show(index+1);
+ buttons[2].onclick=()=>viewer.close();
+ viewer.onkeydown=e=>{
+  if(e.key==='ArrowRight') show(index+1);
+  if(e.key==='ArrowLeft') show(index-1);
+ };
+ viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+})();
+</script></main>
 <footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {

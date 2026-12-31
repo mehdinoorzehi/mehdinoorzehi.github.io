@@ -27,9 +27,11 @@ urls=[]
 profile='assets/img/profile.fb919b215f04.webp'
 def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
- if path==profile:src=preview(path,360,True,65)
+ if path==profile:src=preview(path,250,True,60)
  src=src or "/"+str(path)
  return f'<img decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
+mark='<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg>'
+globe='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>'
 for en in (0,1):
  def t(f,e):return (f,e)[en]
  lang=t('fa','en')
@@ -42,10 +44,12 @@ for en in (0,1):
  contact=t('تماس','Contact')
  about=t('درباره من','About')
  links=[('',t('خانه','Home')),('projects/',projects),('about/',about),('contact/',contact)]
+ def device():
+  return f'''<div class="stage"><div class="phone"><div class="screen">{image(profile,name,False)}<div class="code" aria-hidden="true"><i>class</i> <b>Mehdi</b> {{<br> &nbsp; <i>final</i> stack = [<br> &nbsp; &nbsp; <span>'Flutter', 'Web'</span><br> &nbsp; ];<br>}}</div></div></div><span class="chip flutter">{mark}Flutter</span><span class="chip dev"><b>&lt;/&gt;</b> Web</span></div>'''
  def page(path,title,desc,body,photo=profile,kind='WebPage'):
   url=base+root+path
   urls.append(url)
-  nav=''.join(f'<a href="{root}{p}" '+('aria-current="page"' if p==path else '')+'>'+v+'</a>' for p,v in links)
+  nav=''.join(f'<a href="{root}{p}" '+('aria-current="page"' if p==path or (p=='projects/' and path.startswith(p)) else '')+'>'+v+'</a>' for p,v in links)
   alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{base}{x}{path}">' for l,x in [('fa','/'),('en','/en/'),('x-default','/')])
   person=dict(name=name,alternateName=t('Mehdi Noorzehi','مهدی نورزهی'),jobTitle=role,url=base+root,image=base+'/'+profile,sameAs=['https://github.com/mehdinoorzehi','https://www.linkedin.com/in/mehdi-noorzehi-b90419281/'])
   person['@type']='Person'
@@ -53,14 +57,16 @@ for en in (0,1):
   if kind=='ProfilePage':data['mainEntity']=person
   out=Path((root+path).lstrip('/'))/'index.html'
   out.parent.mkdir(exist_ok=True,parents=True)
+  if 'class="gallery"' in body:
+   body+=f'''<dialog aria-label="{t('نمایش تصاویر','Image viewer')}"><div class="row" dir="ltr"><button aria-label="{t('قبلی','Previous')}">←</button><output aria-live="polite"></output><button aria-label="{t('بعدی','Next')}">→</button><button aria-label="{t('بستن','Close')}">×</button></div></dialog><script>{Path('_portfolio/gallery.js').read_text()}</script>'''
   out.write_text(f'''<!doctype html>
 <html lang="{lang}" dir="{t('rtl','ltr')}"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}/{photo}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>{css}</style><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
-<body><header><a class="logo" dir="ltr" href="{root}">Mehdi<span>.dev</span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{t('English','فارسی')}</a></header>
+<body><header><a class="logo" dir="ltr" href="{root}">{mark}<span>Mehdi<b>.dev</b></span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{globe}{t('English','فارسی')}</a></header>
 <main>{body}</main>
 <footer><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
 <script>{metrics}</script></body></html>''')
@@ -77,8 +83,8 @@ for en in (0,1):
   if archive:tech=t('تصاویر آرشیوی','Archived screens')
   # Lightweight card previews. The original screenshots stay on detail pages.
   def card_source(x):
-   if i<4:
-    return preview(x,380,True,60)
+   if i<2 or (i%per_page==0 and x==paths[0]):
+    return preview(x,180 if portrait else 380,True,60)
    return preview(x,180 if portrait else 560,False)
   cover=''.join(image(x,label+' — '+sub,True,card_source(x)) for x in paths[:3 if portrait else 1])
   slug='projects/'+key+'/'
@@ -99,7 +105,13 @@ for en in (0,1):
  def grid(n,start=0):return '<div class="grid">'+''.join(cards[start:start+n])+'</div>'
  cta=f'<a class="btn" href="{root}contact/">{t("گفت‌وگو درباره پروژه","Discuss a project")} ↗</a>'
  allwork=t('همهٔ پروژه‌ها','All projects')
- page('',name+' | '+role,bio,f'''<div class="hero"><div><small dir="ltr">FLUTTER ・ WEB ・ MOBILE</small><h1>{name}</h1><h2>{role}</h2><p>{bio}</p><a class="btn" href="{root}projects/">{t('مشاهده نمونه‌کارها','Explore my work')} ↗</a> <a href="{root}about/">{about}</a></div><div class="photo">{image(profile,name,False)}</div></div><div class="row"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more" href="{root}projects/">{allwork} ↗</a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
+ page('',name+' | '+role,bio,f'''<div class="hero"><div>
+ <span class="eyebrow">MOBILE &amp; WEB DEVELOPER</span>
+ <h1>{name}</h1><h2>{role}</h2>
+ <p>{t('برای اندروید و iOS اپلیکیشن می‌سازم و فروشگاه‌های آنلاین و پنل‌های مدیریتی توسعه می‌دهم. نمونه‌کارهایم را ببینید یا دربارهٔ پروژه‌تان با من صحبت کنید.','I build Android and iOS apps, online stores and dashboards. Explore my work or tell me about the product you have in mind.')}</p>
+ <div class="actions"><a class="btn" href="{root}projects/">{t('مشاهده پروژه‌ها','Explore projects')} <span>↗</span></a><a class="secondary" href="{root}contact/">{t('ارتباط با من','Contact me')}</a></div>
+ <div class="stats"><span><strong>{t(str(len(work)).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹')),len(work))}</strong>{t('نمونه‌کار','projects')}</span><span>{t('فعال از ','Since ')}<strong>{t('۲۰۲۲','2022')}</strong></span></div>
+ </div>{device()}</div><div class="row section-head"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more" href="{root}projects/">{allwork} ↗</a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
  lead=t('از بهیار و پنل‌های مدیریتی تا حمل‌ونقل شهری، کشاورزی و فروشگاه‌های آنلاین. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','Explore healthcare, business dashboards, urban mobility, farming and online stores. Open a project for screenshots and technical details.')
  catalog=['projects/'+(f'page/{n+1}/' if n else '') for n in range((len(cards)+per_page-1)//per_page)]
  for n,route in enumerate(catalog):
@@ -112,13 +124,15 @@ for en in (0,1):
   heading=allwork+(' · '+t('صفحه ','Page ')+str(n+1) if n else '')
   summary=t('نمونه‌کارهای این صفحه','On this page')+' — '+', '.join(item[1+en] for item in work[start:start+per_page])
   listing=grid(per_page,start)
-  # Give subsequent catalog pages a self-contained lead card.
-  first=sorted(assets.glob(work[start][0]+'.*.webp'))[0]
-  w,h=Image.open(first).size
-  if start:
-   listing=listing.replace(preview(first,180 if h>w else 560,False),preview(first,180 if h>w else 380,True,60),1)
-  page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+pager+listing+pager,kind='CollectionPage')
- page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div><div class="photo">{image(profile,name,False)}</div></div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
+  search_data=json.dumps([[x[0],x[1+en],x[2-en],x[3],x[4+en]] for x in work],ensure_ascii=False)
+  search=f'''<div class="lookup" hidden><input type="search" placeholder="{t('جست‌وجوی نام پروژه یا فناوری','Search projects or technologies')}" aria-label="{t('جست‌وجو در همهٔ پروژه‌ها','Search all projects')}"><output aria-live="polite"></output></div><div id="matches"></div>
+  <script type="application/json" id="search-index">{search_data}</script>'''
+  listing=grid(per_page,start)
+  search_data=json.dumps([[x[0],x[1+en],x[2-en],x[3],x[4+en]] for x in work],ensure_ascii=False)
+  search=f'''<div class="lookup" hidden><input type="search" placeholder="{t('جست‌وجوی نام پروژه یا فناوری','Search projects or technologies')}" aria-label="{t('جست‌وجو در همهٔ پروژه‌ها','Search all projects')}"><output aria-live="polite"></output></div><div id="matches"></div>
+  <script type="application/json" id="search-index">{search_data}</script>'''
+  page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+search+'<div id="listing">'+pager+listing+pager+'</div><script>'+Path('_portfolio/search.js').read_text()+'</script>',kind='CollectionPage')
+ page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div>{device()}</div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
  msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
  page('contact/',contact+' | '+name,msg,f'''<article><small>{name}</small><h1>{t('از پروژه‌تان بگویید','Tell me about your project')}</h1><p>{msg}</p><a class="btn" href="https://t.me/mehdinoorzehi">Telegram ↗</a><a class="btn" href="https://www.linkedin.com/in/mehdi-noorzehi-b90419281/">LinkedIn ↗</a><p><a href="https://cvbuilder.me/Resume/en/42879b9f-c877-4532-ac4d-8799b276d8b8?template=Template20">{t('مشاهده رزومه','View résumé')} ↗</a></p></article>''',kind='ContactPage')
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+x+'</loc></url>\n' for x in urls)+'</urlset>')

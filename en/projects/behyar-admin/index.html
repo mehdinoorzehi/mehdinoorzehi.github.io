@@ -1,62 +1,145 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Behyar Administration | Clinical operations and account reviews | Mehdi Noorzehi</title><meta name="description" content="Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.">
 <link rel="canonical" href="https://mehdinoorzehi.ir/en/projects/behyar-admin/"><link rel="alternate" hreflang="fa" href="https://mehdinoorzehi.ir/projects/behyar-admin/"><link rel="alternate" hreflang="en" href="https://mehdinoorzehi.ir/en/projects/behyar-admin/"><link rel="alternate" hreflang="x-default" href="https://mehdinoorzehi.ir/projects/behyar-admin/">
 <meta property="og:title" content="Behyar Administration | Clinical operations and account reviews | Mehdi Noorzehi"><meta property="og:description" content="Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews."><meta property="og:url" content="https://mehdinoorzehi.ir/en/projects/behyar-admin/"><meta property="og:image" content="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>*{box-sizing:border-box}
-body{margin:auto;width:min(1120px,91%);font:17px/1.95 V,Arial,sans-serif;color:#14253b;background:#f8f9fc}
+:root{color-scheme:dark;--blue:#65d6ff;--line:#253344;--dim:#a9b9cf;--panel:#101a28}
+body{margin:auto;width:min(1150px,90%);background:#080f19;color:#f2f7ff;font:17px/1.95 V,Arial,sans-serif}
+body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 27% 35%,#0a385675,transparent 50%),linear-gradient(180deg,#0d1928,transparent)}
+:lang(en) body:before{transform:scaleX(-1)}
 a{color:inherit;text-decoration:none}
-a:hover,nav a[aria-current]{color:#2353df}
-header,nav,.row,footer,.tags{display:flex;align-items:center;justify-content:space-between;gap:22px}
-header,footer{padding:24px 0;border-bottom:1px solid #dce1eb;font-size:15px}
-.logo{font:bold 24px Arial;letter-spacing:-1px}
-em,.logo span,small,.more{color:#254ee2;font-style:normal}
-.lang,.tags span{padding:3px 14px;border-radius:30px;border:1px solid #cbd3e2;font-size:14px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;padding:66px 0 84px}
-.photo{position:relative;isolation:isolate;margin:0 18px}
-.photo:before{content:"";position:absolute;inset:0;background:#2455eb;transform:rotate(-6deg);z-index:-1;border-radius:46% 46% 26px 26px}
-.photo img{width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;display:block;border-radius:46% 46% 26px 26px}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(38px,5.2vw,73px);line-height:1.38;letter-spacing:-.045em;margin:10px 0 16px}
-h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.035em}
-h3{font-size:24px}
-p{color:#495b73;max-width:740px;margin:12px 0 20px}
-small{font-weight:700;letter-spacing:.03em}
-.btn{display:inline-block;background:#244ddd;color:white!important;padding:11px 24px;border-radius:13px;margin:8px 0;margin-inline-end:12px}
-.btn:hover{background:#1639ae}
-.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px;margin-top:28px}
-.card{display:block;background:white;border-radius:24px;overflow:hidden;border:1px solid #e2e7f0;transition:transform .2s}
-.card:hover{transform:translateY(-4px)}
-.card section{padding:18px 24px 22px}
-.card p{font-size:16px;margin:3px 0 12px}
-.media{background:#e7ecf6;display:flex;justify-content:center;gap:3%;aspect-ratio:1.76;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;min-width:0}
-.phones{padding:4% 0;background:linear-gradient(120deg,#dbe1fc,#f5e8d6)}
-.phones img{width:25%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 9px #0a214530)}
-.intro{padding:62px 0 28px}
-.tags{justify-content:flex-start;flex-wrap:wrap;gap:8px}
-.gallery a{background:#e5eaf3;display:grid;place-items:center;border-radius:18px;overflow:hidden}
+a:hover,nav a[aria-current],small,.more,em{color:var(--blue);font-style:normal}
+:focus-visible{outline:3px solid #fcd874;outline-offset:5px}
+header,nav,.row,footer,.tags,.logo,.lang,.actions,.stats{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,footer{padding:20px 0;border-bottom:1px solid var(--line);font-size:15px}
+header nav{gap:38px;color:#c0cde0}
+header nav a{position:relative;padding:6px 0}
+header nav a[aria-current]:after{content:"";position:absolute;inset:auto 20% -20px;height:2px;background:var(--blue);box-shadow:0 0 12px #3cf}
+.logo{font:bold 24px Arial;letter-spacing:-1px;gap:9px}
+.logo b{color:var(--blue)}
+.logo svg{width:36px}
+.lang,.tags span,.secondary{border-radius:11px;border:1px solid #344861;background:#122032;padding:5px 14px;font-size:14px;gap:9px}
+.lang svg{width:17px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:5%;padding:76px 0 80px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(40px,5vw,68px);line-height:1.4;letter-spacing:-.03em;margin:12px 0 4px}
+.hero h1{background:linear-gradient(110deg,#63a1ff,#59e5ff 80%);color:transparent;background-clip:text;font-size:clamp(50px,6vw,84px)}
+h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.025em}
+.hero h2{font-size:clamp(22px,2.15vw,31px)}
+h3{font-size:23px;line-height:1.65}
+p{color:var(--dim);max-width:735px;margin:14px 0 23px;text-wrap:pretty}
+.hero p{max-width:540px;font-size:18px}
+small{font-size:14px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#8cdbff;direction:ltr;font:600 12px monospace;letter-spacing:.12em}
+.eyebrow:before{content:"";width:26px;height:2px;background:#40c6fd}
+.btn,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:9px 23px;border-radius:13px;font-size:16px;font-weight:bold;transition:transform .2s}
+.btn{background:linear-gradient(120deg,#56dcff,#58a5ff);color:#041525!important;box-shadow:0 6px 32px #2caff52b}
+.btn+.btn{margin-inline-start:10px}
+.btn:hover,.secondary:hover,.card:hover{transform:translateY(-4px)}
+.actions,.stats{justify-content:flex-start;gap:12px;flex-wrap:wrap}
+.stats{margin-top:32px;gap:25px;color:var(--dim);font-size:14px}
+.stats strong{color:white;font:700 22px Arial;vertical-align:middle;margin-inline-end:6px}
+.stats span+span{border-inline-start:1px solid #334358;padding-inline-start:25px}
+.stage{position:relative;display:grid;place-items:center;isolation:isolate;min-height:460px;direction:ltr}
+.stage:before,.stage:after{content:"";position:absolute;z-index:-2}
+.stage:before{inset:-12% -5%;background:linear-gradient(#63c7ff18 1px,transparent 1px),linear-gradient(90deg,#63c7ff18 1px,transparent 1px),radial-gradient(#0869a670,transparent 67%);background-size:36px 36px,36px 36px,100% 100%;mask-image:radial-gradient(ellipse,#000 25%,transparent 72%)}
+.stage:after{width:86%;aspect-ratio:1;border:1px solid #55ceff50;border-radius:50%;box-shadow:0 0 0 34px #4fc7ff0a,0 0 0 69px #4fc7ff06}
+.phone{width:245px;padding:8px;border-radius:39px;background:linear-gradient(140deg,#6489a8,#111925 30%,#1e354a 75%,#5c7f9f);box-shadow:0 30px 55px #0009,inset 0 0 0 2px #9ecbec80;transform:rotate(-6deg)}
+.screen{overflow:hidden;border:4px solid #050911;background:#0b1524;border-radius:32px;position:relative}
+.screen:before{content:"";position:absolute;top:9px;left:35%;width:30%;height:16px;border-radius:20px;background:#080e16;z-index:2}
+.screen img{width:100%;height:273px;display:block;object-fit:cover;mask-image:linear-gradient(black 74%,transparent)}
+.code{padding:0 16px 22px;font:13px/1.9 monospace;color:#c3cfe3}
+.code b{color:#69dfef}.code i{color:#c1a7ff;font-style:normal}.code span{color:#92ebbd}
+.screen:after{content:"";height:4px;width:70px;background:#adc4d8;display:block;margin:0 auto 10px;border-radius:8px}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;background:#12253afa;border:1px solid #376186;border-radius:16px;box-shadow:0 14px 36px #0006;font:bold 16px Arial}
+.chip svg{width:30px}.chip.flutter{top:17%;right:0}.chip.dev{bottom:16%;left:0}.dev b{color:#72ddff;font:700 23px monospace}
+.row{gap:14px}
+.section-head{border-top:1px solid var(--line);padding-top:38px}
+.more{font-size:15px}
+.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:26px 0}
+.card{display:block;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--panel);transition:transform .22s,border-color .22s}
+.card:hover{border-color:#3ea6d8}
+.card section{padding:19px 24px 23px}
+.card p{font-size:16px;margin:4px 0 12px}
+.card em{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1b3048;font-size:21px}
+.card small{display:block;font:13px/1.65 monospace;text-align:start;direction:ltr}
+.media{display:flex;justify-content:center;gap:3%;aspect-ratio:1.86;overflow:hidden;padding:6% 6% 0;background:linear-gradient(125deg,#193f5b,#47687f)}
+.card:nth-child(4n+2) .media{background:linear-gradient(120deg,#4c457d,#313659)}
+.card:nth-child(4n+3) .media{background:linear-gradient(120deg,#195768,#338789)}
+.card:nth-child(4n+4) .media{background:linear-gradient(120deg,#484058,#996c51)}
+.media img{width:100%;height:100%;object-fit:cover;object-position:top;min-width:0;border-radius:12px 12px 0 0;box-shadow:0 0 32px #07132266}
+.phones{padding:4% 0 0}.phones img{width:25%;object-fit:contain;box-shadow:none}
+.intro{padding:55px 0 32px}
+.intro h2{font-size:clamp(20px,2.3vw,29px);color:#91daff}
+.intro h3{font-size:16px}
+.tags{justify-content:flex-start;flex-wrap:wrap;gap:9px;margin:10px 0}
+.tags span{color:#a6e4ff;font:14px/1.65 monospace}
+.gallery a{display:grid;place-items:center;align-self:start;background:var(--panel);border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
 .gallery img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain}
-.gallery .wide{grid-column:1/-1}
-.gallery .vertical{padding:18px}
-article{margin:48px auto;max-width:800px}
+.gallery .wide{grid-column:1/-1}.gallery .wide img{max-height:none}
+.gallery .vertical{padding:18px}.gallery .vertical img{width:auto;max-width:100%}
+article{margin:65px auto;max-width:800px}
 article p{font-size:19px}
-footer{margin-top:70px;padding:36px 0;border-top:1px solid #dce1eb;flex-wrap:wrap}
-@media(max-width:760px){header{flex-wrap:wrap;gap:12px;padding:14px 0}nav{order:3;width:100%;gap:6px}.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:28px;padding:36px 0 55px}.photo{grid-row:1;width:50%;margin:auto}.row{gap:8px}.more{font-size:14px}.intro{padding:35px 0 15px}.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}}
-.pages{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px auto}
-.pages a{border:1px solid #ccd6e5;padding:6px 16px;border-radius:12px}
-.pages a[aria-current]{background:#244ddd;color:white}
-.gallery a{align-self:start}
-.gallery .wide img{max-height:none}
-.gallery .vertical img{width:auto;max-width:100%}
-.card .media:not(.phones) img{object-position:top}
-.card .media{aspect-ratio:1.6}
-@media(min-width:761px){.grid .card{content-visibility:auto;contain-intrinsic-size:auto 525px}}
-@media(max-width:760px){.gallery .vertical img{width:100%;height:auto}.intro{padding-bottom:20px}}
+footer{margin-top:70px;padding:34px 0;border-top:1px solid var(--line);flex-wrap:wrap;color:#b5cae4}
+.pages{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:16px auto 30px}
+.pages a{display:grid;place-items:center;border:1px solid #344760;width:44px;height:44px;border-radius:12px}
+.pages a[aria-current]{background:#65d6ff;color:#071223}
+dialog{border:1px solid #394c64;border-radius:18px;background:#081321;max-width:96vw;padding:10px}
+dialog::backdrop{background:#02070eea}
+dialog img{display:block;max-height:77dvh;max-width:90vw;margin:auto}
+dialog button{cursor:pointer;font:24px Arial;color:white;width:46px;height:46px;background:#1b3048;border:none;border-radius:50%}
+dialog .row{margin-top:10px}body:has(dialog[open]){overflow:hidden}
+@media(max-width:970px){.chip{font-size:13px;padding:9px}.phone{width:218px}.screen img{height:248px}.code{font-size:12px}.hero{gap:2%}.stage:after{width:80%}}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;gap:6px}header nav a[aria-current]:after{bottom:-7px}
+.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:24px;padding:38px 0 48px;text-align:center}
+.hero h1{margin-top:4px}.hero p{font-size:16px;margin:10px auto 20px}.actions,.stats{justify-content:center}.stats{margin-top:22px}
+.stage{min-height:330px;max-width:400px;width:100%;margin:auto}.stage:before{inset:-6% 0}.stage:after{width:78%;max-width:290px}
+.phone{width:181px;border-radius:29px;padding:6px}.screen{border-radius:25px}.screen img{height:195px}.code{font-size:10px;padding:0 10px 12px}.chip svg{width:24px}.chip.dev b{font-size:18px}
+.btn,.secondary{padding:8px 16px;font-size:15px}.section-head{padding-top:24px}.more{font-size:14px}.intro{padding:32px 0 14px}
+.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.lookup{position:relative;max-width:660px;margin:0 auto 22px}
+.lookup input{font:inherit;width:100%;padding:10px 16px;background:var(--panel);border:1px solid #374960;border-radius:14px;padding-inline-end:105px}
+.lookup input::placeholder{color:#a4b5cc;font-size:15px}
+.lookup output{position:absolute;inset-inline-end:16px;top:12px;color:var(--blue);font-size:14px}
+#matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
+#matches p{margin:0;color:var(--dim)}
+@media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/behyar-admin/", "name": "Behyar Administration | Clinical operations and account reviews | Mehdi Noorzehi", "description": "Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.", "image": "https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/">Mehdi<span>.dev</span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" >Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-admin/">فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Administration</a><h1>Behyar Administration</h1><h2>Clinical operations and account reviews</h2><p>Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>TypeScript</span><span>React</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 4" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar/">Next project · Shahryar ↗</a></article></main>
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Administration</a><h1>Behyar Administration</h1><h2>Clinical operations and account reviews</h2><p>Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>TypeScript</span><span>React</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 4" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar/">Next project · Shahryar ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+ const viewer=document.querySelector('dialog');
+ const photos=[...document.querySelectorAll('.gallery a')];
+ const image=new Image();
+ const buttons=viewer.querySelectorAll('button');
+ let index=0;
+ function show(n){
+  index=(n+photos.length)%photos.length;
+  if(!image.parentNode)viewer.prepend(image);
+  image.alt=photos[index].firstElementChild.alt;
+  image.src=photos[index].href;
+  viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
+ }
+ photos.forEach((a,n)=>a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!viewer.showModal)return;
+  e.preventDefault();
+  show(n);
+  viewer.showModal();
+ });
+ buttons[0].onclick=()=>show(index-1);
+ buttons[1].onclick=()=>show(index+1);
+ buttons[2].onclick=()=>viewer.close();
+ viewer.onkeydown=e=>{
+  if(e.key==='ArrowRight') show(index+1);
+  if(e.key==='ArrowLeft') show(index-1);
+ };
+ viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+})();
+</script></main>
 <footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {

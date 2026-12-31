@@ -1,62 +1,145 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Badgiran Administration | A shared workspace for multiple hotels | Mehdi Noorzehi</title><meta name="description" content="Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.">
 <link rel="canonical" href="https://mehdinoorzehi.ir/en/projects/badgiran-admin/"><link rel="alternate" hreflang="fa" href="https://mehdinoorzehi.ir/projects/badgiran-admin/"><link rel="alternate" hreflang="en" href="https://mehdinoorzehi.ir/en/projects/badgiran-admin/"><link rel="alternate" hreflang="x-default" href="https://mehdinoorzehi.ir/projects/badgiran-admin/">
 <meta property="og:title" content="Badgiran Administration | A shared workspace for multiple hotels | Mehdi Noorzehi"><meta property="og:description" content="Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property."><meta property="og:url" content="https://mehdinoorzehi.ir/en/projects/badgiran-admin/"><meta property="og:image" content="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>*{box-sizing:border-box}
-body{margin:auto;width:min(1120px,91%);font:17px/1.95 V,Arial,sans-serif;color:#14253b;background:#f8f9fc}
+:root{color-scheme:dark;--blue:#65d6ff;--line:#253344;--dim:#a9b9cf;--panel:#101a28}
+body{margin:auto;width:min(1150px,90%);background:#080f19;color:#f2f7ff;font:17px/1.95 V,Arial,sans-serif}
+body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 27% 35%,#0a385675,transparent 50%),linear-gradient(180deg,#0d1928,transparent)}
+:lang(en) body:before{transform:scaleX(-1)}
 a{color:inherit;text-decoration:none}
-a:hover,nav a[aria-current]{color:#2353df}
-header,nav,.row,footer,.tags{display:flex;align-items:center;justify-content:space-between;gap:22px}
-header,footer{padding:24px 0;border-bottom:1px solid #dce1eb;font-size:15px}
-.logo{font:bold 24px Arial;letter-spacing:-1px}
-em,.logo span,small,.more{color:#254ee2;font-style:normal}
-.lang,.tags span{padding:3px 14px;border-radius:30px;border:1px solid #cbd3e2;font-size:14px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;padding:66px 0 84px}
-.photo{position:relative;isolation:isolate;margin:0 18px}
-.photo:before{content:"";position:absolute;inset:0;background:#2455eb;transform:rotate(-6deg);z-index:-1;border-radius:46% 46% 26px 26px}
-.photo img{width:100%;height:auto;aspect-ratio:1/1.1;object-fit:cover;display:block;border-radius:46% 46% 26px 26px}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(38px,5.2vw,73px);line-height:1.38;letter-spacing:-.045em;margin:10px 0 16px}
-h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.035em}
-h3{font-size:24px}
-p{color:#495b73;max-width:740px;margin:12px 0 20px}
-small{font-weight:700;letter-spacing:.03em}
-.btn{display:inline-block;background:#244ddd;color:white!important;padding:11px 24px;border-radius:13px;margin:8px 0;margin-inline-end:12px}
-.btn:hover{background:#1639ae}
-.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px;margin-top:28px}
-.card{display:block;background:white;border-radius:24px;overflow:hidden;border:1px solid #e2e7f0;transition:transform .2s}
-.card:hover{transform:translateY(-4px)}
-.card section{padding:18px 24px 22px}
-.card p{font-size:16px;margin:3px 0 12px}
-.media{background:#e7ecf6;display:flex;justify-content:center;gap:3%;aspect-ratio:1.76;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;min-width:0}
-.phones{padding:4% 0;background:linear-gradient(120deg,#dbe1fc,#f5e8d6)}
-.phones img{width:25%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 9px #0a214530)}
-.intro{padding:62px 0 28px}
-.tags{justify-content:flex-start;flex-wrap:wrap;gap:8px}
-.gallery a{background:#e5eaf3;display:grid;place-items:center;border-radius:18px;overflow:hidden}
+a:hover,nav a[aria-current],small,.more,em{color:var(--blue);font-style:normal}
+:focus-visible{outline:3px solid #fcd874;outline-offset:5px}
+header,nav,.row,footer,.tags,.logo,.lang,.actions,.stats{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,footer{padding:20px 0;border-bottom:1px solid var(--line);font-size:15px}
+header nav{gap:38px;color:#c0cde0}
+header nav a{position:relative;padding:6px 0}
+header nav a[aria-current]:after{content:"";position:absolute;inset:auto 20% -20px;height:2px;background:var(--blue);box-shadow:0 0 12px #3cf}
+.logo{font:bold 24px Arial;letter-spacing:-1px;gap:9px}
+.logo b{color:var(--blue)}
+.logo svg{width:36px}
+.lang,.tags span,.secondary{border-radius:11px;border:1px solid #344861;background:#122032;padding:5px 14px;font-size:14px;gap:9px}
+.lang svg{width:17px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:5%;padding:76px 0 80px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(40px,5vw,68px);line-height:1.4;letter-spacing:-.03em;margin:12px 0 4px}
+.hero h1{background:linear-gradient(110deg,#63a1ff,#59e5ff 80%);color:transparent;background-clip:text;font-size:clamp(50px,6vw,84px)}
+h2{font-size:clamp(24px,3vw,37px);line-height:1.55;letter-spacing:-.025em}
+.hero h2{font-size:clamp(22px,2.15vw,31px)}
+h3{font-size:23px;line-height:1.65}
+p{color:var(--dim);max-width:735px;margin:14px 0 23px;text-wrap:pretty}
+.hero p{max-width:540px;font-size:18px}
+small{font-size:14px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#8cdbff;direction:ltr;font:600 12px monospace;letter-spacing:.12em}
+.eyebrow:before{content:"";width:26px;height:2px;background:#40c6fd}
+.btn,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:9px 23px;border-radius:13px;font-size:16px;font-weight:bold;transition:transform .2s}
+.btn{background:linear-gradient(120deg,#56dcff,#58a5ff);color:#041525!important;box-shadow:0 6px 32px #2caff52b}
+.btn+.btn{margin-inline-start:10px}
+.btn:hover,.secondary:hover,.card:hover{transform:translateY(-4px)}
+.actions,.stats{justify-content:flex-start;gap:12px;flex-wrap:wrap}
+.stats{margin-top:32px;gap:25px;color:var(--dim);font-size:14px}
+.stats strong{color:white;font:700 22px Arial;vertical-align:middle;margin-inline-end:6px}
+.stats span+span{border-inline-start:1px solid #334358;padding-inline-start:25px}
+.stage{position:relative;display:grid;place-items:center;isolation:isolate;min-height:460px;direction:ltr}
+.stage:before,.stage:after{content:"";position:absolute;z-index:-2}
+.stage:before{inset:-12% -5%;background:linear-gradient(#63c7ff18 1px,transparent 1px),linear-gradient(90deg,#63c7ff18 1px,transparent 1px),radial-gradient(#0869a670,transparent 67%);background-size:36px 36px,36px 36px,100% 100%;mask-image:radial-gradient(ellipse,#000 25%,transparent 72%)}
+.stage:after{width:86%;aspect-ratio:1;border:1px solid #55ceff50;border-radius:50%;box-shadow:0 0 0 34px #4fc7ff0a,0 0 0 69px #4fc7ff06}
+.phone{width:245px;padding:8px;border-radius:39px;background:linear-gradient(140deg,#6489a8,#111925 30%,#1e354a 75%,#5c7f9f);box-shadow:0 30px 55px #0009,inset 0 0 0 2px #9ecbec80;transform:rotate(-6deg)}
+.screen{overflow:hidden;border:4px solid #050911;background:#0b1524;border-radius:32px;position:relative}
+.screen:before{content:"";position:absolute;top:9px;left:35%;width:30%;height:16px;border-radius:20px;background:#080e16;z-index:2}
+.screen img{width:100%;height:273px;display:block;object-fit:cover;mask-image:linear-gradient(black 74%,transparent)}
+.code{padding:0 16px 22px;font:13px/1.9 monospace;color:#c3cfe3}
+.code b{color:#69dfef}.code i{color:#c1a7ff;font-style:normal}.code span{color:#92ebbd}
+.screen:after{content:"";height:4px;width:70px;background:#adc4d8;display:block;margin:0 auto 10px;border-radius:8px}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;background:#12253afa;border:1px solid #376186;border-radius:16px;box-shadow:0 14px 36px #0006;font:bold 16px Arial}
+.chip svg{width:30px}.chip.flutter{top:17%;right:0}.chip.dev{bottom:16%;left:0}.dev b{color:#72ddff;font:700 23px monospace}
+.row{gap:14px}
+.section-head{border-top:1px solid var(--line);padding-top:38px}
+.more{font-size:15px}
+.grid,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:26px 0}
+.card{display:block;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--panel);transition:transform .22s,border-color .22s}
+.card:hover{border-color:#3ea6d8}
+.card section{padding:19px 24px 23px}
+.card p{font-size:16px;margin:4px 0 12px}
+.card em{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1b3048;font-size:21px}
+.card small{display:block;font:13px/1.65 monospace;text-align:start;direction:ltr}
+.media{display:flex;justify-content:center;gap:3%;aspect-ratio:1.86;overflow:hidden;padding:6% 6% 0;background:linear-gradient(125deg,#193f5b,#47687f)}
+.card:nth-child(4n+2) .media{background:linear-gradient(120deg,#4c457d,#313659)}
+.card:nth-child(4n+3) .media{background:linear-gradient(120deg,#195768,#338789)}
+.card:nth-child(4n+4) .media{background:linear-gradient(120deg,#484058,#996c51)}
+.media img{width:100%;height:100%;object-fit:cover;object-position:top;min-width:0;border-radius:12px 12px 0 0;box-shadow:0 0 32px #07132266}
+.phones{padding:4% 0 0}.phones img{width:25%;object-fit:contain;box-shadow:none}
+.intro{padding:55px 0 32px}
+.intro h2{font-size:clamp(20px,2.3vw,29px);color:#91daff}
+.intro h3{font-size:16px}
+.tags{justify-content:flex-start;flex-wrap:wrap;gap:9px;margin:10px 0}
+.tags span{color:#a6e4ff;font:14px/1.65 monospace}
+.gallery a{display:grid;place-items:center;align-self:start;background:var(--panel);border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
 .gallery img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain}
-.gallery .wide{grid-column:1/-1}
-.gallery .vertical{padding:18px}
-article{margin:48px auto;max-width:800px}
+.gallery .wide{grid-column:1/-1}.gallery .wide img{max-height:none}
+.gallery .vertical{padding:18px}.gallery .vertical img{width:auto;max-width:100%}
+article{margin:65px auto;max-width:800px}
 article p{font-size:19px}
-footer{margin-top:70px;padding:36px 0;border-top:1px solid #dce1eb;flex-wrap:wrap}
-@media(max-width:760px){header{flex-wrap:wrap;gap:12px;padding:14px 0}nav{order:3;width:100%;gap:6px}.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:28px;padding:36px 0 55px}.photo{grid-row:1;width:50%;margin:auto}.row{gap:8px}.more{font-size:14px}.intro{padding:35px 0 15px}.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}}
-.pages{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px auto}
-.pages a{border:1px solid #ccd6e5;padding:6px 16px;border-radius:12px}
-.pages a[aria-current]{background:#244ddd;color:white}
-.gallery a{align-self:start}
-.gallery .wide img{max-height:none}
-.gallery .vertical img{width:auto;max-width:100%}
-.card .media:not(.phones) img{object-position:top}
-.card .media{aspect-ratio:1.6}
-@media(min-width:761px){.grid .card{content-visibility:auto;contain-intrinsic-size:auto 525px}}
-@media(max-width:760px){.gallery .vertical img{width:100%;height:auto}.intro{padding-bottom:20px}}
+footer{margin-top:70px;padding:34px 0;border-top:1px solid var(--line);flex-wrap:wrap;color:#b5cae4}
+.pages{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:16px auto 30px}
+.pages a{display:grid;place-items:center;border:1px solid #344760;width:44px;height:44px;border-radius:12px}
+.pages a[aria-current]{background:#65d6ff;color:#071223}
+dialog{border:1px solid #394c64;border-radius:18px;background:#081321;max-width:96vw;padding:10px}
+dialog::backdrop{background:#02070eea}
+dialog img{display:block;max-height:77dvh;max-width:90vw;margin:auto}
+dialog button{cursor:pointer;font:24px Arial;color:white;width:46px;height:46px;background:#1b3048;border:none;border-radius:50%}
+dialog .row{margin-top:10px}body:has(dialog[open]){overflow:hidden}
+@media(max-width:970px){.chip{font-size:13px;padding:9px}.phone{width:218px}.screen img{height:248px}.code{font-size:12px}.hero{gap:2%}.stage:after{width:80%}}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;gap:6px}header nav a[aria-current]:after{bottom:-7px}
+.hero,.grid,.gallery{grid-template-columns:1fr}.hero{gap:24px;padding:38px 0 48px;text-align:center}
+.hero h1{margin-top:4px}.hero p{font-size:16px;margin:10px auto 20px}.actions,.stats{justify-content:center}.stats{margin-top:22px}
+.stage{min-height:330px;max-width:400px;width:100%;margin:auto}.stage:before{inset:-6% 0}.stage:after{width:78%;max-width:290px}
+.phone{width:181px;border-radius:29px;padding:6px}.screen{border-radius:25px}.screen img{height:195px}.code{font-size:10px;padding:0 10px 12px}.chip svg{width:24px}.chip.dev b{font-size:18px}
+.btn,.secondary{padding:8px 16px;font-size:15px}.section-head{padding-top:24px}.more{font-size:14px}.intro{padding:32px 0 14px}
+.gallery{gap:16px}.card section{padding:14px 18px}.tags span{font-size:13px}.gallery img{max-height:560px}article p{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.lookup{position:relative;max-width:660px;margin:0 auto 22px}
+.lookup input{font:inherit;width:100%;padding:10px 16px;background:var(--panel);border:1px solid #374960;border-radius:14px;padding-inline-end:105px}
+.lookup input::placeholder{color:#a4b5cc;font-size:15px}
+.lookup output{position:absolute;inset-inline-end:16px;top:12px;color:var(--blue);font-size:14px}
+#matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
+#matches p{margin:0;color:var(--dim)}
+@media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/badgiran-admin/", "name": "Badgiran Administration | A shared workspace for multiple hotels | Mehdi Noorzehi", "description": "Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.", "image": "https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/">Mehdi<span>.dev</span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" >Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/badgiran-admin/">فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Badgiran Administration</a><h1>Badgiran Administration</h1><h2>A shared workspace for multiple hotels</h2><p>Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/merinos/">Next project · Merinos Rugs ↗</a></article></main>
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/badgiran-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Badgiran Administration</a><h1>Badgiran Administration</h1><h2>A shared workspace for multiple hotels</h2><p>Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/merinos/">Next project · Merinos Rugs ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+ const viewer=document.querySelector('dialog');
+ const photos=[...document.querySelectorAll('.gallery a')];
+ const image=new Image();
+ const buttons=viewer.querySelectorAll('button');
+ let index=0;
+ function show(n){
+  index=(n+photos.length)%photos.length;
+  if(!image.parentNode)viewer.prepend(image);
+  image.alt=photos[index].firstElementChild.alt;
+  image.src=photos[index].href;
+  viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
+ }
+ photos.forEach((a,n)=>a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!viewer.showModal)return;
+  e.preventDefault();
+  show(n);
+  viewer.showModal();
+ });
+ buttons[0].onclick=()=>show(index-1);
+ buttons[1].onclick=()=>show(index+1);
+ buttons[2].onclick=()=>viewer.close();
+ viewer.onkeydown=e=>{
+  if(e.key==='ArrowRight') show(index+1);
+  if(e.key==='ArrowLeft') show(index-1);
+ };
+ viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+})();
+</script></main>
 <footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
