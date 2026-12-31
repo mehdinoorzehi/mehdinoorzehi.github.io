@@ -53,7 +53,10 @@ for en in (0,1):
   nav=''.join(f'<a href="{root}{p}" '+('aria-current="page"' if p==path or (p=='projects/' and path.startswith(p)) else '')+'>'+v+'</a>' for p,v in links)
   alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{base}{x}{path}">' for l,x in [('fa','/'),('en','/en/'),('x-default','/')])
   person=dict(name=name,alternateName=t('Mehdi Noorzehi','مهدی نورزهی'),jobTitle=role,url=base+root,image=base+'/'+profile,sameAs=['https://github.com/mehdinoorzehi','https://www.linkedin.com/in/mehdi-noorzehi-b90419281/'])
-  person['@type']='Person'
+  person.update({'@type':'Person','@id':base+'/#mehdi','affiliation':[
+   {'@type':'Organization','name':org,'url':site,'founder':{'@id':base+'/#mehdi'}}
+   for org,site in [(t('کاما','Kama'),'https://kamateam.ir/'),(t('سکانیک','Sekanik'),'https://sekanik.ir/')]
+  ]})
   data={'@context':'https://schema.org','@type':kind,'url':url,'name':title,'description':desc,'image':base+'/'+str(photo),'inLanguage':lang,'author':person}
   if kind=='ProfilePage':data['mainEntity']=person
   out=Path((root+path).lstrip('/'))/'index.html'
@@ -100,17 +103,26 @@ for en in (0,1):
    cls='vertical' if h>w else 'wide' if n==0 else ''
    gallery+=f'<a class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),n>0)+'</a>'
   nxt=work[(i+1)%len(work)]
-  page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}{back}">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('منبع تصاویر','Image source') if archive else t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2>{note}<div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
+  title=label+' | '+sub
+  if len(title+' | '+name)<=68:title+=' | '+name
+  snippet=label+' — '+sub+'. '+t('تصاویر پروژه و جزئیات پیاده‌سازی با ','Screenshots and implementation details with ')+tech.replace(',',', ')+'.'
+  if archive:snippet=label+' — '+sub+'. '+t('مشاهدهٔ تصاویر آرشیوی و بررسی رابط کاربری این پروژه.','Browse archived screens and explore the interface design.')
+  page(slug,title,snippet,f'''<div class="intro"><a class="more" href="{root}{back}">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('منبع تصاویر','Image source') if archive else t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2>{note}<div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
  def grid(n,start=0):return '<div class="grid">'+''.join(cards[start:start+n])+'</div>'
  cta=f'<a class="btn" href="{root}contact/">{t("گفت‌وگو درباره پروژه","Discuss a project")} ↗</a>'
  allwork=t('همهٔ پروژه‌ها','All projects')
- page('',name+' | '+role,bio,f'''<div class="hero"><div>
+ home_desc=t('مهدی نورزهی، مؤسس کاما و سکانیک، توسعه‌دهنده نرم‌افزار و متخصص فلاتر. نمونه‌کارهای موبایل، وب و پنل‌های مدیریت را با تصاویر و جزئیات فنی ببینید.','Mehdi Noorzehi, founder of Kama and Sekanik, software developer and Flutter specialist. Explore mobile apps, websites and dashboards with screenshots.')
+ page('',name+' | '+role,home_desc,f'''<section class="ventures">
+ <h2>{t('مؤسس کاما و سکانیک','Founder of Kama and Sekanik')}</h2>
+ <div><a href="https://kamateam.ir/" dir="ltr"><b aria-hidden="true">K</b>kamateam.ir <span>↗</span></a>
+ <a href="https://sekanik.ir/" dir="ltr"><b aria-hidden="true">S</b>sekanik.ir <span>↗</span></a></div>
+ </section><div class="hero"><div>
  <span class="eyebrow">MOBILE &amp; WEB DEVELOPER</span>
  <h1>{name}</h1><h2>{role}</h2>
  <p>{t('برای اندروید و iOS اپلیکیشن می‌سازم و فروشگاه‌های آنلاین و پنل‌های مدیریتی توسعه می‌دهم. نمونه‌کارهایم را ببینید یا دربارهٔ پروژه‌تان با من صحبت کنید.','I build Android and iOS apps, online stores and dashboards. Explore my work or tell me about the product you have in mind.')}</p>
  <div class="actions"><a class="btn" href="{root}projects/">{t('مشاهده پروژه‌ها','Explore projects')} <span>↗</span></a><a class="secondary" href="{root}contact/">{t('ارتباط با من','Contact me')}</a></div>
  <div class="stats"><span><strong>{t(str(len(work)).translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹')),len(work))}</strong>{t('نمونه‌کار','projects')}</span><span>{t('فعال از ','Since ')}<strong>{t('۲۰۲۲','2022')}</strong></span></div>
- </div>{device()}</div><div class="row section-head"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more" href="{root}projects/">{allwork} ↗</a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
+ </div>{device()}</div><div class="row section-head"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more btn" href="{root}projects/">{allwork} <span>↗</span></a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
  lead=t('از بهیار و پنل‌های مدیریتی تا حمل‌ونقل شهری، کشاورزی و فروشگاه‌های آنلاین. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','Explore healthcare, business dashboards, urban mobility, farming and online stores. Open a project for screenshots and technical details.')
  catalog=['projects/'+(f'page/{n+1}/' if n else '') for n in range((len(cards)+per_page-1)//per_page)]
  for n,route in enumerate(catalog):
