@@ -5,16 +5,17 @@ from functools import lru_cache
 from PIL import Image
 base='https://mehdinoorzehi.ir'
 assets=Path('assets/work')
-css=Path('_portfolio/main.css').read_text().replace('url(vazir.v1.woff2)',f'url({base}/assets/work/vazir.v1.woff2)')
+font=base64.b64encode(Path('_portfolio/fa.woff2').read_bytes()).decode()
+sheet=Path('_portfolio/main.css').read_text()
 metrics=Path('assets/js/metrics.0e0aed62c5d8.js').read_text()
 thumbs=Path('assets/thumbs')
 thumbs.mkdir(exist_ok=True)
 @lru_cache(None)
-def preview(path,width,inline):
+def preview(path,width,inline,quality=73):
  with Image.open(path) as im:
   im.thumbnail((width, width*2))
   buf=io.BytesIO()
-  im.save(buf,'WEBP',quality=73)
+  im.save(buf,'WEBP',quality=quality)
   data=buf.getvalue()
  if inline:
   return 'data:image/webp;base64,'+base64.b64encode(data).decode()
@@ -26,12 +27,13 @@ urls=[]
 profile='assets/img/profile.fb919b215f04.webp'
 def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
- if path==profile:src=preview(path,410,True)
+ if path==profile:src=preview(path,360,True,65)
  src=src or "/"+str(path)
  return f'<img decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
 for en in (0,1):
  def t(f,e):return (f,e)[en]
  lang=t('fa','en')
+ css=sheet.split('\n',1)[1] if en else sheet.replace('url(vazir.v1.woff2)',f'url(data:font/woff2;base64,{font})')
  root=t('/','/en/')
  name=t('مهدی نورزهی','Mehdi Noorzehi')
  role=t('توسعه‌دهنده نرم‌افزار و متخصص فلاتر','Software developer and Flutter specialist')
@@ -74,7 +76,11 @@ for en in (0,1):
   archive=tech=='archive'
   if archive:tech=t('تصاویر آرشیوی','Archived screens')
   # Lightweight card previews. The original screenshots stay on detail pages.
-  cover=''.join(image(x,label+' — '+sub,True,preview(x,180 if portrait else 560,False)) for x in paths[:3 if portrait else 1])
+  def card_source(x):
+   if i<4:
+    return preview(x,380,True,60)
+   return preview(x,180 if portrait else 560,False)
+  cover=''.join(image(x,label+' — '+sub,True,card_source(x)) for x in paths[:3 if portrait else 1])
   slug='projects/'+key+'/'
   back='projects/'+(f'page/{i//per_page+1}/' if i>=per_page else '')
   cards.append(f'<a class="card" href="{root}{slug}"><div class="media {"phones" if portrait else ""}">{cover}</div><section><div class="row"><h3>{label}</h3><em>↗</em></div><p>{sub}</p><small dir="ltr">{tech.replace(",", " · ")}</small></section></a>')
@@ -86,7 +92,7 @@ for en in (0,1):
   for n,x in enumerate(paths):
    w,h=Image.open(x).size
    cls='vertical' if h>w else 'wide' if n==0 else ''
-   placeholder=f' style="background:center/contain no-repeat url({preview(x,240,True)})"' if n==0 and h<=w else ''
+   placeholder=f' style="background:center/contain no-repeat url({preview(x,340,True,54)})"' if n==0 and h<=w else ''
    gallery+=f'<a{placeholder} class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),True)+'</a>'
   nxt=work[(i+1)%len(work)]
   page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}{back}">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('منبع تصاویر','Image source') if archive else t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2>{note}<div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
@@ -106,10 +112,11 @@ for en in (0,1):
   heading=allwork+(' · '+t('صفحه ','Page ')+str(n+1) if n else '')
   summary=t('نمونه‌کارهای این صفحه','On this page')+' — '+', '.join(item[1+en] for item in work[start:start+per_page])
   listing=grid(per_page,start)
-  # Inline just the first small preview on catalog pages.
+  # Give subsequent catalog pages a self-contained lead card.
   first=sorted(assets.glob(work[start][0]+'.*.webp'))[0]
   w,h=Image.open(first).size
-  listing=listing.replace(preview(first,180 if h>w else 560,False),preview(first,180 if h>w else 460,True),1)
+  if start:
+   listing=listing.replace(preview(first,180 if h>w else 560,False),preview(first,180 if h>w else 380,True,60),1)
   page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+pager+listing+pager,kind='CollectionPage')
  page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div><div class="photo">{image(profile,name,False)}</div></div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
  msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
