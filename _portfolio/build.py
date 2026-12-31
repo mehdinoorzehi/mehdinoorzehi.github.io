@@ -24,7 +24,7 @@ def preview(path,width,inline,quality=73):
  return '/'+str(dest)
 work=[s.split('|') for s in Path('_portfolio/work.txt').read_text().splitlines()]
 urls=[]
-portraits=['assets/portraits/mehdi-noorzehi-'+key+'.v1.webp' for key in ('office','courtyard','formal','arch')]
+portraits=['assets/portraits/mehdi-noorzehi-'+key+'.v2.webp' for key in ('office','courtyard','formal','arch')]
 profile=portraits[2]
 def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
@@ -123,7 +123,7 @@ for en in (0,1):
  photos=''
  for i,(file,caption) in enumerate(zip(portraits,captions)):
   mode=t('بازطراحی با هوش مصنوعی','AI-assisted edit') if i<2 else t('عکس ارسالی','Original portrait')
-  photos+=f'<figure><a href="/{file}">{image(file,caption,i>1,"/"+file)}</a><figcaption><small>{mode}</small><br>{caption}</figcaption></figure>'
+  photos+=f'<figure><a data-full="true" href="/{file.replace('.v2.', '.v1.')}">{image(file,caption,i>1,"/"+file)}</a><figcaption><small>{mode}</small><br>{caption}</figcaption></figure>'
  heading=t('تصاویر مهدی نورزهی','Photos of Mehdi Noorzehi')
  intro=t('پرتره‌های مهدی نورزهی، مؤسس کاما و سکانیک. دو قاب اول با هوش مصنوعی و بر اساس دو عکس پایین صفحه ساخته شده‌اند.','Portraits of Mehdi Noorzehi, founder of Kama and Sekanik. The first two scenes are AI-assisted edits based on the two photos below.')
  page('photos/',heading+' | '+t('گالری شخصی','Portrait gallery'),intro,f'<div class="intro"><h1>{heading}</h1><p>{intro}</p></div><div class="gallery">{photos}</div>',profile,'ImageGallery')

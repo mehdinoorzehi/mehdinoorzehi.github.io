@@ -7,10 +7,10 @@ function gallery(){
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
-  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
+  image.onerror=()=>{image.onerror=null;image.src=photos[index].dataset.full ? photo.src : 'https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
-  image.src=photo.naturalWidth ? photo.src : photos[index].href;
+  image.src=photos[index].dataset.full ? photos[index].href : photo.naturalWidth ? photo.src : photos[index].href;
   viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
  }
  photos.forEach((a,n)=>a.onclick=e=>{
