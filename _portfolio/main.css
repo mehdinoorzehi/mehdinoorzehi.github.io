@@ -135,6 +135,10 @@ main:focus{outline:none}
 .gallery figure{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .gallery figure a{border:0;border-radius:0}
 .gallery figure img{aspect-ratio:3/2;object-fit:cover;object-position:50% 22%;background-size:cover}
-.gallery figure:nth-child(n+3) img{aspect-ratio:4/5}
+.gallery .frame-1 img{aspect-ratio:4/5}
 .gallery figcaption{padding:14px 22px 20px}
 .stats,footer{flex-wrap:wrap}
+
+.gallery figure:not(.frame-0,.frame-1) img{aspect-ratio:1;object-position:center}
+.gallery figure a:hover img{filter:brightness(1.07)}
+.gallery figcaption{font-size:16px;line-height:1.8}

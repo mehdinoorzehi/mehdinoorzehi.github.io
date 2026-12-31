@@ -24,7 +24,7 @@ def preview(path,width,inline,quality=73):
  return '/'+str(dest)
 work=[s.split('|') for s in Path('_portfolio/work.txt').read_text().splitlines()]
 urls=[]
-portraits=['assets/portraits/mehdi-noorzehi-'+key+'.v2.webp' for key in ('office','courtyard','formal','arch')]
+portraits=['assets/portraits/mehdi-noorzehi-'+key+'.v2.webp' for key in ('office','courtyard','formal','arch','library','coast','skyline','forest','cafe','dunes','mono','museum')]
 profile=portraits[2]
 def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
@@ -119,13 +119,21 @@ for en in (0,1):
   t('مهدی نورزهی با کت خاکستری در قاب دفتر کار','Mehdi Noorzehi in a grey suit against a studio backdrop'),
   t('مهدی نورزهی با عینک آفتابی در حیاطی با طاق‌های سفید','Mehdi Noorzehi in sunglasses against white courtyard arches'),
   t('پرترهٔ رسمی مهدی نورزهی، توسعه‌دهنده نرم‌افزار','Formal portrait of software developer Mehdi Noorzehi'),
-  t('مهدی نورزهی در حال قدم زدن زیر طاق آجری','Mehdi Noorzehi walking under a brick arch')]
+  t('مهدی نورزهی در حال قدم زدن زیر طاق آجری','Mehdi Noorzehi walking under a brick arch'),
+  t('مهدی نورزهی با کتابی باز کنار پنجرهٔ کتابخانه','Mehdi Noorzehi with an open book by a library window'),
+  t('مهدی نورزهی با پیراهن سفید در منظرهٔ قایق‌های بادبانی','Mehdi Noorzehi in white against a bay of sailboats'),
+  t('مهدی نورزهی با پالتوی تیره و چراغ‌های شهر در غروب','Mehdi Noorzehi in a charcoal coat against the city at dusk'),
+  t('مهدی نورزهی با کوله‌پشتی در مسیر جنگلی مه‌آلود','Mehdi Noorzehi with a backpack on a misty forest trail'),
+  t('مهدی نورزهی پشت میز کافه با لپ‌تاپ و اسپرسو','Mehdi Noorzehi at a café table with a laptop and espresso'),
+  t('مهدی نورزهی در قاب غروب و تپه‌های شنی','Mehdi Noorzehi framed by sand dunes at sunset'),
+  t('پرترهٔ سیاه‌وسفید مهدی نورزهی با نور جانبی','Black and white portrait of Mehdi Noorzehi in side light'),
+  t('مهدی نورزهی با کاپشن مشکی در کنار سازهٔ قرمز','Mehdi Noorzehi in a black jacket beside a red steel sculpture')]
  photos=''
- for i,(file,caption) in enumerate(zip(portraits,captions)):
-  mode=t('بازطراحی با هوش مصنوعی','AI-assisted edit') if i<2 else t('عکس ارسالی','Original portrait')
-  photos+=f'<figure><a data-full="true" href="/{file.replace('.v2.', '.v1.')}">{image(file,caption,i>1,"/"+file)}</a><figcaption><small>{mode}</small><br>{caption}</figcaption></figure>'
+ for i,index in enumerate([4,5,6,7,8,9,10,11,0,1,2,3]):
+  file,caption=portraits[index],captions[index]
+  photos+=f'<figure class="frame-{index//2}"><a data-full="true" href="/{file.replace('.v2.', '.v1.')}">{image(file,caption,i>1,"/"+file)}</a><figcaption>{caption}</figcaption></figure>'
  heading=t('تصاویر مهدی نورزهی','Photos of Mehdi Noorzehi')
- intro=t('پرتره‌های مهدی نورزهی، مؤسس کاما و سکانیک. دو قاب اول با هوش مصنوعی و بر اساس دو عکس پایین صفحه ساخته شده‌اند.','Portraits of Mehdi Noorzehi, founder of Kama and Sekanik. The first two scenes are AI-assisted edits based on the two photos below.')
+ intro=t('دوازده پرتره از مهدی نورزهی، مؤسس کاما و سکانیک، از فضای کتابخانه و کافه تا ساحل و کویر. برای دیدن هر عکس در اندازهٔ بزرگ‌تر روی آن بزنید.','Twelve portraits of Mehdi Noorzehi, founder of Kama and Sekanik, from a library and café to the coast and desert. Select a portrait to enlarge it.')
  page('photos/',heading+' | '+t('گالری شخصی','Portrait gallery'),intro,f'<div class="intro"><h1>{heading}</h1><p>{intro}</p></div><div class="gallery">{photos}</div>',profile,'ImageGallery')
  home_desc=t('مهدی نورزهی، مؤسس کاما و سکانیک، توسعه‌دهنده نرم‌افزار و متخصص فلاتر. نمونه‌کارهای موبایل، وب و پنل‌های مدیریت را با تصاویر و جزئیات فنی ببینید.','Mehdi Noorzehi, founder of Kama and Sekanik, software developer and Flutter specialist. Explore mobile apps, websites and dashboards with screenshots.')
  page('',name+' | '+role,home_desc,f'''<section class="ventures">

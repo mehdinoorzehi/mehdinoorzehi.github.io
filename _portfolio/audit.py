@@ -76,7 +76,7 @@ if live:
     verify(base+'/image-sitemap.xml',Path('image-sitemap.xml'))
 for item in gallery_map:
     images = item.findall('{*}image/{*}loc')
-    assert len({entry.text for entry in images})==4
+    assert len({entry.text for entry in images})==12
     gallery = (Path('.'+item.find('{*}loc').text.removeprefix(base))/'index.html').read_text()
     for entry in images:
         file = entry.text.removeprefix(base)
