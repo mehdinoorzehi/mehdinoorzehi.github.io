@@ -2,30 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://mehdinoorzehi.github.io/</loc>
-    <lastmod>2026-06-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://mehdinoorzehi.ir/</loc>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
-      <image:loc>https://mehdinoorzehi.github.io/assets/img/profile.jpg</image:loc>
-      <image:title>Mehdi Noorzehi — مهدی نورزهی Flutter Developer</image:title>
-      <image:caption>Official profile photo of Mehdi Noorzehi, Flutter mobile developer</image:caption>
+      <image:loc>https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://mehdinoorzehi.github.io/assets/img/projects/20240323_101709_0002.png</image:loc>
-      <image:title>Social IV by Mehdi Noorzehi</image:title>
+      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/20240323_101709_0002.d61ceda5748f.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://mehdinoorzehi.github.io/assets/img/projects/1_20240323_094523_0000.png</image:loc>
-      <image:title>Easy Todo by Mehdi Noorzehi</image:title>
+      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1_20240323_094523_0000.7a3f1978ed62.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://mehdinoorzehi.github.io/assets/img/projects/1r.png</image:loc>
-      <image:title>Radin Chat UI by Mehdi Noorzehi</image:title>
+      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1r.eca7fc0c89de.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://mehdinoorzehi.github.io/assets/img/projects/1.png</image:loc>
-      <image:title>Blog Club by Mehdi Noorzehi</image:title>
+      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1.fd8979c6f143.webp</image:loc>
     </image:image>
   </url>
 </urlset>

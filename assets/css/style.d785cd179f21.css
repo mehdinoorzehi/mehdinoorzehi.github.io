@@ -60,64 +60,6 @@ img {
   display: block;
 }
 
-/* ── Splash (Hot Reload inspired) ── */
-.splash {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  background: var(--flutter-dark);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem;
-  transition: opacity 0.5s var(--ease-out), visibility 0.5s;
-}
-
-.splash.hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.splash-logo {
-  width: 64px;
-  height: 64px;
-  animation: splashPulse 1.2s var(--ease-out) infinite;
-}
-
-.splash-text {
-  font-size: 0.85rem;
-  color: var(--flutter-muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.splash-bar {
-  width: 120px;
-  height: 3px;
-  background: var(--flutter-border);
-  border-radius: var(--radius-full);
-  overflow: hidden;
-}
-
-.splash-bar-fill {
-  height: 100%;
-  background: var(--gradient-flutter);
-  border-radius: var(--radius-full);
-  animation: splashLoad 0.8s var(--ease-out) forwards;
-}
-
-@keyframes splashPulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.08); opacity: 0.85; }
-}
-
-@keyframes splashLoad {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
 /* ── Background ── */
 .bg-grid {
   position: fixed;
@@ -1056,41 +998,6 @@ footer {
   border-top: 1px solid var(--flutter-border);
 }
 
-/* ── Scroll reveal ── */
-.reveal {
-  opacity: 0;
-  transform: translateY(32px);
-  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* ── Snackbar ── */
-.snackbar {
-  position: fixed;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%) translateY(100px);
-  background: var(--flutter-card);
-  border: 1px solid var(--flutter-border);
-  padding: 0.75rem 1.5rem;
-  border-radius: var(--radius-full);
-  font-size: 0.875rem;
-  box-shadow: var(--shadow-3);
-  z-index: 200;
-  opacity: 0;
-  transition: transform 0.4s var(--ease-spring), opacity 0.4s;
-  pointer-events: none;
-}
-
-.snackbar.show {
-  transform: translateX(-50%) translateY(0);
-  opacity: 1;
-}
-
 /* ── Responsive ── */
 @media (max-width: 768px) {
   .nav-links {
@@ -1168,3 +1075,5 @@ footer {
     scroll-behavior: auto;
   }
 }
+
+section[id] { scroll-margin-top: 76px; }

@@ -1,27 +1,25 @@
 (function () {
   'use strict';
 
-  const splash = document.getElementById('splash');
   const appBar = document.querySelector('.app-bar');
   const navLinks = document.querySelector('.nav-links');
   const navToggle = document.querySelector('.nav-toggle');
   const sections = document.querySelectorAll('section[id]');
   const navItems = document.querySelectorAll('.nav-links a');
-  const reveals = document.querySelectorAll('.reveal');
   const skillFills = document.querySelectorAll('.skill-fill');
   const serviceItems = document.querySelectorAll('.service-item');
   const fab = document.getElementById('fab');
-  const snackbar = document.getElementById('snackbar');
 
-  /* Splash — Hot Reload inspired */
-  window.addEventListener('load', () => {
-    setTimeout(() => splash?.classList.add('hidden'), 600);
-  });
-
+  let scheduled = false;
   /* App bar scroll shadow */
   window.addEventListener('scroll', () => {
-    appBar?.classList.toggle('scrolled', window.scrollY > 20);
-    updateActiveNav();
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      appBar?.classList.toggle('scrolled', window.scrollY > 20);
+      updateActiveNav();
+    });
   }, { passive: true });
 
   /* Mobile nav */
@@ -31,7 +29,10 @@
   });
 
   navItems.forEach(link => {
-    link.addEventListener('click', () => navLinks?.classList.remove('open'));
+    link.addEventListener('click', () => {
+      navLinks?.classList.remove('open');
+      navToggle?.setAttribute('aria-expanded', 'false');
+    });
   });
 
   /* Active nav highlight */
@@ -45,18 +46,6 @@
       link.classList.toggle('active', link.getAttribute('href') === '#' + current);
     });
   }
-
-  /* Scroll reveal */
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-  reveals.forEach(el => revealObserver.observe(el));
 
   /* Skill bars animate on view */
   const skillObserver = new IntersectionObserver(entries => {
@@ -100,14 +89,6 @@
   fab?.addEventListener('click', () => {
     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
   });
-
-  /* Snackbar helper */
-  window.showSnackbar = function (msg) {
-    if (!snackbar) return;
-    snackbar.textContent = msg;
-    snackbar.classList.add('show');
-    setTimeout(() => snackbar.classList.remove('show'), 2800);
-  };
 
   updateActiveNav();
 })();
