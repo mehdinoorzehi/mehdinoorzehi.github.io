@@ -1,23 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://mehdinoorzehi.ir/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <image:image>
-      <image:loc>https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/20240323_101709_0002.d61ceda5748f.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1_20240323_094523_0000.7a3f1978ed62.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1r.eca7fc0c89de.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://mehdinoorzehi.ir/assets/img/projects/1.fd8979c6f143.webp</image:loc>
-    </image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://mehdinoorzehi.ir/projects/shahryar/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/kariminia/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/aban/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/badgiran/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/tainer/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/mahguard/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/armax/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/radin/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/todo/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/blog/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/sekanik/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/social-iv/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/projects/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/about/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/contact/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/shahryar/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/kariminia/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/aban/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/badgiran/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/tainer/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/mahguard/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/armax/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/radin/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/todo/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/blog/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/sekanik/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/social-iv/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/projects/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/about/</loc></url>
+<url><loc>https://mehdinoorzehi.ir/en/contact/</loc></url>
 </urlset>

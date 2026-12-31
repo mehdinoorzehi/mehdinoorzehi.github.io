@@ -1,0 +1,82 @@
+from pathlib import Path
+from html import escape
+import json,hashlib
+from PIL import Image
+base='https://mehdinoorzehi.ir'
+assets=Path('assets/work')
+css=Path('_portfolio/main.css').read_bytes()
+style=assets/('main.'+hashlib.sha256(css).hexdigest()[:10]+'.css')
+style.write_bytes(css)
+work=[s.split('|') for s in Path('_portfolio/work.txt').read_text().splitlines()]
+urls=[]
+profile='assets/img/profile.fb919b215f04.webp'
+def image(path,alt,lazy=True):
+ w,h=Image.open(path).size
+ return f'<img src="/{path}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
+for en in (0,1):
+ def t(f,e):return (f,e)[en]
+ lang=t('fa','en')
+ root=t('/','/en/')
+ name=t('مهدی نورزهی','Mehdi Noorzehi')
+ role=t('توسعه‌دهنده نرم‌افزار و متخصص فلاتر','Software developer and Flutter specialist')
+ bio=t('اپلیکیشن موبایل، وب‌سایت و پنل مدیریت می‌سازم. تخصص اصلی‌ام فلاتر است و از طراحی رابط کاربری تا اتصال به سرویس‌های سمت سرور روی محصول کار می‌کنم.','I build mobile apps, websites and dashboards. Flutter is my specialty. My work ranges from interface design to connecting apps with backend services.')
+ projects=t('پروژه‌ها','Projects')
+ contact=t('تماس','Contact')
+ about=t('درباره من','About')
+ links=[('',t('خانه','Home')),('projects/',projects),('about/',about),('contact/',contact)]
+ def page(path,title,desc,body,photo=profile,kind='WebPage'):
+  url=base+root+path
+  urls.append(url)
+  nav=''.join(f'<a href="{root}{p}" '+('aria-current="page"' if p==path else '')+'>'+v+'</a>' for p,v in links)
+  alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{base}{x}{path}">' for l,x in [('fa','/'),('en','/en/'),('x-default','/')])
+  person=dict(name=name,alternateName=t('Mehdi Noorzehi','مهدی نورزهی'),jobTitle=role,url=base+root,image=base+'/'+profile,sameAs=['https://github.com/mehdinoorzehi','https://www.linkedin.com/in/mehdi-noorzehi-b90419281/'])
+  person['@type']='Person'
+  data={'@context':'https://schema.org','@type':kind,'url':url,'name':title,'description':desc,'image':base+'/'+str(photo),'inLanguage':lang,'author':person}
+  if kind=='ProfilePage':data['mainEntity']=person
+  out=Path((root+path).lstrip('/'))/'index.html'
+  out.parent.mkdir(exist_ok=True,parents=True)
+  out.write_text(f'''<!doctype html>
+<html lang="{lang}" dir="{t('rtl','ltr')}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
+<link rel="canonical" href="{url}">{alt}
+<meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}/{photo}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/{style}"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
+<body><header><a class="logo" dir="ltr" href="{root}">Mehdi<span>.dev</span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{t('English','فارسی')}</a></header>
+<main>{body}</main>
+<footer><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
+<script defer src="/assets/js/metrics.0e0aed62c5d8.js"></script></body></html>''')
+ cards=[]
+ for i,row in enumerate(work):
+  key,fa,eng,tech,short,long,detail,text=row
+  label=t(fa,eng)
+  sub=t(short,long)
+  desc=t(detail,text)
+  paths=sorted(assets.glob(key+'.*.webp'))
+  portrait=Image.open(paths[0]).height>Image.open(paths[0]).width
+  cover=''.join(image(x,label+' — '+sub,i>1) for x in paths[:3 if portrait else 1])
+  slug='projects/'+key+'/'
+  cards.append(f'<a class="card" href="{root}{slug}"><div class="media {"phones" if portrait else ""}">{cover}</div><section><div class="row"><h3>{label}</h3><em>↗</em></div><p>{sub}</p><small dir="ltr">{tech.replace(",", " · ")}</small></section></a>')
+  tags=''.join(f'<span>{x}</span>' for x in tech.split(','))
+  gallery=''
+  for n,x in enumerate(paths):
+   w,h=Image.open(x).size
+   cls='vertical' if h>w else 'wide' if n==0 else ''
+   gallery+=f'<a class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),n>0)+'</a>'
+  nxt=work[(i+1)%len(work)]
+  page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}projects/">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2><div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
+ def grid(n):return '<div class="grid">'+''.join(cards[:n])+'</div>'
+ cta=f'<a class="btn" href="{root}contact/">{t("گفت‌وگو درباره پروژه","Discuss a project")} ↗</a>'
+ allwork=t('همهٔ پروژه‌ها','All projects')
+ page('',name+' | '+role,bio,f'''<div class="hero"><div><small dir="ltr">FLUTTER ・ WEB ・ MOBILE</small><h1>{name}</h1><h2>{role}</h2><p>{bio}</p><a class="btn" href="{root}projects/">{t('مشاهده نمونه‌کارها','Explore my work')} ↗</a> <a href="{root}about/">{about}</a></div><div class="photo">{image(profile,name,False)}</div></div><div class="row"><h2>{t('پروژه‌های منتخب','Selected projects')}</h2><a class="more" href="{root}projects/">{allwork} ↗</a></div>{grid(4)}<article>{cta}</article>''',kind='ProfilePage')
+ lead=t('از حمل‌ونقل شهری و کشاورزی هوشمند تا گردشگری و امنیت خانه. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.','From urban mobility and smart farming to tourism and home security. Open a project for screenshots and technical details.')
+ page('projects/',allwork+' | '+name,lead,f'<div class="intro"><h1>{allwork}</h1><p>{lead}</p></div>'+grid(len(cards)),kind='CollectionPage')
+ page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div><div class="photo">{image(profile,name,False)}</div></div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
+ msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
+ page('contact/',contact+' | '+name,msg,f'''<article><small>{name}</small><h1>{t('از پروژه‌تان بگویید','Tell me about your project')}</h1><p>{msg}</p><a class="btn" href="https://t.me/mehdinoorzehi">Telegram ↗</a><a class="btn" href="https://www.linkedin.com/in/mehdi-noorzehi-b90419281/">LinkedIn ↗</a><p><a href="https://cvbuilder.me/Resume/en/42879b9f-c877-4532-ac4d-8799b276d8b8?template=Template20">{t('مشاهده رزومه','View résumé')} ↗</a></p></article>''',kind='ContactPage')
+Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+x+'</loc></url>\n' for x in urls)+'</urlset>')
+# Both hosts share the same versioned CDN assets.
+if __import__('os').environ.get('LOCAL') != '1':
+ for url in urls:
+  file=Path(url[len(base)+1:])/'index.html'
+  file.write_text(file.read_text().replace('="/assets/', '="'+base+'/assets/'))
