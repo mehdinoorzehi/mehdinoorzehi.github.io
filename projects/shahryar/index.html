@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/shahryar/", "name": "شهریار | دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر | مهدی نورزهی", "description": "مسیر را از انتخاب شهر در وب‌سایت شروع کردم. در اپ، نقشه برای پیدا کردن ایستگاه و اسکن کد برای انتخاب دوچرخه در دسترس است. خرید بسته و پیدا کردن پارکینگ هم در همان اپ انجام می‌شود.", "image": "https://mehdinoorzehi.ir/assets/work/shahryar.0.v1.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/shahryar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/">پروژه‌ها / شهریار</a><h1>شهریار</h1><h2>دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر</h2><p>مسیر را از انتخاب شهر در وب‌سایت شروع کردم. در اپ، نقشه برای پیدا کردن ایستگاه و اسکن کد برای انتخاب دوچرخه در دسترس است. خرید بسته و پیدا کردن پارکینگ هم در همان اپ انجام می‌شود.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span><span>Dio</span><span>Flutter Map</span><span>JavaScript</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/shahryar.0.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/shahryar.0.v1.webp" width="1360" height="830" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/shahryar.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/shahryar.1.v1.webp" width="1360" height="830" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/shahryar.2.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/shahryar.2.v2.webp" width="1100" height="671" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 3" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.ir/assets/work/shahryar.3.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/shahryar.3.v1.webp" width="652" height="1450" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 4" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.ir/assets/work/shahryar.4.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/shahryar.4.v1.webp" width="652" height="1450" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 5" loading="lazy"></a></div><article><a class="btn" href="/projects/mining/">پروژه بعدی · عملیات معدن ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/shahryar/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/">پروژه‌ها / شهریار</a><h1>شهریار</h1><h2>دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر</h2><p>مسیر را از انتخاب شهر در وب‌سایت شروع کردم. در اپ، نقشه برای پیدا کردن ایستگاه و اسکن کد برای انتخاب دوچرخه در دسترس است. خرید بسته و پیدا کردن پارکینگ هم در همان اپ انجام می‌شود.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span><span>Dio</span><span>Flutter Map</span><span>JavaScript</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/shahryar.0.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBQCdASogABQAPxF4sVKsJySisBgIAYAiCUATpfXgHRsXrpnoulMjv9PSnNDwXgNgAP7nFC3gW6x1qsVt7hxwObOjolTDmQjcNdIKRT5TcHtoNciMCvXvIZuGeDVpqRdxh4wGnf575ZABSHErZgAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/shahryar.0.v1.webp" width="1360" height="830" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/shahryar.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASogABQAPwVsq1ArpiOisAwBcCCJQBibBDv7n1WpSWMiYigNYP2jJZRAAP7tTUuYv1XTvv7XBBbg3bYCh9xq1udHFxOvoikcC+ssUbbVWGJ69OH2za37Ltqekh7rFv65SGlu2U1J8IipTswyUNMCZvsfVxKVTdQhwlsAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/shahryar.1.v1.webp" width="1360" height="830" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/shahryar.2.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACwBACdASogABQAPxF2sFAsJ6SisAgBgCIJZQDN/CHgoJ76yTrAvsxm5X/lLKAAAP7tOBeVG8zphoj0Ct2VoXyHTzMFYac0G6SV4Ab24Po6PQtD5+0ez+R9X1jbk2qETe9ui85awIs2+0p0TvAaIadIBZnuxzk8TcnCM0TE9BRyYG1I5w+GW0Q4rZ2UQyjiZKW0l7AAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/shahryar.2.v2.webp" width="1100" height="671" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 3" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.github.io/assets/work/shahryar.3.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBwCdASodAEAAPw1srFAsJaQit/VYAYAhiWMAyYhCDl6eVyveWLEk70yxXFUNnMIC2AvqFCNheCvtdZqnGayWyRtQAAD+6tyC5p0c0xhJKOHEiI2mwjxyuAAanVkKneH/hUoBBTVj1d96T5qqJzmtkY1h6MoE5uXOXgv0sLeVak4eEsgn/2Ac9kKgYF1K4HLTdV5wL4LWKEo/bAeFajv8y9rFHCEt0RulqfGwIeDmXlbjQqW9NCLyPhuWpe1AhM5EvJmiEIUt1e5lw1lFHdCU20mHZzqy6Nqv5il84rt2OPszYQQBG3/c0wAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/shahryar.3.v1.webp" width="652" height="1450" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 4" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.github.io/assets/work/shahryar.4.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBgCdASodAEAAPxF0sFEsJqSisBgKAYAiCWVpZVcIq6JHZo7Zqyzw/9pZea9ZCyr3vzelonXXXzSELwAA/vAWQ4VxjF24fx6sdvqI0U7GlL89mfxt4okT1au8IQFXFN98ABn9MLWgmH7vIXgVevlrKx1mLet6WD5grg3wE9HggW28cayVu3scuj5Md9nxEdNMz5GpFaFAS4eoTaX2MrV/s5tJCPCB5fCo/4yQhXnqvdFGQ02SAgjX721c/dwGRcagAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/shahryar.4.v1.webp" width="652" height="1450" alt="شهریار — دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر · 5" loading="lazy"></a></div><article><a class="btn" href="/projects/mining/">پروژه بعدی · عملیات معدن ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

@@ -1,4 +1,4 @@
-(() => {
+function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -7,6 +7,7 @@
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -26,4 +27,4 @@
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
+}

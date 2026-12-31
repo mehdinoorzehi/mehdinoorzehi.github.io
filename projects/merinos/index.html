@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/merinos/", "name": "فرش مرینوس | فروشگاه فرش و راهنمای انتخاب برای خانه | مهدی نورزهی", "description": "خریدار می‌تواند از صفحهٔ نخست وارد مجموعهٔ فرش‌ها شود، با تفاوت محصولات دستباف و ماشینی آشنا شود و راهنمای انتخاب فرش برای فضای خانه را ببیند. بخش مدیریت کاتالوگ در پنلی مستقل قرار دارد.", "image": "https://mehdinoorzehi.ir/assets/work/merinos.0.424525f233.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/merinos/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/2/">پروژه‌ها / فرش مرینوس</a><h1>فرش مرینوس</h1><h2>فروشگاه فرش و راهنمای انتخاب برای خانه</h2><p>خریدار می‌تواند از صفحهٔ نخست وارد مجموعهٔ فرش‌ها شود، با تفاوت محصولات دستباف و ماشینی آشنا شود و راهنمای انتخاب فرش برای فضای خانه را ببیند. بخش مدیریت کاتالوگ در پنلی مستقل قرار دارد.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>PHP</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/merinos.0.424525f233.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/merinos.0.424525f233.webp" width="980" height="630" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/merinos.1.f786bd44b0.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/merinos.1.f786bd44b0.webp" width="1380" height="887" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/merinos.2.7cefaa9601.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/merinos.2.7cefaa9601.webp" width="1380" height="887" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 3" loading="lazy"></a></div><article><a class="btn" href="/projects/merinos-admin/">پروژه بعدی · پنل مرینوس ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/merinos/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/2/">پروژه‌ها / فرش مرینوس</a><h1>فرش مرینوس</h1><h2>فروشگاه فرش و راهنمای انتخاب برای خانه</h2><p>خریدار می‌تواند از صفحهٔ نخست وارد مجموعهٔ فرش‌ها شود، با تفاوت محصولات دستباف و ماشینی آشنا شود و راهنمای انتخاب فرش برای فضای خانه را ببیند. بخش مدیریت کاتالوگ در پنلی مستقل قرار دارد.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>PHP</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/merinos.0.424525f233.webp"><img style="background-image:url(data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASogABUAPwluqlArpqOisAwBcCEJZwC3uCHXYJcd4znyDG6AAP7rFpF3QxiTJtmliyPJCxntC3/20Cp2Tj/zGczkLHq3TuDxiHvhNgyybjCF9Zdlk3SH3hkPec9I7Na/FPKUGiAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/merinos.0.424525f233.webp" width="980" height="630" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/merinos.1.f786bd44b0.webp"><img style="background-image:url(data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASogABUAPvVgplAqpaOit+gBUB6JYwC3uEQUCGO/gMkEVmgAAP7wM0QBnVuY4ZyTP+gVzCVUUouVi20/+ZZwdouIvwEjBL7TwC31yrvG7hCG4gVkKuLL7HutyEE7pDwR6exf9j6g2rvuOO5wAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/merinos.1.f786bd44b0.webp" width="1380" height="887" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/merinos.2.7cefaa9601.webp"><img style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASogABUAPxF0tFMsJiUisBgIAYAiCWcAz2QXzmXAI1hAAAD+75E/eYCj7X6i3t/ibUuX3dcpnSPluw2H2RjyfvJfrNiSOXAqw34AAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/merinos.2.7cefaa9601.webp" width="1380" height="887" alt="فرش مرینوس — فروشگاه فرش و راهنمای انتخاب برای خانه · 3" loading="lazy"></a></div><article><a class="btn" href="/projects/merinos-admin/">پروژه بعدی · پنل مرینوس ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

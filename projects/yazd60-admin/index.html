@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/yazd60-admin/", "name": "پنل یزد ۶۰ | پیگیری سفارش‌های رستوران و گزارش روزانه | مهدی نورزهی", "description": "مدیر فروش امروز، تعداد سفارش‌های منتظر و غذاهای پرفروش را در داشبورد می‌بیند. از نمای سفارش‌ها می‌تواند وضعیت‌های مختلف را جدا بررسی کند. مدیریت منو، مشتری‌ها و محدوده‌های ارسال هم در دسترس است.", "image": "https://mehdinoorzehi.ir/assets/work/yazd60-admin.0.ec120451f8.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/yazd60-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/3/">پروژه‌ها / پنل یزد ۶۰</a><h1>پنل یزد ۶۰</h1><h2>پیگیری سفارش‌های رستوران و گزارش روزانه</h2><p>مدیر فروش امروز، تعداد سفارش‌های منتظر و غذاهای پرفروش را در داشبورد می‌بیند. از نمای سفارش‌ها می‌تواند وضعیت‌های مختلف را جدا بررسی کند. مدیریت منو، مشتری‌ها و محدوده‌های ارسال هم در دسترس است.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>PHP</span><span>JavaScript</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/yazd60-admin.0.ec120451f8.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/yazd60-admin.0.ec120451f8.webp" width="1380" height="887" alt="پنل یزد ۶۰ — پیگیری سفارش‌های رستوران و گزارش روزانه · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/yazd60-admin.1.7daa1f237f.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/yazd60-admin.1.7daa1f237f.webp" width="1380" height="887" alt="پنل یزد ۶۰ — پیگیری سفارش‌های رستوران و گزارش روزانه · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/kariminia-admin/">پروژه بعدی · مدیریت هلدینگ کریمی‌نیا ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/yazd60-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/3/">پروژه‌ها / پنل یزد ۶۰</a><h1>پنل یزد ۶۰</h1><h2>پیگیری سفارش‌های رستوران و گزارش روزانه</h2><p>مدیر فروش امروز، تعداد سفارش‌های منتظر و غذاهای پرفروش را در داشبورد می‌بیند. از نمای سفارش‌ها می‌تواند وضعیت‌های مختلف را جدا بررسی کند. مدیریت منو، مشتری‌ها و محدوده‌های ارسال هم در دسترس است.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>PHP</span><span>JavaScript</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/yazd60-admin.0.ec120451f8.webp"><img style="background-image:url(data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASogABUAPwluqlArpqOisAwBcCEJY2l5P+GCAGtg65TQuEgmZEAA/u+T3tF1HO/Z6uZBeYNdu/GPWoqw1xIUZ2Mih6R8JSqcptHlzzKdXd7z8ggMEJ5/ynrvQCdgQ8bzSwY1AY7Eb79OYSL9vq1GgAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/yazd60-admin.0.ec120451f8.webp" width="1380" height="887" alt="پنل یزد ۶۰ — پیگیری سفارش‌های رستوران و گزارش روزانه · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/yazd60-admin.1.7daa1f237f.webp"><img style="background-image:url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASogABUAPwlurVArpqQit/VYAXAhCWUApxRMXktSTVBAVycAAP7wqTuhIXyDR92bwgTQU2iLTHF18onWs+vTpaBNEeglhE/NYfL0DNxzAbGo3Nv3dtxIAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/yazd60-admin.1.7daa1f237f.webp" width="1380" height="887" alt="پنل یزد ۶۰ — پیگیری سفارش‌های رستوران و گزارش روزانه · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/kariminia-admin/">پروژه بعدی · مدیریت هلدینگ کریمی‌نیا ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

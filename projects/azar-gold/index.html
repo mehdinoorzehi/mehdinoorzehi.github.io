@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/azar-gold/", "name": "آذر گلد | نمونهٔ رابط فروشگاه و مدیریت طلا | مهدی نورزهی", "description": "این مجموعه از آرشیو طراحی پروژه است. نمای فروشگاه موبایل، دسته‌بندی زیورآلات را نشان می‌دهد و نمای دسکتاپ برای پیگیری اطلاعات فروشگاه طراحی شده است. تصویر دوم صفحهٔ ورود به بخش مدیریت را نشان می‌دهد.", "image": "https://mehdinoorzehi.ir/assets/work/azar-gold.0.696ba285ce.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/azar-gold/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/5/">پروژه‌ها / آذر گلد</a><h1>آذر گلد</h1><h2>نمونهٔ رابط فروشگاه و مدیریت طلا</h2><p>این مجموعه از آرشیو طراحی پروژه است. نمای فروشگاه موبایل، دسته‌بندی زیورآلات را نشان می‌دهد و نمای دسکتاپ برای پیگیری اطلاعات فروشگاه طراحی شده است. تصویر دوم صفحهٔ ورود به بخش مدیریت را نشان می‌دهد.</p><h3>منبع تصاویر</h3><div class="tags" dir="ltr"><span>تصاویر آرشیوی</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/azar-gold.0.696ba285ce.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/azar-gold.0.696ba285ce.webp" width="1260" height="840" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/azar-gold.1.46b9315b35.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/azar-gold.1.46b9315b35.webp" width="764" height="543" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/electro-etminan/">پروژه بعدی · الکترو اطمینان ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/azar-gold/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/5/">پروژه‌ها / آذر گلد</a><h1>آذر گلد</h1><h2>نمونهٔ رابط فروشگاه و مدیریت طلا</h2><p>این مجموعه از آرشیو طراحی پروژه است. نمای فروشگاه موبایل، دسته‌بندی زیورآلات را نشان می‌دهد و نمای دسکتاپ برای پیگیری اطلاعات فروشگاه طراحی شده است. تصویر دوم صفحهٔ ورود به بخش مدیریت را نشان می‌دهد.</p><h3>منبع تصاویر</h3><div class="tags" dir="ltr"><span>تصاویر آرشیوی</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/azar-gold.0.696ba285ce.webp"><img style="background-image:url(data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwBACdASogABUAPxF8tFOsJ6SiqAqpgCIJZwAAj/Ulv1wchpxudXcLXlqIcU8KPcAA/uYqIKUDNSBf7UxKmgRI7gDre1Uy1j/iYUSQ6xwzOxCoHyp5qr60b/AlXTgWh/OtZtWFrd7UpMnT1g7RcxomOBRIHG7EyfPc+4VzYw1wxZDtKR16XUBa58rN1fhtoSSn5EobsUm+IaebtVZUsnAZ4W0DbXybAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/azar-gold.0.696ba285ce.webp" width="1260" height="840" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/azar-gold.1.46b9315b35.webp"><img style="background-image:url(data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQBACdASogABcAPxF6sFMsJ6QiqA1RgCIJZwAAveo515FKpzeF5KYwrDU2FJgUSAD+689iBd9tMKRwI+YNSEao/1tO0zZb4O/JBHC5Z+uGFSaNDHHbg12bOgnGy13COtE+0yDnTci37AHoYxYWPWcuLIX17xmGdud12D9yf9+3xIYEAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/azar-gold.1.46b9315b35.webp" width="764" height="543" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/electro-etminan/">پروژه بعدی · الکترو اطمینان ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

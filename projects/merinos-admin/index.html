@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/merinos-admin/", "name": "پنل مرینوس | مدیریت کاتالوگ و سفارش‌های فرش | مهدی نورزهی", "description": "داشبورد، شاخص‌های فروشگاه و آخرین فعالیت‌ها را خلاصه می‌کند. مدیر برای ویرایش محصول از جدول تصویری به مشخصات هر فرش می‌رسد و می‌تواند دسته‌بندی‌ها، سفارش‌ها و دیدگاه‌ها را از همان منو مدیریت کند.", "image": "https://mehdinoorzehi.ir/assets/work/merinos-admin.0.a69241e1d7.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/merinos-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/2/">پروژه‌ها / پنل مرینوس</a><h1>پنل مرینوس</h1><h2>مدیریت کاتالوگ و سفارش‌های فرش</h2><p>داشبورد، شاخص‌های فروشگاه و آخرین فعالیت‌ها را خلاصه می‌کند. مدیر برای ویرایش محصول از جدول تصویری به مشخصات هر فرش می‌رسد و می‌تواند دسته‌بندی‌ها، سفارش‌ها و دیدگاه‌ها را از همان منو مدیریت کند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>PHP</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/merinos-admin.0.a69241e1d7.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/merinos-admin.0.a69241e1d7.webp" width="1380" height="887" alt="پنل مرینوس — مدیریت کاتالوگ و سفارش‌های فرش · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/merinos-admin.1.3ab8da02b5.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/merinos-admin.1.3ab8da02b5.webp" width="1380" height="887" alt="پنل مرینوس — مدیریت کاتالوگ و سفارش‌های فرش · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/shahryar-operator/">پروژه بعدی · اپراتور شهریار ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/merinos-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/2/">پروژه‌ها / پنل مرینوس</a><h1>پنل مرینوس</h1><h2>مدیریت کاتالوگ و سفارش‌های فرش</h2><p>داشبورد، شاخص‌های فروشگاه و آخرین فعالیت‌ها را خلاصه می‌کند. مدیر برای ویرایش محصول از جدول تصویری به مشخصات هر فرش می‌رسد و می‌تواند دسته‌بندی‌ها، سفارش‌ها و دیدگاه‌ها را از همان منو مدیریت کند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>PHP</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/merinos-admin.0.a69241e1d7.webp"><img style="background-image:url(data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASogABUAPv1sqlA1pqQit/qoArAfiWMAyJheId8xTceAAP7w9odEGC/QxOtuOIRQzKcAQlK5H4wWi+WsAHaBnAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/merinos-admin.0.a69241e1d7.webp" width="1380" height="887" alt="پنل مرینوس — مدیریت کاتالوگ و سفارش‌های فرش · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/merinos-admin.1.3ab8da02b5.webp"><img style="background-image:url(data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASogABUAPwlurVArpqQit/VYAXAhCWMAyJhFXtnva9yNac4o3QAA/vH9hmQt+Ki4jOrWuzOtuOFyJpA4wbdS3a2W/7VS8YInCCEbvoyQTl4f/U+7UDIA3pFoAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/merinos-admin.1.3ab8da02b5.webp" width="1380" height="887" alt="پنل مرینوس — مدیریت کاتالوگ و سفارش‌های فرش · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/shahryar-operator/">پروژه بعدی · اپراتور شهریار ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

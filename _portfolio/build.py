@@ -29,7 +29,8 @@ def image(path,alt,lazy=True,src=None):
  w,h=Image.open(path).size
  if path==profile:src=preview(path,250,True,60)
  src=src or "/"+str(path)
- return f'<img decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
+ bg=f' style="background-image:url({preview(path,32,True,30)})"' if src.startswith('/') else ''
+ return f'<img{bg} decoding="async" src="{src}" width="{w}" height="{h}" alt="{escape(alt)}" loading="{"lazy" if lazy else "eager"}">'
 mark='<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg>'
 globe='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>'
 for en in (0,1):
@@ -58,9 +59,7 @@ for en in (0,1):
   out=Path((root+path).lstrip('/'))/'index.html'
   out.parent.mkdir(exist_ok=True,parents=True)
   if 'class="gallery"' in body:
-   body+=f'''<dialog aria-label="{t('نمایش تصاویر','Image viewer')}"><div class="row" dir="ltr"><button aria-label="{t('قبلی','Previous')}">←</button><output aria-live="polite"></output><button aria-label="{t('بعدی','Next')}">→</button><button aria-label="{t('بستن','Close')}">×</button></div></dialog><script>{Path('_portfolio/gallery.js').read_text()}</script>'''
-  if '<img' in body and '/assets/' in body:
-   body+='<script>'+Path('_portfolio/recovery.js').read_text()+'</script>'
+   body+=f'''<dialog aria-label="{t('نمایش تصاویر','Image viewer')}"><div class="row" dir="ltr"><button aria-label="{t('قبلی','Previous')}">←</button><output aria-live="polite"></output><button aria-label="{t('بعدی','Next')}">→</button><button aria-label="{t('بستن','Close')}">×</button></div></dialog>'''
   out.write_text(f'''<!doctype html>
 <html lang="{lang}" dir="{t('rtl','ltr')}"><head>
 <meta charset="utf-8"><meta name="theme-color" content="#080f19"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -68,9 +67,10 @@ for en in (0,1):
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}/{photo}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>{css}</style><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script></head>
-<body><header><a class="logo" dir="ltr" href="{root}">{mark}<span>Mehdi<b>.dev</b></span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{globe}{t('English','فارسی')}</a></header>
+<body><header><a class="logo" dir="ltr" href="{root}">{mark}<span>MEHDI <b>NOORZEHI</b></span></a><nav>{nav}</nav><a class="lang" lang="{t('en','fa')}" href="{t('/en/','/')}{path}">{globe}{t('English','فارسی')}</a></header>
 <main>{body}</main>
 <footer><a href="{root}about/">{name} © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="{root}contact/">{t('شروع همکاری','Work with me')} ↗</a></footer>
+<script>{''.join(Path('_portfolio/'+n+'.js').read_text() for n in ('gallery','search','recovery','navigation'))}</script>
 <script>{metrics}</script></body></html>''')
  per_page=8
  cards=[]
@@ -85,9 +85,7 @@ for en in (0,1):
   if archive:tech=t('تصاویر آرشیوی','Archived screens')
   # Lightweight card previews. The original screenshots stay on detail pages.
   def card_source(x):
-   if i<2 or (i%per_page==0 and x==paths[0]):
-    return preview(x,180 if portrait else 380,True,60)
-   return preview(x,180 if portrait else 560,False)
+   return preview(x,260 if portrait else 760,False,80)
   cover=''.join(image(x,label+' — '+sub,True,card_source(x)) for x in paths[:3 if portrait else 1])
   slug='projects/'+key+'/'
   back='projects/'+(f'page/{i//per_page+1}/' if i>=per_page else '')
@@ -100,8 +98,7 @@ for en in (0,1):
   for n,x in enumerate(paths):
    w,h=Image.open(x).size
    cls='vertical' if h>w else 'wide' if n==0 else ''
-   placeholder=f' style="background:center/contain no-repeat url({preview(x,340,True,54)})"' if n==0 and h<=w else ''
-   gallery+=f'<a{placeholder} class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),True)+'</a>'
+   gallery+=f'<a class="{cls}" href="/{x}">'+image(x,label+' — '+sub+' · '+str(n+1),n>0)+'</a>'
   nxt=work[(i+1)%len(work)]
   page(slug,label+' | '+sub+' | '+name,desc,f'''<div class="intro"><a class="more" href="{root}{back}">{projects} / {label}</a><h1>{label}</h1><h2>{sub}</h2><p>{desc}</p><h3>{t('منبع تصاویر','Image source') if archive else t('فناوری‌ها','Technologies')}</h3><div class="tags" dir="ltr">{tags}</div></div><h2>{t('تصاویر پروژه','Project gallery')}</h2>{note}<div class="gallery">{gallery}</div><article><a class="btn" href="{root}projects/{nxt[0]}/">{t('پروژه بعدی','Next project')} · {nxt[1+en]} ↗</a></article>''',paths[0],'CreativeWork')
  def grid(n,start=0):return '<div class="grid">'+''.join(cards[start:start+n])+'</div>'
@@ -129,11 +126,7 @@ for en in (0,1):
   search_data=json.dumps([[x[0],x[1+en],x[2-en],x[3],x[4+en]] for x in work],ensure_ascii=False)
   search=f'''<div class="lookup" hidden><input type="search" placeholder="{t('جست‌وجوی نام پروژه یا فناوری','Search projects or technologies')}" aria-label="{t('جست‌وجو در همهٔ پروژه‌ها','Search all projects')}"><output aria-live="polite"></output></div><div id="matches"></div>
   <script type="application/json" id="search-index">{search_data}</script>'''
-  listing=grid(per_page,start)
-  search_data=json.dumps([[x[0],x[1+en],x[2-en],x[3],x[4+en]] for x in work],ensure_ascii=False)
-  search=f'''<div class="lookup" hidden><input type="search" placeholder="{t('جست‌وجوی نام پروژه یا فناوری','Search projects or technologies')}" aria-label="{t('جست‌وجو در همهٔ پروژه‌ها','Search all projects')}"><output aria-live="polite"></output></div><div id="matches"></div>
-  <script type="application/json" id="search-index">{search_data}</script>'''
-  page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+search+'<div id="listing">'+pager+listing+pager+'</div><script>'+Path('_portfolio/search.js').read_text()+'</script>',kind='CollectionPage')
+  page(route,heading+' | '+name,summary,f'<div class="intro"><h1>{heading}</h1><p>{lead}</p></div>'+search+'<div id="listing">'+pager+listing+pager+'</div>',kind='CollectionPage')
  page('about/',about+' | '+name,name+' — '+bio,f'''<div class="hero"><div><small>{about}</small><h1>{name}</h1><p>{bio}</p><p>{t('از سال ۲۰۲۲ در شرکت سها مدرن روی توسعهٔ موبایل کار کرده‌ام و از ۲۰۲۳ پروژه‌های مستقل هم انجام داده‌ام. برای مدیریت وضعیت در فلاتر با BLoC و GetX کار می‌کنم.','I started working on mobile development at Soha Modern in 2022 and took on freelance projects in 2023. I work with BLoC and GetX for state management in Flutter.')}</p>{cta}</div>{device()}</div><h2>{projects}</h2>{grid(2)}''',kind='ProfilePage')
  msg=t('برای ساخت اپلیکیشن، وب‌سایت یا پنل مدیریت، در تلگرام پیام بدهید. اگر ایده‌ای دارید، کمی از کاربران محصول و مسئله‌ای که می‌خواهید حل کنید بنویسید.','For mobile apps, websites or dashboards, message me on Telegram. Tell me who will use your product and what problem you want to solve.')
  page('contact/',contact+' | '+name,msg,f'''<article><small>{name}</small><h1>{t('از پروژه‌تان بگویید','Tell me about your project')}</h1><p>{msg}</p><a class="btn" href="https://t.me/mehdinoorzehi">Telegram ↗</a><a class="btn" href="https://www.linkedin.com/in/mehdi-noorzehi-b90419281/">LinkedIn ↗</a><p><a href="https://cvbuilder.me/Resume/en/42879b9f-c877-4532-ac4d-8799b276d8b8?template=Template20">{t('مشاهده رزومه','View résumé')} ↗</a></p></article>''',kind='ContactPage')
@@ -142,4 +135,4 @@ Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/s
 if __import__('os').environ.get('LOCAL') != '1':
  for url in urls:
   file=Path(url[len(base)+1:])/'index.html'
-  file.write_text(file.read_text().replace('="/assets/', '="'+base+'/assets/'))
+  file.write_text(file.read_text().replace('="/assets/', '="https://mehdinoorzehi.github.io/assets/'))

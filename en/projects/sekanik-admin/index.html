@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/sekanik-admin/", "name": "Sekanik Commerce | Sales analytics, orders and stock | Mehdi Noorzehi", "description": "The dashboard combines order, customer and product totals with a daily sales chart. Managers can move into orders or product management from that summary. The plotted figures come from a synthetic time series rather than live sales.", "image": "https://mehdinoorzehi.ir/assets/work/sekanik-admin.0.b7a4afbdc0.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/sekanik-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/4/">Projects / Sekanik Commerce</a><h1>Sekanik Commerce</h1><h2>Sales analytics, orders and stock</h2><p>The dashboard combines order, customer and product totals with a daily sales chart. Managers can move into orders or product management from that summary. The plotted figures come from a synthetic time series rather than live sales.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span><span>Pinia</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/sekanik-admin.0.b7a4afbdc0.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/sekanik-admin.0.b7a4afbdc0.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/sekanik-admin.1.a667d886c9.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/sekanik-admin.1.a667d886c9.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/sekanik-admin.2.a99369f241.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/sekanik-admin.2.a99369f241.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/admin-panel/">Next project · Persian Admin Dashboard ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/sekanik-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/4/">Projects / Sekanik Commerce</a><h1>Sekanik Commerce</h1><h2>Sales analytics, orders and stock</h2><p>The dashboard combines order, customer and product totals with a daily sales chart. Managers can move into orders or product management from that summary. The plotted figures come from a synthetic time series rather than live sales.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span><span>Pinia</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.0.b7a4afbdc0.webp"><img style="background-image:url(data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASogABUAPxFur1EsJiQisBgMAYAiCUAZxwZU+DXo/b2v+u8dKoAA/vAWdLtjPGsjrnRMW71hwKb6m8PvVSVKqQStogCDTlIf0+1kU8cxfpU4iRcd+AAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.0.b7a4afbdc0.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.1.a667d886c9.webp"><img style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASogABUAPxF8slQsJ6QjKAqpgCIJZwDO7BWcTMAA/u+Mowl+YqdqYphSY/tMPDFN4eCQVzgA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.1.a667d886c9.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.2.a99369f241.webp"><img style="background-image:url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAwCdASogABUAPxF8slQsJ6QoqAqpgCIJZwAAKWNxmygAAP7f9RPbHcsiD3WYXMVO1MUwonYh7ncc9GggJ84AAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/sekanik-admin.2.a99369f241.webp" width="1380" height="887" alt="Sekanik Commerce — Sales analytics, orders and stock · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/admin-panel/">Next project · Persian Admin Dashboard ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

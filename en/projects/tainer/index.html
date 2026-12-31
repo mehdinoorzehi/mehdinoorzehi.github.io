@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/tainer/", "name": "Farm Tainer | Managing field zones and irrigation queues | Mehdi Noorzehi", "description": "The app organizes a farm into zones. Growers can inspect the nodes in each zone, check which area is next in the irrigation queue and review reports for earlier runs.", "image": "https://mehdinoorzehi.ir/assets/work/tainer.0.v2.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/tainer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Farm Tainer</a><h1>Farm Tainer</h1><h2>Managing field zones and irrigation queues</h2><p>The app organizes a farm into zones. Growers can inspect the nodes in each zone, check which area is next in the irrigation queue and review reports for earlier runs.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>GetX</span><span>Provider</span><span>HTTP</span></div></div><h2>Project gallery</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/tainer.0.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/tainer.0.v2.webp" width="1100" height="619" alt="Farm Tainer — Managing field zones and irrigation queues · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/tainer.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/tainer.1.v1.webp" width="1440" height="719" alt="Farm Tainer — Managing field zones and irrigation queues · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/tainer.2.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/tainer.2.v1.webp" width="1400" height="600" alt="Farm Tainer — Managing field zones and irrigation queues · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/mahguard/">Next project · MahGuard ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/tainer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Farm Tainer</a><h1>Farm Tainer</h1><h2>Managing field zones and irrigation queues</h2><p>The app organizes a farm into zones. Growers can inspect the nodes in each zone, check which area is next in the irrigation queue and review reports for earlier runs.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>GetX</span><span>Provider</span><span>HTTP</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/tainer.0.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASogABIAPxFytFKsJiUisBgIAYAiCWMAwNw0f8dmE2qJcygVcj1IUAD+7dlaPYtReu2TxiIrmrueqJZpiBglHwtvb+qGqPj69U+8QPQ5kj0gWQpGuKp3X0jVmGLNHXRUZ36NOba358PPeX2z2DhP1DIEGna5Zwa+G8NP05Pl1DFC8661VcSur0yzvEoDAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/tainer.0.v2.webp" width="1100" height="619" alt="Farm Tainer — Managing field zones and irrigation queues · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/tainer.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASogABAALtGIxGIkLCwsDADQSgAAud9qQjPDrrR1AAD+83jf7yhnmBOl4cSfPQhjME4inz9Mwm2u4uYA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/tainer.1.v1.webp" width="1440" height="719" alt="Farm Tainer — Managing field zones and irrigation queues · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/tainer.2.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAwAwCdASogAA4APxFysFCsJqSisAgBgCIJZwAAg++hbF9gAP7vq1BMdQb/RPY/TLZa79IV4ahWJueh8AA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/tainer.2.v1.webp" width="1400" height="600" alt="Farm Tainer — Managing field zones and irrigation queues · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/mahguard/">Next project · MahGuard ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

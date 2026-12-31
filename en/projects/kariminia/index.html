@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/kariminia/", "name": "Kariminia Holding | An architectural portfolio built around the buildings | Mehdi Noorzehi", "description": "The facade fills the opening screen. Scrolling reveals the building structure, then a set of visual links takes visitors into individual divisions, from interiors to property development.", "image": "https://mehdinoorzehi.ir/assets/work/kariminia.0.v2.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/kariminia/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Kariminia Holding</a><h1>Kariminia Holding</h1><h2>An architectural portfolio built around the buildings</h2><p>The facade fills the opening screen. Scrolling reveals the building structure, then a set of visual links takes visitors into individual divisions, from interiors to property development.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><h2>Project gallery</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/kariminia.0.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kariminia.0.v2.webp" width="980" height="598" alt="Kariminia Holding — An architectural portfolio built around the buildings · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/kariminia.1.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kariminia.1.v2.webp" width="1340" height="818" alt="Kariminia Holding — An architectural portfolio built around the buildings · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/kariminia.2.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kariminia.2.v2.webp" width="1340" height="818" alt="Kariminia Holding — An architectural portfolio built around the buildings · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/kama/">Next project · Kama ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/kariminia/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Kariminia Holding</a><h1>Kariminia Holding</h1><h2>An architectural portfolio built around the buildings</h2><p>The facade fills the opening screen. Scrolling reveals the building structure, then a set of visual links takes visitors into individual divisions, from interiors to property development.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/kariminia.0.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASogABQAPxFyr1AsJqQisAgBgCIJZwDM1a0BdqaWPrXTV67KGOWgkoCYaIkAAP672BJgs/FTo1PF7r2izL2UEjtDWwAZKZ6TJraHw0+ODmdoVJTXXkKBE/jydVV7xtNm8dAcXdEhlaE7luTwzkzyk4+kk8ozgcVQ7rZ3ezjyjK+e4xlNJs1s10JMVwwt2iD90aCAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kariminia.0.v2.webp" width="980" height="598" alt="Kariminia Holding — An architectural portfolio built around the buildings · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/kariminia.1.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASogABQAPv1qq1ArJiQit/qoAWAfiWMAw3BbX1XZiGsUeOePXAAA/vBB45P+YoOgbViA1J5rnWfvmwrEsO9hZ2OyIHG2vnqIYAA0ULYu7gdEAyrwZv5MAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kariminia.1.v2.webp" width="1340" height="818" alt="Kariminia Holding — An architectural portfolio built around the buildings · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/kariminia.2.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQBACdASogABQAPxF8r1KsJ6QiqA1RgCIJZQDOOEXfwOpex4zPJ1ZlMw3/slAA/rI/1yzdxJ0xFuvVDqXSWC7qR1UztT2VeZFlvugnupfor9Deg+IH3KXEySZ+qlh4Zq62jFVz09FnZRPLAXXSSzs6YAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kariminia.2.v2.webp" width="1340" height="818" alt="Kariminia Holding — An architectural portfolio built around the buildings · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/kama/">Next project · Kama ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

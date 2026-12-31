@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/behyar-admin/", "name": "Behyar Administration | Clinical operations and account reviews | Mehdi Noorzehi", "description": "Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.", "image": "https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Administration</a><h1>Behyar Administration</h1><h2>Clinical operations and account reviews</h2><p>Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>TypeScript</span><span>React</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,UklGRuIJAABXRUJQVlA4INYJAABQRACdASpUAdsAPsVepk4npSQiKPXJwPAYiWlu400iZrjsvn3/X2jNeHvPlgQ3GT6rAbv/3HfbjBmfxCxTy4lbtP8hDIJSFDp32ZI2uyYWxUZDnbyUYFuUwJ0ROpswVXXrRGHqeYLK9UjF5wnQxs16tKdLJD/uOfLis550DBqD7BaSHSCVHBzut8Uy5GasmebXg5FyNrtFvafMbIbIdngMYihs79NuBPMqM+dRlJY4o4+QsXQU6av57g2EqC7e3EzUcVPtcswX/E6JSvCRWDh7dAQhmYihhVqIHT92DMkct6Fe4Th9HtsifA2otSYEJzpWieAUU7Q8DG4D2B4ei8XbCHDcD+CbZU2T57Dnx3QIL6mr0IZRyPGIKO7vUtS7WGJGBqFotP46k75n7Sx2YxY52kCOLGT7P7pkE0E4CbP/PqRxI2SnF7Jy3Pr6F2oqvr9/BpXBVLj7DdHOLr7VeyK70xQoLYrU0ZrV+MLyxaMtjaYpQfoNZMiyieGjUdCEMcy5+IUGiSWs/T11jo7ibYLnFnrKAI+WvmmbMKS/k2FCE8oTBfnDcwJbngLIQ/eTez17gEJx8GkIrSUc3RohJWw0wMB69EWT0wl895kGTtUxCtfl3MC95XLvrCQ9CJVoeAHabH+Ljn+Qz785yW/Isd29pnAavfgvpGePDSoFt4ZEMZD0xABaYo265BpUDQduzh/jpqHwN/Hb+O38TW2UT28+jbBe88OaWsOFOwAA/vHJkHh/JJW+CJBPO3ixvuGOdPolU6vH36w5M26tMpDpG9WkfAFiG3PFIkHUy5KpEaRcwYJBglIs3r0HMGQ12bT2h2UJgkmtxf8cA3V0MNYQ376yiwESQMoictJYuyqydM9w6VkiQulsiePqi1QE5lSXiqQdIOZ0hDA77uvuCCCUaZoJ97l1PBnUSgAhHAf/xu5jcBXYWyK1Sc/HUq3jJKMzxqtCfE+oWlPBuYUbFzcB8evqSVxN4c8m5/JEGgNdK1N/3H3ziVZ8IOXSrUKB109g8y+wSIqMyg020eO1goi1RL68x6yMNw+50KVUslBZcR6u3YFD8rPokLTT12GXE73UX1O4i2U9NJWn3500VCumQDGO8jhap0J/F7sSUKNN4oWor6v1W86rDFYAFYXmGC/sAJiD6viRwZAw8AJbuJTVGkjOvyzVLs/mILJtk9UsKY3OAWIi41k/er0HYi6Df9NihKcZPTsV0tVbL3waDS/ZcetJx9SeIKR6RUckl7LYKYW/N5t9bm3FGDvYCXfcGXjTf5+OHjMBT367L0CToA9YfZvB2FncnbODjibxJO8zjWBATMQoxUafTHIWjaoT3A3cfupDmfN0ZefeJGxKmWVmVHi9YTW0DTOzxRBil8YGGkorWxa5qDYRi7LScW/U+3E9C1F7PMjknFu2DvGh6MsJW8EqNKEKhAR4tZL3YCc5AI18USpxjkCIT0++V96zz1Hv7Nm7QseVm31cys4Bra0MEKavqdCUMHpfbbTA064pH2WKcCb4UAKAwDXXmLEviiBD5K7mgxE77alz96F3vWV2IdHsId3ilV5/qSzqYsPZ+nMjqqClcprnWlSVlxV+H2x5MyPuLZ8QPtEeUQg5xdGslSqnoigz0igenxLumHyEpkT0kdL56FkaZya7x19J70+BgCktS3Ar9lMvpyHAsfKqBO/3Xn05aEk9D+tBr6SfAneaSh6FpBfMz3Qsp66Rd1m1yY7QgXnXvERW03MQAj0U30SnUt4xEhQLzIvPYedq+ied9nlfURzwELi65vAU1vI2Ey+4lmuk3CsQo5XN6BBmj2r7swvtnIfQ4MEpSwd8jlkHj+hWC0YjsSdDFVGFvhDs3/vPNGxL+oO6oqcV1OSrpqba1uec3fZHAV6iWMA4R6H/RTk0K8hWoPN4icRf2fkvYOrnpI78VC94WhkkVpEHThUnN2GtA4P3f9WytljKCdQRbIZJOhL52kczYyvVLqYH0B6+i8e1Sqf90nfvSoyqi4SsSYoZ3iiJXvJdFXzRaUkpZjoFA8ur5VTUNwPfOMqNyM29tNvSB/CWuc33oNnbn1n0RntV65+EvdoDDrFDUPIw17trDF4FRgdwoOQGxyiuCjHyv/zGXOSk7TQ58I/NqHVq5Qga4XEUaJiMhRFZBw3VAs1o5E9qB6Jt+tGiFC30o3t9GnXoD7vL6K44WS3B0NFkl+LMmLTbdIHPBHt+a0ZEGNbdwDYYdrjLeI0I2xsHvtsOZP1Ea4FR7ICgSttBsUS/+P2YtaeSVogTWJP12YZJ2uqUfxX2QbFnPSFOkPNH5sKniRMbaO192BLLNyNH1PJKEZUl8sw9PPe3U4ih/kj6op7QX+oYHr/inyGbkHaXdMI6R6V9Jvqu86Pvqj/3ulCr0g25SYVb6yvTvRmy8sYdwqob6e9LhX7engMaQXOa8Qg64xhA6Hl+44aMZo0U2xa8Hs+C1ZRn6vE+4xjQytzvAgS5U8y20AEoWTk8y8KBRm5mcFIzYUL1pY4IlXtVdqY7zPrWX7jikvucs9LTAitJamHyejKjjXkeMp9rGHnTSvRcucJgP8Nh5G/JqqJUQkvaZ1hIk5z/Zsawj/Tq8Zq9tDhfErDikMjC8qpHe+E9liW1WFnfmGcwHvzA2fGImzYgydTCSei15LFnPNaehy2W3q9sOIjsVN83Zpp/o/fTv3L/S+PLTh7k4kSNJIVhMcL+LZwHJKWN8ZXbWfneiX+j0BhRhr2085qNlRWls5XowQ+OoHO2KIhqVvsyl0P+LuEPnAPL5baM56SmGXtZd7+h6nRTn+WCMVkpH7MW9IHtAxNb5zWgjyQjAVL1luK+Gdb9Hmdt9K6CigXuAZD5tgbWMY2TUFIiAqrDhLyqvhAaZOpTUB3+GbCxYhOV9F4dd8Yqx7fdfcfyLXxkBtjuUaow4bCTom47JeoB3Iyo7iG7NwT8wuOnQGAcJ9EELoHqbyoMHVtcAX4VijK/fE50dZtJSyICoZHboVQujGi/41nce3f49aM8aZykdMMbJI6iCudMPJ05QRHhkSmwEVU6GNrhXjd9nbI7mhUD2JzmI/QIUgKcBjTrncEFU8pdKk8ThPoJymJTEXkyz+7gVEdJInrvS2Ob+KNEDQ5vkSksX7LAlgQ1MB1okWcEezTMj26CV9xWUEFU8ofuoyQBrQUnH7La1tsKcqDISKT1RHfaDUAAirUkwFCk6EfBatT+N/JeZwnpix/Jn+H+I8P/WXyFTL+zEOQmbKvEietzogkxU3RlS3pfG3dUo2iiS4KYrpZhNXERNpkj+v2nkQG7Nz5QfuzdzjfTHPZ5TBBAcsXe4TjEGojeSKrX9ZRXEFDemzv+o6gQ8Qp7tYAA)" class="wide" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.0.256a891d5a.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.1.a546706688.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.2.0cf621ec55.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-admin.3.a08a8eaac0.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 4" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar/">Next project · Shahryar ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Administration</a><h1>Behyar Administration</h1><h2>Clinical operations and account reviews</h2><p>Administrators can compare active doctors, pending reviews and patient registrations. Date filters change the reporting window, and trend charts show changes across that period. The service catalog and settings are separate from day-to-day account reviews.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>TypeScript</span><span>React</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/behyar-admin.0.256a891d5a.webp"><img style="background-image:url(data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAwCdASogABUAPxF8s1QsJ6QjKAqpgCIJaQAALnR8ZeLUDEKIAP7qgQaodoboxApQpxzvqKxtYMpZGEAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-admin.0.256a891d5a.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-admin.1.a546706688.webp"><img style="background-image:url(data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACQAwCdASogABUAPxFurlGsJaQisBgMAYAiCWkAADpwOxS74uEAAP7v8sGkMq5q37M4uLKqBp0AAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-admin.1.a546706688.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-admin.2.0cf621ec55.webp"><img style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAwCdASogABUAPxFwrlEsJiQisBgMAYAiCWkAADpwJTBfwAD+7/K0OtVsSnVukf1fjDXZA3wRJAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-admin.2.0cf621ec55.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-admin.3.a08a8eaac0.webp"><img style="background-image:url(data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASogABUAPwlwqVArpqOisAwBcCEJaQAAW+s6DUWuwV6I22AAAP7tkl9LL/064vmPfBFComiECxofA06fahKMAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-admin.3.a08a8eaac0.webp" width="1380" height="887" alt="Behyar Administration — Clinical operations and account reviews · 4" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar/">Next project · Shahryar ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

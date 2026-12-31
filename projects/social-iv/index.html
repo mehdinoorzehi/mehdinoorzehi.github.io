@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/social-iv/", "name": "سوشال آی‌وی | نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو | مهدی نورزهی", "description": "در نسخهٔ آزمایشی، کاربر از فید به استوری‌ها و صفحهٔ پروفایل دسترسی دارد. انتشار عکس و ویدئو، پسندیدن و نوشتن نظر، مسیرهای اصلی تعامل در این پروژه‌اند.", "image": "https://mehdinoorzehi.ir/assets/work/social-iv.0.v2.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/social-iv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / سوشال آی‌وی</a><h1>سوشال آی‌وی</h1><h2>نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو</h2><p>در نسخهٔ آزمایشی، کاربر از فید به استوری‌ها و صفحهٔ پروفایل دسترسی دارد. انتشار عکس و ویدئو، پسندیدن و نوشتن نظر، مسیرهای اصلی تعامل در این پروژه‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/social-iv.0.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/social-iv.0.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/social-iv.1.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/social-iv.1.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/social-iv.2.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/social-iv.2.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 3" loading="lazy"></a></div><article><a class="btn" href="/projects/nova/">پروژه بعدی · نوا بوتیک ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/social-iv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / سوشال آی‌وی</a><h1>سوشال آی‌وی</h1><h2>نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو</h2><p>در نسخهٔ آزمایشی، کاربر از فید به استوری‌ها و صفحهٔ پروفایل دسترسی دارد. انتشار عکس و ویدئو، پسندیدن و نوشتن نظر، مسیرهای اصلی تعامل در این پروژه‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/social-iv.0.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABQBgCdASogABIAPxF6s1GsKCSisBgIAYAiCWoAwqCWPA4FctAegACK2vhCOTr5YFBTHLO95fRR0FeZAAD+8cPQd44x6P2YJi7Psb8hv15KXDXuUCn8tM+UAiulLk8shOeYnBUJb+jbjZCnktsc1jZNkef2xrg7HQmM8XhzU1RDALk2TDdLFHYGTxN1UpnJI3VsihvzMe8oBvZddaZsjWT/Nv4dTztVFsB/+JpwRM2jDzTgiG6KRFUwmIFBONwy4eFA0GYfgg3+b69WyjN9erWNHrI43yGwcAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/social-iv.0.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/social-iv.1.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACwBQCdASogABIAPxGAt1WsJ6UjKAgBgCIJYgDN4DeEAAxe/qBOLc8/Fij+8keKSAzBFeq87/gA/vly1EKzxBf4Knax8ZEKkwNG4StWCQrLfwg8C4a+cCZX3C3UZ0lac3LXqIesmfcTbGXdvQQWTjZ+USs6iK3Ms9ekPZAW4CsunCU2gZhNWwgVylNkO7FkmmK1L0cW1TBtQR73w6D9PwgUK+hlf7v1YV/ETlIyNqeR/8mxkXzz8T+RGleQphVACAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/social-iv.1.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/social-iv.2.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwBACdASogABIAPxFysFAsJqSisAgBgCIJagDCgywBs25TyjdvKMYci2rg3fIAAP7tTq1HjK4QgMsSbc3+9m7FJorWnam3bHtVq4vye1vFsO6cpUXsIvZw9h9nifJC8pnc6snksv4OkWj/Vewg8YnihUuysxRmrvOsO2G8u47qltph0WNzWP02xbPtgAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/social-iv.2.v2.webp" width="1340" height="754" alt="سوشال آی‌وی — نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو · 3" loading="lazy"></a></div><article><a class="btn" href="/projects/nova/">پروژه بعدی · نوا بوتیک ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

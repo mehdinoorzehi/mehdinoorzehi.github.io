@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/mining/", "name": "Mine Operations | Role-specific dashboards for mining crews | Mehdi Noorzehi", "description": "The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.", "image": "https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mining/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Mine Operations</a><h1>Mine Operations</h1><h2>Role-specific dashboards for mining crews</h2><p>The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span><span>Flutter</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.0.513c69b2aa.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.1.9ef7cbd6db.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.2.00a7c6ce1c.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.3.0068ae88b8.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mining.4.bf8e9ee3ec.webp" width="1380" height="884" alt="Mine Operations — Role-specific dashboards for mining crews · 5" loading="lazy"></a></div><article><a class="btn" href="/en/projects/behyar-doctor/">Next project · Behyar for Doctors ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mining/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Mine Operations</a><h1>Mine Operations</h1><h2>Role-specific dashboards for mining crews</h2><p>The control room combines equipment status and operational areas. Separate panels give truck drivers, loader operators and drilling crews the controls relevant to their work. The final view shows the Flutter transport interface running at tablet size.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span><span>Flutter</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/mining.0.513c69b2aa.webp"><img style="background-image:url(data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASogABUAPxF6slIsKCSisBgIAYAiCWUAzcA6+KR/RXtllYAA/u+nDCam5/+CJ9YivSoJhZ438q4ilT1gykHEaAP54UfHdBdVvL+vDoqeA2acAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mining.0.513c69b2aa.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/mining.1.9ef7cbd6db.webp"><img style="background-image:url(data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASogABUAPv1sqlArJiQit/qoAWAfiWoAv0n/4DyOsGm+S+/VnOXvSCgAAP7sTWhswIBCs15fgQ+pDlU9tg77KwBSG6RTmNVppzrTY53ZrKz20yjS8VWYEkCkmW/EmTqniTlLTP2V+0Bvwko5O+502WSoAAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mining.1.9ef7cbd6db.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/mining.2.00a7c6ce1c.webp"><img style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASogABUAPwlwrFArpqQisAwBcCEJQBhfBDv2mLdG0gY2b3AQAP7rzxR8SZxX2C/8S6eAjrTHGSNn1jLCHfZ4cC46rr3V7/75UAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mining.2.00a7c6ce1c.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/mining.3.0068ae88b8.webp"><img style="background-image:url(data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwBACdASogABUAPxF2slIsJySisBgIAYAiCWcAzfwXxeeUYftNUmF4cQAA/u7ZpmuBo6Oz1a28715s3kwEIJ2KK4ZQlYAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mining.3.0068ae88b8.webp" width="1380" height="887" alt="Mine Operations — Role-specific dashboards for mining crews · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/mining.4.bf8e9ee3ec.webp"><img style="background-image:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASogABUAPwlyqVArpyOisAwBcCEJZgC3yf/gPI5cTcUa5J46ezQYjTwAAP7ZJ+hvrNd5JQJTYxDAPzHCLm15ayiCWWbOY/AJ4sFICeGniQ4XpgSuvoAD4gXe63DY2UCa3GtmGK0GrzInqWXDf52l/gHqG1+Yapyi/sgAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mining.4.bf8e9ee3ec.webp" width="1380" height="884" alt="Mine Operations — Role-specific dashboards for mining crews · 5" loading="lazy"></a></div><article><a class="btn" href="/en/projects/behyar-doctor/">Next project · Behyar for Doctors ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

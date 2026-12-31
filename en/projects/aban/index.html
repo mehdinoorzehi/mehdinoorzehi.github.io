@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/aban/", "name": "Aban | Smart irrigation and sensor monitoring | Mehdi Noorzehi", "description": "The dashboard separates irrigation status from sensor readings so growers can check both at a glance. Scheduling, reports and notifications give them a way to review what happened after each change.", "image": "https://mehdinoorzehi.ir/assets/work/aban.0.v1.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/aban/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Aban</a><h1>Aban</h1><h2>Smart irrigation and sensor monitoring</h2><p>The dashboard separates irrigation status from sensor readings so growers can check both at a glance. Scheduling, reports and notifications give them a way to review what happened after each change.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span><span>GetX</span><span>Hive</span></div></div><h2>Project gallery</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/aban.0.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/aban.0.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/aban.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/aban.1.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/aban.2.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/aban.2.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/badgiran/">Next project · Badgiran ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/aban/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Aban</a><h1>Aban</h1><h2>Smart irrigation and sensor monitoring</h2><p>The dashboard separates irrigation status from sensor readings so growers can check both at a glance. Scheduling, reports and notifications give them a way to review what happened after each change.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span><span>GetX</span><span>Hive</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/aban.0.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASogABIAPv1sqlArJiQit/qoAWAfiWcAAFu1nByvVFa4JkxqQpwFkjgA/vHCXohae9hEMg0pl8q+yHpsnDbusd3PKeKuhqhSYQZKacpmTZ2xnwWGNsjS4XSgOLv6Wq8mMDa/LwAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/aban.0.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/aban.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASogABIAPxF4s1CsJ6SisAgBgCIJYwDM61/AWKwAbezPx9BA+Lq8CH34JJuNs5uKAAD+7U6tWRMZ0tt1sBN5ODPCIIwI5OWtU3i2wWH3C7U1Qpuxus3fihN5uGxcmOyRH+tr8Ni5LSsYGhUotxcd1/ogc4TwTQRHvvncW3FHDFiCbtzKiB2Kl8vvm2MuQyYMeGWs+wNFwI9iycIyt1tGbcrgmsq8SdvjUI/v6levgUTPkwXA1LTs/Z1kmCjgcs4AAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/aban.1.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/aban.2.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBQCdASogABIAPxF6sFMsJ6QiqA1RgCIJYwDO+iADsADr8iYFwxthVx6oRBruSbr35AYsAP7tWrcIGk152FYpmNP3+/FieGEmzYU5PuZ+C/I8nz+5K8mgupTrfSZfkztkk1C6BHfdPI5L8dq+A6Hd0PObfC6kVaeXBFQo71HNTvy+F3opKH0Oe+Ha39H0BbSAJhSlh4iw4pPdakAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/aban.2.v1.webp" width="1440" height="810" alt="Aban — Smart irrigation and sensor monitoring · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/badgiran/">Next project · Badgiran ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

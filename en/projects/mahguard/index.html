@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/mahguard/", "name": "MahGuard | Security devices and alert contacts | Mehdi Noorzehi", "description": "Daily controls sit on the device screen. Separate views handle device management and alert contacts, keeping configuration out of the way when someone needs to check a device quickly.", "image": "https://mehdinoorzehi.ir/assets/work/mahguard.0.v1.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mahguard/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/3/">Projects / MahGuard</a><h1>MahGuard</h1><h2>Security devices and alert contacts</h2><p>Daily controls sit on the device screen. Separate views handle device management and alert contacts, keeping configuration out of the way when someone needs to check a device quickly.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>GetX</span><span>Hive</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="vertical" href="https://mehdinoorzehi.ir/assets/work/mahguard.0.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mahguard.0.v1.webp" width="759" height="1450" alt="MahGuard — Security devices and alert contacts · 1" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.ir/assets/work/mahguard.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mahguard.1.v1.webp" width="652" height="1450" alt="MahGuard — Security devices and alert contacts · 2" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.ir/assets/work/mahguard.2.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/mahguard.2.v1.webp" width="759" height="1450" alt="MahGuard — Security devices and alert contacts · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar-support/">Next project · Shahryar Support ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/mahguard/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/3/">Projects / MahGuard</a><h1>MahGuard</h1><h2>Security devices and alert contacts</h2><p>Daily controls sit on the device screen. Separate views handle device management and alert contacts, keeping configuration out of the way when someone needs to check a device quickly.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>GetX</span><span>Hive</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="vertical" href="https://mehdinoorzehi.github.io/assets/work/mahguard.0.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBgCdASogAD0APxF6t1SsJyUjKBgKqYAiCWMAxvQzR6LbTVnUgapeo+LMbz8q+cjpBao+tkyiy+O6UpDpZWgAAP7t16+axm/7wekQlc/qc85zpcljtpTRc89WpPEw2PqyqZRMQG0ALJAadEbzCACg5kFmF/SXvGPuXvl1jVkzeq44THBYvObybV1FsYW+Ytkpk142LPvT3YZVxZNzMe2vOqfsoD8XTUsQxjGJOa8Rr9F9hmlhIeYzVWueHXPNAEbE8czYmnFQqrwKH6wjj5zSH3cMMuWss5fS1KukAWh7A7+dO6b+qTaQAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mahguard.0.v1.webp" width="759" height="1450" alt="MahGuard — Security devices and alert contacts · 1" loading="eager"></a><a class="vertical" href="https://mehdinoorzehi.github.io/assets/work/mahguard.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACwBgCdASodAEAAPwl0rVArpyQis/ZqqXAhCWQAxvR5az4V0uqL8FICMK8qxM7fhjJbpzzlE4OfEwkMOk4zAAD++ZPweAnPzdSeOiaMXO+mb8g8tLhC7YS/UMRcre0XGSJq1u5t9Sduay2SZhavFUePj4/A+m8ifr6WD/cUnkhEAyxiGGDxbGhZshgpCUZLa32x617LvN7pEVx4VI4TLpel3s2ewMu+NrFGnIEoIajAwpgYx/zhoCe/iQIAbw+adPDx4TbQJ+CWWSEr4mMgsrr8itodW0sIRL4Iu44A)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mahguard.1.v1.webp" width="652" height="1450" alt="MahGuard — Security devices and alert contacts · 2" loading="lazy"></a><a class="vertical" href="https://mehdinoorzehi.github.io/assets/work/mahguard.2.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAwBgCdASogAD0APxGAtlSsKCSjKBgKqYAiCWMAvzg6idRP+PJZXxIjQcoqGGOHiVT30krBjBi00IUAAP7wPhwSDCX2MZgfgi183babB2B9dbaky5Q3MK4NFJhmOOkKmeOYILjkBGc+ea8f0yu3+1EPv+v5to6u+OgIRPPLyB9baDTbEGsESu8PDG4fcqDfypbYH33uOQ21z3hzuo4SIP4yB3Sii+9OJ7ow1u+4VOo+nEuA/45ay61CDyYu2yemyZAt1AXx3oSPBGeThu2bNjgAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/mahguard.2.v1.webp" width="759" height="1450" alt="MahGuard — Security devices and alert contacts · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/shahryar-support/">Next project · Shahryar Support ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

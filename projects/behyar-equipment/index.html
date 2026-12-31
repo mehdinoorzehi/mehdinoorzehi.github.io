@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/behyar-equipment/", "name": "بهیار تجهیز | تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل | مهدی نورزهی", "description": "بیمار در کاتالوگ تجهیزات، گزینه‌های مناسب را پیدا و به سبد انتخاب‌ها اضافه می‌کند. شرکت تأمین‌کننده در محیطی جدا محصول، موجودی و سفارش را مدیریت می‌کند. گالری هر دو سمت این فرایند را نشان می‌دهد.", "image": "https://mehdinoorzehi.ir/assets/work/behyar-equipment.0.75e6202977.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/behyar-equipment/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/">پروژه‌ها / بهیار تجهیز</a><h1>بهیار تجهیز</h1><h2>تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل</h2><p>بیمار در کاتالوگ تجهیزات، گزینه‌های مناسب را پیدا و به سبد انتخاب‌ها اضافه می‌کند. شرکت تأمین‌کننده در محیطی جدا محصول، موجودی و سفارش را مدیریت می‌کند. گالری هر دو سمت این فرایند را نشان می‌دهد.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Next.js</span><span>React</span><span>TypeScript</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.0.75e6202977.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.0.75e6202977.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.1.2bfc2fe614.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.1.2bfc2fe614.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.2.83f166f145.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.2.83f166f145.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.3.1c50a65011.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.3.1c50a65011.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.4.0744b774e9.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.4.0744b774e9.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 5" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-equipment.5.a0ff702dbd.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-equipment.5.a0ff702dbd.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 6" loading="lazy"></a></div><article><a class="btn" href="/projects/behyar-technician/">پروژه بعدی · تکنسین بهیار ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/behyar-equipment/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/">پروژه‌ها / بهیار تجهیز</a><h1>بهیار تجهیز</h1><h2>تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل</h2><p>بیمار در کاتالوگ تجهیزات، گزینه‌های مناسب را پیدا و به سبد انتخاب‌ها اضافه می‌کند. شرکت تأمین‌کننده در محیطی جدا محصول، موجودی و سفارش را مدیریت می‌کند. گالری هر دو سمت این فرایند را نشان می‌دهد.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Next.js</span><span>React</span><span>TypeScript</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.0.75e6202977.webp"><img style="background-image:url(data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASogABUAPxFysVAsJqSisAgBgCIJZwCvDCHiEwTPeSqNH504MAD98HpllEu15sOox3p7J4V3OtfBv8QgZa+udCm7/5xoHblUuNBDYvJVa5ir+cEpJtZUWC9wpEtWgAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.0.75e6202977.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.1.2bfc2fe614.webp"><img style="background-image:url(data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASogABUAPxF2sFAsJ6SisAgBgCIJZADE2CHWt6rYdaMfL9Fgj0AA/rQrINFAg2Fl2H6FbqsoE09tAR2smIYoWw2hW7Xmv7F0W+EMP8NHS5KjGpxFBNYW0bvGH1neypTFDAnbxZKqxBlqexaaTr1c7wOHj6rHoecGw9pRrpT1JGqmVmAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.1.2bfc2fe614.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.2.83f166f145.webp"><img style="background-image:url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASogABUAPxF8tVOsJ6SkKAqpgCIJZwDNwBWEj3lkAAD+768M0qksJ0w3VX1EIJH4UrfyOLnFiCQ/9eXbggAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.2.83f166f145.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.3.1c50a65011.webp"><img style="background-image:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASogABUAPxF6tVOsJ6UkKAqpgCIJaQDCCBWEkOzPR4AA/u+MdpEKVUkJKjdTNLbXTUDtyaZcYto06ZzrZ7xkS6X+UOR8AAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.3.1c50a65011.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 4" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.4.0744b774e9.webp"><img style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASogABUAPxF8tFQsJ6SoqAqpgCIJaQDKtBWlfQAA/u/STsOomYLK6yO3oy1eMlxGloCSySAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.4.0744b774e9.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 5" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.5.a0ff702dbd.webp"><img style="background-image:url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAwCdASogABUAPxF2slGsJySiqA1RgCIJaQDQGBamNgAAAP7v0lmz1kQGoUHDFoCOoL9WpbuUqRoLeBaxWQAAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-equipment.5.a0ff702dbd.webp" width="1380" height="887" alt="بهیار تجهیز — تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل · 6" loading="lazy"></a></div><article><a class="btn" href="/projects/behyar-technician/">پروژه بعدی · تکنسین بهیار ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

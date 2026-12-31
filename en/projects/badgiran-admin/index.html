@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/badgiran-admin/", "name": "Badgiran Administration | A shared workspace for multiple hotels | Mehdi Noorzehi", "description": "Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.", "image": "https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/badgiran-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Badgiran Administration</a><h1>Badgiran Administration</h1><h2>A shared workspace for multiple hotels</h2><p>Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.0.e65820dfdb.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.1.3092961b05.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/badgiran-admin.2.500d1f8f2e.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/merinos/">Next project · Merinos Rugs ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/badgiran-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/2/">Projects / Badgiran Administration</a><h1>Badgiran Administration</h1><h2>A shared workspace for multiple hotels</h2><p>Each hotel card links to a guest experience and a reception workspace. An administrator can search across properties, then review accounts or incoming requests. Three fictional hotels demonstrate how the overview scales beyond a single property.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.0.e65820dfdb.webp"><img style="background-image:url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASogABUAPxF0sFAsJySisAgBgCIJZwDKtCHWsV4O9iS4/2zwAAD+5xrwWw41KYKW2lXkh3r6KBk/M8+mDyZc4sDRkDctnxZdJT9R1ey6WFUFGxWFpU1mdmgYzb8PS70T+1Bxf13hHwgAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.0.e65820dfdb.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.1.3092961b05.webp"><img style="background-image:url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAwCdASogABUAPxF8slQsJ6QjKAqpgCIJZwDL4BWcKZgAAP7vaFRQyxD6WkQNvHozfoeNu0TOBfAzeLy17oAAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.1.3092961b05.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.2.500d1f8f2e.webp"><img style="background-image:url(data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAwCdASogABUAPxF+slQsKCQoqAqpgCIJaQDOdBWE7sjoiH7HAAD+72f0kOV/GzVEZm2opsaqAsuX+dpUUZAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/badgiran-admin.2.500d1f8f2e.webp" width="1380" height="887" alt="Badgiran Administration — A shared workspace for multiple hotels · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/merinos/">Next project · Merinos Rugs ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

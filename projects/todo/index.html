@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/todo/", "name": "ایزی تودو | مدیریت کارهای روزانه به فارسی و انگلیسی | مهدی نورزهی", "description": "کاربر می‌تواند کار تازه اضافه کند و وضعیت انجام آن را در فهرست ببیند. چیدمان فارسی و انگلیسی و تغییر رنگ محیط از بخش‌های اصلی این پروژه‌اند.", "image": "https://mehdinoorzehi.ir/assets/work/todo.0.v2.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/todo/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / ایزی تودو</a><h1>ایزی تودو</h1><h2>مدیریت کارهای روزانه به فارسی و انگلیسی</h2><p>کاربر می‌تواند کار تازه اضافه کند و وضعیت انجام آن را در فهرست ببیند. چیدمان فارسی و انگلیسی و تغییر رنگ محیط از بخش‌های اصلی این پروژه‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/todo.0.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/todo.0.v2.webp" width="1340" height="754" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/todo.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/todo.1.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/todo.2.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/todo.2.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/todo.3.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/todo.3.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 4" loading="lazy"></a></div><article><a class="btn" href="/projects/blog/">پروژه بعدی · بلاگ کلاب ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/todo/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / ایزی تودو</a><h1>ایزی تودو</h1><h2>مدیریت کارهای روزانه به فارسی و انگلیسی</h2><p>کاربر می‌تواند کار تازه اضافه کند و وضعیت انجام آن را در فهرست ببیند. چیدمان فارسی و انگلیسی و تغییر رنگ محیط از بخش‌های اصلی این پروژه‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/todo.0.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBACdASogABIAPxF+tlWsJ6SjKAgBgCIJZAC2yFbQmpCRB+3LkgNzkE2JHqrO8AD+rqBka07irYNMumEDQYocJUTc4Y6URtNz17soeK0gPllAiQ+1ehkF81ZFjONbF3K//RdwHd5GRglxcL4SzUJ/xlqslJ33HvCr2ZYoBRAeO3pBG1OkTk+t/NqRMFJvSPQRq7CG0ZbdNqVmZEahDkSwoqSK57FSl/uEiQBl/ZAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/todo.0.v2.webp" width="1340" height="754" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/todo.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASogABIAPwlsrFArpaQisAwBcCEJZgDG9CHrTWYa6BUhGQn44AD+2MU07tRnenrfi8QDY3C86V4RfqUo8+351I0MWwjP35X7DLLfhNuVoP16+CznAAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/todo.1.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/todo.2.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQBACdASogABIAPxF6tlOsJ6UkKAqpgCIJYwAALc92/ekro09jVwULPqdDmoAA/ufs+SkFa8uDst4m/5wHT6zJuBHBBtXFObGHs8VG6gQITg3p2PyaVIAQy8Zy0lLzxP+dyJV01hA9JNzfE4mq5gAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/todo.2.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 3" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/todo.3.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASogABIAPw1srlAsJaQit/VYAYAhiUAXyQir+BNrxxydfLpTjWAA/oqT3H6wK8B/u8fnxhMm44vEEkwG1/yN6At6cxQtMNu/Vucjoqt5bjxfIvlh5yQQeHkDrKBqmigAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/todo.3.v1.webp" width="1440" height="810" alt="ایزی تودو — مدیریت کارهای روزانه به فارسی و انگلیسی · 4" loading="lazy"></a></div><article><a class="btn" href="/projects/blog/">پروژه بعدی · بلاگ کلاب ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

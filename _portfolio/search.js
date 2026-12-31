@@ -1,4 +1,4 @@
-(() => {
+function search(){
  const box=document.querySelector('.lookup');
  const input=box.querySelector('input');
  const out=document.querySelector('#matches');
@@ -24,5 +24,5 @@
  }
  box.hidden=false;
  input.addEventListener('input',render);
- window.addEventListener('pageshow',render);
-})();
+ render();
+}

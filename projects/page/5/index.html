@@ -110,10 +110,52 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://mehdinoorzehi.ir/projects/page/5/", "name": "همهٔ پروژه‌ها · صفحه 5 | مهدی نورزهی", "description": "نمونه‌کارهای این صفحه — فضای کاری کاما, آذر گلد, الکترو اطمینان, سفارش غذا", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/page/5/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/page/5/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
 <main><div class="intro"><h1>همهٔ پروژه‌ها · صفحه 5</h1><p>از بهیار و پنل‌های مدیریتی تا حمل‌ونقل شهری، کشاورزی و فروشگاه‌های آنلاین. هر پروژه را باز کنید تا تصاویر و جزئیات فنی آن را ببینید.</p></div><div class="lookup" hidden><input type="search" placeholder="جست‌وجوی نام پروژه یا فناوری" aria-label="جست‌وجو در همهٔ پروژه‌ها"><output aria-live="polite"></output></div><div id="matches"></div>
-  <script type="application/json" id="search-index">[["behyar", "بهیار", "Behyar", "Next.js,React,TypeScript,Flutter", "همراه بیمار برای مراقبت روزانه و پیگیری درمان"], ["behyar-admin", "مدیریت مرکزی بهیار", "Behyar Administration", "Next.js,TypeScript,React", "داشبورد مدیریت پزشکان و بیماران"], ["shahryar", "شهریار", "Shahryar", "Flutter,Dart,Dio,Flutter Map,JavaScript", "دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر"], ["mining", "عملیات معدن", "Mine Operations", "React,TypeScript,Vite,Flutter", "پنل‌های تخصصی حفاری، بارگیری و حمل"], ["behyar-doctor", "مطب پزشک بهیار", "Behyar for Doctors", "Next.js,React,TypeScript,Flutter", "پروندهٔ بیمار، درخواست ویزیت و پیگیری"], ["behyar-equipment", "بهیار تجهیز", "Behyar Equipment", "Next.js,React,TypeScript", "تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل"], ["behyar-technician", "تکنسین بهیار", "Behyar Field Service", "Next.js,React,TypeScript", "مدیریت مأموریت‌های تجهیزات پزشکی"], ["kariminia", "هلدینگ کریمی‌نیا", "Kariminia Holding", "HTML,CSS,JavaScript", "معرفی معماری و پروژه‌های ساختمانی با روایت تصویری"], ["kama", "کاما", "Kama", "PHP,Laravel,Blade,JavaScript", "معرفی خدمات نرم‌افزاری و دستیارهای کسب‌وکار"], ["badgiran-admin", "مدیریت بادگیران", "Badgiran Administration", "Nuxt,Vue,TypeScript", "مدیریت چند هتل و درخواست‌های مهمانان"], ["merinos", "فرش مرینوس", "Merinos Rugs", "JavaScript,PHP,CSS", "فروشگاه فرش و راهنمای انتخاب برای خانه"], ["merinos-admin", "پنل مرینوس", "Merinos Back Office", "JavaScript,PHP,CSS", "مدیریت کاتالوگ و سفارش‌های فرش"], ["shahryar-operator", "اپراتور شهریار", "Shahryar Operator", "Flutter,Dart,GetX", "اولویت‌بندی مأموریت‌های میدانی دوچرخه"], ["aban", "آبان", "Aban", "Flutter,Dart,GetX,Hive", "کنترل آبیاری هوشمند و پایش حسگرها"], ["badgiran", "بادگیران", "Badgiran", "Nuxt,Vue,TypeScript", "راهنمای سفر برای مهمانان هتل"], ["tainer", "فارم تینر", "Farm Tainer", "Flutter,GetX,Provider,HTTP", "مدیریت نواحی مزرعه و صف آبیاری"], ["mahguard", "ماه‌گارد", "MahGuard", "Flutter,GetX,Hive", "مدیریت دستگاه‌های حفاظتی و مخاطبان هشدار"], ["shahryar-support", "پشتیبانی شهریار", "Shahryar Support", "TypeScript,Node.js,JavaScript", "پایش ناوگان و گزارش موجودی دوچرخه‌ها"], ["kerman-bike", "دوچرخهٔ کرمان", "Kerman Bike", "Nuxt,Vue,TypeScript", "سفر شهری، کیف پول و پشتیبانی دوچرخه"], ["aryana", "آریانا", "Aryana", "Flutter,Dart,Provider,Sensors Plus", "اتصال و تنظیم کنترل‌های ماشین از روی گوشی"], ["yazd60", "یزد ۶۰", "Yazd 60", "PHP,JavaScript,CSS", "منوی آنلاین با حال‌وهوای ساندویچی‌های قدیمی"], ["yazd60-admin", "پنل یزد ۶۰", "Yazd 60 Operations", "PHP,JavaScript,CSS", "پیگیری سفارش‌های رستوران و گزارش روزانه"], ["kariminia-admin", "مدیریت هلدینگ کریمی‌نیا", "Kariminia Back Office", "JavaScript,HTML,CSS", "صندوق درخواست‌های مشاوره و مدیریت محتوا"], ["armax", "آرماکس", "Armax", "Flutter,Provider,GetX,Hive", "کنترل دزدگیر هوشمند از موبایل"], ["radin", "رادین", "Radin", "Flutter,Dart", "رابط کاربری پیام‌رسان با تم روشن و تیره"], ["todo", "ایزی تودو", "Easy Todo", "Flutter,Dart", "مدیریت کارهای روزانه به فارسی و انگلیسی"], ["blog", "بلاگ کلاب", "Blog Club", "Flutter,Dart", "تجربهٔ خواندن مقاله در موبایل"], ["sekanik", "سکانیک", "Sekanik", "PHP,JavaScript,CSS", "معرفی راهکارهای حفاظتی خانه و کسب‌وکار"], ["social-iv", "سوشال آی‌وی", "Social IV", "Flutter,Dart", "نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو"], ["nova", "نوا بوتیک", "Nova Boutique", "Nuxt,Vue,TypeScript", "ویترین دیجیتال پوشاک و مرور مجموعه‌ها"], ["sekanik-admin", "اتاق فرمان سکانیک", "Sekanik Commerce", "Nuxt,Vue,TypeScript,Pinia", "تحلیل فروش، سفارش‌ها و موجودی فروشگاه"], ["admin-panel", "داشبورد مدیریتی فارسی", "Persian Admin Dashboard", "JavaScript,Vite,Tailwind CSS", "مرور شاخص‌ها، تحلیل فعالیت و تراکنش‌ها"], ["kama-workspace", "فضای کاری کاما", "Kama Workspace", "React,TypeScript,Vite", "از تعریف پروژه تا پیگیری وظایف دستیارها"], ["azar-gold", "آذر گلد", "Azar Gold", "archive", "نمونهٔ رابط فروشگاه و مدیریت طلا"], ["electro-etminan", "الکترو اطمینان", "Electro Etminan", "archive", "معرفی دستگاه‌های جوش و پیگیری خدمات"], ["food-order", "سفارش غذا", "Food Ordering", "archive", "دو رابط مکمل برای مشتری و مدیر رستوران"]]</script><div id="listing"><nav class="pages" aria-label="صفحات پروژه‌ها"><a href="/projects/">1</a><a href="/projects/page/2/">2</a><a href="/projects/page/3/">3</a><a href="/projects/page/4/">4</a><a href="/projects/page/5/" aria-current="page">5</a></nav><div class="grid"><a class="card" href="/projects/kama-workspace/"><div class="media "><img decoding="async" src="data:image/webp;base64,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" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها" loading="lazy"></div><section><div class="row"><h3>فضای کاری کاما</h3><em>↗</em></div><p>از تعریف پروژه تا پیگیری وظایف دستیارها</p><small dir="ltr">React · TypeScript · Vite</small></section></a><a class="card" href="/projects/azar-gold/"><div class="media "><img decoding="async" src="https://mehdinoorzehi.ir/assets/thumbs/6bba19e8f5dbd98f.webp" width="1260" height="840" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا" loading="lazy"></div><section><div class="row"><h3>آذر گلد</h3><em>↗</em></div><p>نمونهٔ رابط فروشگاه و مدیریت طلا</p><small dir="ltr">تصاویر آرشیوی</small></section></a><a class="card" href="/projects/electro-etminan/"><div class="media "><img decoding="async" src="https://mehdinoorzehi.ir/assets/thumbs/ade285fa03296171.webp" width="1150" height="647" alt="الکترو اطمینان — معرفی دستگاه‌های جوش و پیگیری خدمات" loading="lazy"></div><section><div class="row"><h3>الکترو اطمینان</h3><em>↗</em></div><p>معرفی دستگاه‌های جوش و پیگیری خدمات</p><small dir="ltr">تصاویر آرشیوی</small></section></a><a class="card" href="/projects/food-order/"><div class="media "><img decoding="async" src="https://mehdinoorzehi.ir/assets/thumbs/be3dc4252ec2dca0.webp" width="1150" height="647" alt="سفارش غذا — دو رابط مکمل برای مشتری و مدیر رستوران" loading="lazy"></div><section><div class="row"><h3>سفارش غذا</h3><em>↗</em></div><p>دو رابط مکمل برای مشتری و مدیر رستوران</p><small dir="ltr">تصاویر آرشیوی</small></section></a></div><nav class="pages" aria-label="صفحات پروژه‌ها"><a href="/projects/">1</a><a href="/projects/page/2/">2</a><a href="/projects/page/3/">3</a><a href="/projects/page/4/">4</a><a href="/projects/page/5/" aria-current="page">5</a></nav></div><script>(() => {
+  <script type="application/json" id="search-index">[["behyar", "بهیار", "Behyar", "Next.js,React,TypeScript,Flutter", "همراه بیمار برای مراقبت روزانه و پیگیری درمان"], ["behyar-admin", "مدیریت مرکزی بهیار", "Behyar Administration", "Next.js,TypeScript,React", "داشبورد مدیریت پزشکان و بیماران"], ["shahryar", "شهریار", "Shahryar", "Flutter,Dart,Dio,Flutter Map,JavaScript", "دوچرخهٔ اشتراکی، از پیدا کردن ایستگاه تا شروع سفر"], ["mining", "عملیات معدن", "Mine Operations", "React,TypeScript,Vite,Flutter", "پنل‌های تخصصی حفاری، بارگیری و حمل"], ["behyar-doctor", "مطب پزشک بهیار", "Behyar for Doctors", "Next.js,React,TypeScript,Flutter", "پروندهٔ بیمار، درخواست ویزیت و پیگیری"], ["behyar-equipment", "بهیار تجهیز", "Behyar Equipment", "Next.js,React,TypeScript", "تأمین تجهیزات پزشکی از انتخاب بیمار تا تحویل"], ["behyar-technician", "تکنسین بهیار", "Behyar Field Service", "Next.js,React,TypeScript", "مدیریت مأموریت‌های تجهیزات پزشکی"], ["kariminia", "هلدینگ کریمی‌نیا", "Kariminia Holding", "HTML,CSS,JavaScript", "معرفی معماری و پروژه‌های ساختمانی با روایت تصویری"], ["kama", "کاما", "Kama", "PHP,Laravel,Blade,JavaScript", "معرفی خدمات نرم‌افزاری و دستیارهای کسب‌وکار"], ["badgiran-admin", "مدیریت بادگیران", "Badgiran Administration", "Nuxt,Vue,TypeScript", "مدیریت چند هتل و درخواست‌های مهمانان"], ["merinos", "فرش مرینوس", "Merinos Rugs", "JavaScript,PHP,CSS", "فروشگاه فرش و راهنمای انتخاب برای خانه"], ["merinos-admin", "پنل مرینوس", "Merinos Back Office", "JavaScript,PHP,CSS", "مدیریت کاتالوگ و سفارش‌های فرش"], ["shahryar-operator", "اپراتور شهریار", "Shahryar Operator", "Flutter,Dart,GetX", "اولویت‌بندی مأموریت‌های میدانی دوچرخه"], ["aban", "آبان", "Aban", "Flutter,Dart,GetX,Hive", "کنترل آبیاری هوشمند و پایش حسگرها"], ["badgiran", "بادگیران", "Badgiran", "Nuxt,Vue,TypeScript", "راهنمای سفر برای مهمانان هتل"], ["tainer", "فارم تینر", "Farm Tainer", "Flutter,GetX,Provider,HTTP", "مدیریت نواحی مزرعه و صف آبیاری"], ["mahguard", "ماه‌گارد", "MahGuard", "Flutter,GetX,Hive", "مدیریت دستگاه‌های حفاظتی و مخاطبان هشدار"], ["shahryar-support", "پشتیبانی شهریار", "Shahryar Support", "TypeScript,Node.js,JavaScript", "پایش ناوگان و گزارش موجودی دوچرخه‌ها"], ["kerman-bike", "دوچرخهٔ کرمان", "Kerman Bike", "Nuxt,Vue,TypeScript", "سفر شهری، کیف پول و پشتیبانی دوچرخه"], ["aryana", "آریانا", "Aryana", "Flutter,Dart,Provider,Sensors Plus", "اتصال و تنظیم کنترل‌های ماشین از روی گوشی"], ["yazd60", "یزد ۶۰", "Yazd 60", "PHP,JavaScript,CSS", "منوی آنلاین با حال‌وهوای ساندویچی‌های قدیمی"], ["yazd60-admin", "پنل یزد ۶۰", "Yazd 60 Operations", "PHP,JavaScript,CSS", "پیگیری سفارش‌های رستوران و گزارش روزانه"], ["kariminia-admin", "مدیریت هلدینگ کریمی‌نیا", "Kariminia Back Office", "JavaScript,HTML,CSS", "صندوق درخواست‌های مشاوره و مدیریت محتوا"], ["armax", "آرماکس", "Armax", "Flutter,Provider,GetX,Hive", "کنترل دزدگیر هوشمند از موبایل"], ["radin", "رادین", "Radin", "Flutter,Dart", "رابط کاربری پیام‌رسان با تم روشن و تیره"], ["todo", "ایزی تودو", "Easy Todo", "Flutter,Dart", "مدیریت کارهای روزانه به فارسی و انگلیسی"], ["blog", "بلاگ کلاب", "Blog Club", "Flutter,Dart", "تجربهٔ خواندن مقاله در موبایل"], ["sekanik", "سکانیک", "Sekanik", "PHP,JavaScript,CSS", "معرفی راهکارهای حفاظتی خانه و کسب‌وکار"], ["social-iv", "سوشال آی‌وی", "Social IV", "Flutter,Dart", "نمونهٔ شبکهٔ اجتماعی برای اشتراک عکس و ویدئو"], ["nova", "نوا بوتیک", "Nova Boutique", "Nuxt,Vue,TypeScript", "ویترین دیجیتال پوشاک و مرور مجموعه‌ها"], ["sekanik-admin", "اتاق فرمان سکانیک", "Sekanik Commerce", "Nuxt,Vue,TypeScript,Pinia", "تحلیل فروش، سفارش‌ها و موجودی فروشگاه"], ["admin-panel", "داشبورد مدیریتی فارسی", "Persian Admin Dashboard", "JavaScript,Vite,Tailwind CSS", "مرور شاخص‌ها، تحلیل فعالیت و تراکنش‌ها"], ["kama-workspace", "فضای کاری کاما", "Kama Workspace", "React,TypeScript,Vite", "از تعریف پروژه تا پیگیری وظایف دستیارها"], ["azar-gold", "آذر گلد", "Azar Gold", "archive", "نمونهٔ رابط فروشگاه و مدیریت طلا"], ["electro-etminan", "الکترو اطمینان", "Electro Etminan", "archive", "معرفی دستگاه‌های جوش و پیگیری خدمات"], ["food-order", "سفارش غذا", "Food Ordering", "archive", "دو رابط مکمل برای مشتری و مدیر رستوران"]]</script><div id="listing"><nav class="pages" aria-label="صفحات پروژه‌ها"><a href="/projects/">1</a><a href="/projects/page/2/">2</a><a href="/projects/page/3/">3</a><a href="/projects/page/4/">4</a><a href="/projects/page/5/" aria-current="page">5</a></nav><div class="grid"><a class="card" href="/projects/kama-workspace/"><div class="media "><img style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwBACdASogABUAPvVkqFAqpaQit+gBUB6JZwDHMD9ntk1+07nVSE0+AAAA/vCAax48q4pnFEVVyupFNOXZwtmGusXNsAHeIFj4QAK0IQAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/thumbs/5493994fd8f24491.webp" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها" loading="lazy"></div><section><div class="row"><h3>فضای کاری کاما</h3><em>↗</em></div><p>از تعریف پروژه تا پیگیری وظایف دستیارها</p><small dir="ltr">React · TypeScript · Vite</small></section></a><a class="card" href="/projects/azar-gold/"><div class="media "><img style="background-image:url(data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwBACdASogABUAPxF8tFOsJ6SiqAqpgCIJZwAAj/Ulv1wchpxudXcLXlqIcU8KPcAA/uYqIKUDNSBf7UxKmgRI7gDre1Uy1j/iYUSQ6xwzOxCoHyp5qr60b/AlXTgWh/OtZtWFrd7UpMnT1g7RcxomOBRIHG7EyfPc+4VzYw1wxZDtKR16XUBa58rN1fhtoSSn5EobsUm+IaebtVZUsnAZ4W0DbXybAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/thumbs/1ec67d7ad95112a0.webp" width="1260" height="840" alt="آذر گلد — نمونهٔ رابط فروشگاه و مدیریت طلا" loading="lazy"></div><section><div class="row"><h3>آذر گلد</h3><em>↗</em></div><p>نمونهٔ رابط فروشگاه و مدیریت طلا</p><small dir="ltr">تصاویر آرشیوی</small></section></a><a class="card" href="/projects/electro-etminan/"><div class="media "><img style="background-image:url(data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBQCdASogABIAPxF4s1IsJySisBgIAYAiCWMAvmlOP/gRJyQEgURWmTuqXp3oog/FMbSwAAD+78P05soWb0ERc4O36iJ7ZQA3063o/Y79Qlr53F+nmMJcHOgh/y1PxQypkUA0xgxartRupbu2hx0SLDuYxv5orNzpCqhUQTLx2SXzijMiqqOjSfRh8q16cYP1QXLsAGu7UsgCdCTs2Jsm/9ypKzx6afBo+O4suT+Z9+qCVQR3xeEz4G4iT0JtiAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/thumbs/8ad1488fa3e8ca3d.webp" width="1150" height="647" alt="الکترو اطمینان — معرفی دستگاه‌های جوش و پیگیری خدمات" loading="lazy"></div><section><div class="row"><h3>الکترو اطمینان</h3><em>↗</em></div><p>معرفی دستگاه‌های جوش و پیگیری خدمات</p><small dir="ltr">تصاویر آرشیوی</small></section></a><a class="card" href="/projects/food-order/"><div class="media "><img style="background-image:url(data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBQCdASogABIAPxFysFAsJqSisAgBgCIJQBhmhDwtizkc6FcN/hw0CN8gIRfRpnLm0AD+4Il8tgbBRb/UV9tp7VJyvqqemUy4O+TVhMgaUvSk+M6GZaP8pfkLx8WTFcqSo/C+dtihCeo1TpzXHA+5irG98rBXVkKbdDBBFaJ7W5x+0wPL/pcY+vfbMBoc69j4e+P/wameqL6f/gCE/WKooHZFgz4P69V0vTX+e4/rQo8tUAAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/thumbs/92228cf6706050ca.webp" width="1150" height="647" alt="سفارش غذا — دو رابط مکمل برای مشتری و مدیر رستوران" loading="lazy"></div><section><div class="row"><h3>سفارش غذا</h3><em>↗</em></div><p>دو رابط مکمل برای مشتری و مدیر رستوران</p><small dir="ltr">تصاویر آرشیوی</small></section></a></div><nav class="pages" aria-label="صفحات پروژه‌ها"><a href="/projects/">1</a><a href="/projects/page/2/">2</a><a href="/projects/page/3/">3</a><a href="/projects/page/4/">4</a><a href="/projects/page/5/" aria-current="page">5</a></nav></div></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
+ const viewer=document.querySelector('dialog');
+ const photos=[...document.querySelectorAll('.gallery a')];
+ const image=new Image();
+ const buttons=viewer.querySelectorAll('button');
+ let index=0;
+ function show(n){
+  index=(n+photos.length)%photos.length;
+  if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
+  image.alt=photos[index].firstElementChild.alt;
+  const photo=photos[index].firstElementChild;
+  image.src=photo.naturalWidth ? photo.src : photos[index].href;
+  viewer.querySelector('output').textContent=(index+1)+' / '+photos.length;
+ }
+ photos.forEach((a,n)=>a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!viewer.showModal)return;
+  e.preventDefault();
+  show(n);
+  viewer.showModal();
+ });
+ buttons[0].onclick=()=>show(index-1);
+ buttons[1].onclick=()=>show(index+1);
+ buttons[2].onclick=()=>viewer.close();
+ viewer.onkeydown=e=>{
+  if(e.key==='ArrowRight') show(index+1);
+  if(e.key==='ArrowLeft') show(index-1);
+ };
+ viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+}
+function search(){
  const box=document.querySelector('.lookup');
  const input=box.querySelector('input');
  const out=document.querySelector('#matches');
@@ -139,12 +181,12 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  }
  box.hidden=false;
  input.addEventListener('input',render);
- window.addEventListener('pageshow',render);
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +207,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

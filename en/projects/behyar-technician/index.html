@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/behyar-technician/", "name": "Behyar Field Service | Medical equipment field assignments | Mehdi Noorzehi", "description": "The technician starts with an open-job count and a scheduled visit. The jobs view separates today’s assignments from later visits and completed work. A sample team member and a demonstration order populate these screens.", "image": "https://mehdinoorzehi.ir/assets/work/behyar-technician.0.fcc51c7289.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-technician/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Field Service</a><h1>Behyar Field Service</h1><h2>Medical equipment field assignments</h2><p>The technician starts with an open-job count and a scheduled visit. The jobs view separates today’s assignments from later visits and completed work. A sample team member and a demonstration order populate these screens.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>React</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,UklGRoYEAABXRUJQVlA4IHoEAACwKgCdASpUAdsAPsVirVAnqiSjJNJ4cUAYiWdu4XNA7/W//9BWuXc7zc6Ks+8AwQgvyF6lEvj1JLofXCsDJorolwkK4bH26kPFUrNyXhtJGOX7hGvE7rn1pdLpdLpdLpdLpdLn8r381P67oNgBQxG3fxnqCVkJ2f6Nfk5/wylti2ht/zUGotAEqUyAZszF/x04TrZ9SWeBfHvxnAwPdWRq7r1XNakKmOvGhC7ePi2/iWoLCIlEolEolEogzqZfmWdm98ycP1dAf503ckjSOTjjVYRgTU3pa8NAuwIQIs6/4Yv6WqC53v3wPwRW5XEXoanej58+YoOMf+Qlh5BPJY0nUVpKM2KTY0uh9cKlwckbNd/9WQ8IgHoZtUfhEA9DNoZtDNoj89DNoZtDNoZtDSwmZtDNoZtDNoZwDYgHoZtDNoZtDSrhEA9DNoZtDNoiTaonoZtDNoZtDSrJdsI4AAD+9+OLWOZLyqtOyIET9z3zyej19TdDmouwmZYmRA8zC/AW8+JoJm0NvFI6wiiHlSHQLpR1v0XHbr1baJ2Rzxe8cgHEg17t7IZhK7xsXSYE5vNK5KPlrrHOKhHJFxt5VjKyghKBLkO1+aGuR5w1D/VXtYRCXkEmlJdr1hdx3K3xtb2fAtCxrYzkXtZHHghEe3Ov+oCucwj19CZ9QYQmhO51HfAMR8x8W0CWyobll/A3C0o/kODwS5N3zkZLjcnRei5DuIiTqI9R3TGd1mgCpYlPHe7Td/uZCAQVK/hBCRQ8fMU9Sm3vT4kHkJ0jKE1macn2UHIn4el1R4UoI9y7kFv1Ohqdii0fTYEUhFWebucCaYMil47EfHSQ/I13zwnLUuijQ7p8J02mn1dbGiVI4nll4tWOGGUr3oYcs1WaLDBTb2C7lGFmDY2C2ozFz+GDn+l536ApUtn9iP3LRFnyk2QEbrtwX6MzdbmYn4A/lk+YlyWwBoDp2SEKb8lkinIoF+LwnAeiiLIEQOg9651IzKISyZGjxgLM4P9RZGBiRWwny1ORMFN8gn2n1jEKUxCB3eUzfw1dttWX6Ai+JLSMeMLBiWJXoMU+mDv28kbO9W6g+J2jmosylbsgDXCDM4dV1IdOgNwWDCcDcFgwnA3BYMHaGdIRqUAPPWs1boMMYvWomp1p197BZJsccHLOKwymjwGDvNWQpfYDVMyTnHreJWbCwsrdOGqJyc4P4/vKBSYlXvSjXGs+VnEuF9NTjsyOMRQeJVba0MRUVoqecNutvzeyf2kna1sxJSwhjRHty2gox3weZTRtXVy8dn9y2Q9Mq8JcMwTC3FJfnBbb4wXYkgi/UjthhU7eNuJk8ANcP7gNO+TsawJaIjFo5jysSR0TPQ0+KBa3gn5KHv8+cfnoIjBRW2AhPVRBsg38gXIlciBxaz7PBYw+wOChm/1J88QYOmxvhUhrWgXbHON9sUZSXT+C4mwaRpwinAacnlU/7/zHOvPIAAAT6gBlMAIdAAq1ADnAcAOhwBEIAGGK4UdB+xvXvl2z+wVZUZaAAAA=)" class="wide" href="https://mehdinoorzehi.ir/assets/work/behyar-technician.0.fcc51c7289.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-technician.0.fcc51c7289.webp" width="1400" height="900" alt="Behyar Field Service — Medical equipment field assignments · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/behyar-technician.1.dbb0e0ca30.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/behyar-technician.1.dbb0e0ca30.webp" width="1400" height="900" alt="Behyar Field Service — Medical equipment field assignments · 2" loading="lazy"></a></div><article><a class="btn" href="/en/projects/kariminia/">Next project · Kariminia Holding ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/behyar-technician/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/">Projects / Behyar Field Service</a><h1>Behyar Field Service</h1><h2>Medical equipment field assignments</h2><p>The technician starts with an open-job count and a scheduled visit. The jobs view separates today’s assignments from later visits and completed work. A sample team member and a demonstration order populate these screens.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Next.js</span><span>React</span><span>TypeScript</span></div></div><h2>Project gallery</h2><small>Demo screens with sample data</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/behyar-technician.0.fcc51c7289.webp"><img style="background-image:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASogABUAPxFyr1AsJqQmsAgBgCIJYwDMHCHXgrO0imwsOlSAAP7Xk5IZQYBeb/KkCB8O6IhLUMrBKLzvr4P3egKaUgMvSPjBIs0wAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-technician.0.fcc51c7289.webp" width="1400" height="900" alt="Behyar Field Service — Medical equipment field assignments · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/behyar-technician.1.dbb0e0ca30.webp"><img style="background-image:url(data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASogABUAPxF8sVSsJ6QjKAqpgCIJaQAAQXNRUAD+78wx7sMQxTnSmieJQAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/behyar-technician.1.dbb0e0ca30.webp" width="1400" height="900" alt="Behyar Field Service — Medical equipment field assignments · 2" loading="lazy"></a></div><article><a class="btn" href="/en/projects/kariminia/">Next project · Kariminia Holding ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

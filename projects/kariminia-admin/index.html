@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/kariminia-admin/", "name": "مدیریت هلدینگ کریمی‌نیا | صندوق درخواست‌های مشاوره و مدیریت محتوا | مهدی نورزهی", "description": "هر درخواست در جدولی با موضوع، زمان و وضعیت قرار می‌گیرد. مدیر با باز کردن ردیف، پیام و کد پیگیری را می‌بیند و می‌تواند وضعیت رسیدگی را تغییر دهد. همهٔ درخواست‌های نمایش‌داده‌شده نمونه هستند.", "image": "https://mehdinoorzehi.ir/assets/work/kariminia-admin.0.11edfaf6b8.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/kariminia-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/3/">پروژه‌ها / مدیریت هلدینگ کریمی‌نیا</a><h1>مدیریت هلدینگ کریمی‌نیا</h1><h2>صندوق درخواست‌های مشاوره و مدیریت محتوا</h2><p>هر درخواست در جدولی با موضوع، زمان و وضعیت قرار می‌گیرد. مدیر با باز کردن ردیف، پیام و کد پیگیری را می‌بیند و می‌تواند وضعیت رسیدگی را تغییر دهد. همهٔ درخواست‌های نمایش‌داده‌شده نمونه هستند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/kariminia-admin.0.11edfaf6b8.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kariminia-admin.0.11edfaf6b8.webp" width="1380" height="887" alt="مدیریت هلدینگ کریمی‌نیا — صندوق درخواست‌های مشاوره و مدیریت محتوا · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/kariminia-admin.1.78592db1a7.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kariminia-admin.1.78592db1a7.webp" width="1380" height="887" alt="مدیریت هلدینگ کریمی‌نیا — صندوق درخواست‌های مشاوره و مدیریت محتوا · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/armax/">پروژه بعدی · آرماکس ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/kariminia-admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/3/">پروژه‌ها / مدیریت هلدینگ کریمی‌نیا</a><h1>مدیریت هلدینگ کریمی‌نیا</h1><h2>صندوق درخواست‌های مشاوره و مدیریت محتوا</h2><p>هر درخواست در جدولی با موضوع، زمان و وضعیت قرار می‌گیرد. مدیر با باز کردن ردیف، پیام و کد پیگیری را می‌بیند و می‌تواند وضعیت رسیدگی را تغییر دهد. همهٔ درخواست‌های نمایش‌داده‌شده نمونه هستند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/kariminia-admin.0.11edfaf6b8.webp"><img style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwBACdASogABUAPxFwrVAsJiQisAgBgCIJZwDM0CHcOh2OARJYMgdh/2kMAAD2dycXdeaIEtAofj+MC37FePYwXjnRWfiRGxSJeOQWEEAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kariminia-admin.0.11edfaf6b8.webp" width="1380" height="887" alt="مدیریت هلدینگ کریمی‌نیا — صندوق درخواست‌های مشاوره و مدیریت محتوا · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/kariminia-admin.1.78592db1a7.webp"><img style="background-image:url(data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASogABUAPxF2s1CsJySjsAgBgCIJaQAAW+HseZr383cxlgBgAP7PXlcnQCJk9JP9m+Rc341uQTQumeiEG0Mw5yKtWnfGpLOCmOI7wd1VAp8AwAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kariminia-admin.1.78592db1a7.webp" width="1380" height="887" alt="مدیریت هلدینگ کریمی‌نیا — صندوق درخواست‌های مشاوره و مدیریت محتوا · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/armax/">پروژه بعدی · آرماکس ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

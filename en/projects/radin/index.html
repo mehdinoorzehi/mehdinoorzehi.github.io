@@ -109,9 +109,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/en/projects/radin/", "name": "Radin | A messaging interface in light and dark themes | Mehdi Noorzehi", "description": "This interface study covers a conversation list and a message thread in two themes. Spacing groups related messages while bubble colors distinguish incoming and outgoing text.", "image": "https://mehdinoorzehi.ir/assets/work/radin.0.v1.webp", "inLanguage": "en", "author": {"name": "Mehdi Noorzehi", "alternateName": "مهدی نورزهی", "jobTitle": "Software developer and Flutter specialist", "url": "https://mehdinoorzehi.ir/en/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/radin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
-<main><div class="intro"><a class="more" href="/en/projects/page/4/">Projects / Radin</a><h1>Radin</h1><h2>A messaging interface in light and dark themes</h2><p>This interface study covers a conversation list and a message thread in two themes. Spacing groups related messages while bubble colors distinguish incoming and outgoing text.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>Project gallery</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/radin.0.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/radin.0.v1.webp" width="1440" height="810" alt="Radin — A messaging interface in light and dark themes · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/radin.1.v1.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/radin.1.v1.webp" width="1440" height="810" alt="Radin — A messaging interface in light and dark themes · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/radin.2.v2.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/radin.2.v2.webp" width="1340" height="754" alt="Radin — A messaging interface in light and dark themes · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/todo/">Next project · Easy Todo ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/en/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/en/" >Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/" >About</a><a href="/en/contact/" >Contact</a></nav><a class="lang" lang="fa" href="/projects/radin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>فارسی</a></header>
+<main><div class="intro"><a class="more" href="/en/projects/page/4/">Projects / Radin</a><h1>Radin</h1><h2>A messaging interface in light and dark themes</h2><p>This interface study covers a conversation list and a message thread in two themes. Spacing groups related messages while bubble colors distinguish incoming and outgoing text.</p><h3>Technologies</h3><div class="tags" dir="ltr"><span>Flutter</span><span>Dart</span></div></div><h2>Project gallery</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/radin.0.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASogABIAPxF4sVIsJySisBgIAYAiCUAXYAaN8i3bttebY+GAAAD+8MC8AsvpizKKHjYeHqPBeqsZdIG5cB5KKTi34jQfys2uOI60XAoTz1G+u/nGXt/003JFzrZXzi9PIRzHWdpqG+dRXyj5YoV4cggAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/radin.0.v1.webp" width="1440" height="810" alt="Radin — A messaging interface in light and dark themes · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/radin.1.v1.webp"><img style="background-image:url(data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASogABIAPxF+t1WsJ6UjKAgBgCIJZACsM6HBrCzdL8Yp73FdEuiuQbnAAP51rpXrLaO9JHBq4oygavWcKB4g1kuTDPurANtshlNTs37HYgGBfB2PV1F4aVyGd/kezqTHQjSW5Syinnikw4oZfks/Qt/yIxYCmdoySlthyX584ipXmioAoHAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/radin.1.v1.webp" width="1440" height="810" alt="Radin — A messaging interface in light and dark themes · 2" loading="lazy"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/radin.2.v2.webp"><img style="background-image:url(data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASogABIAPxF+tlWsJ6SjKAgBgCIJYwDG9YxEd3PDqtdO9a248QFGXl8gjLbZfEXgAP7r8CbixH7ljMmmuRNQ3tZTgepV/rgXlhCk/i9D/C1JMixyd69WIa1UvQ2vtNYGtX7um5VyEM6PCoHPnB70Q6UxrUpWe+dUCRthRZ0d0DRNiZqx94d1rZSVRhkfK4Dde71hieKZdl3ltCly8mdhXTOs0RJmBIZfDm8EeEpZjUgAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/radin.2.v2.webp" width="1340" height="754" alt="Radin — A messaging interface in light and dark themes · 3" loading="lazy"></a></div><article><a class="btn" href="/en/projects/todo/">Next project · Easy Todo ↗</a></article><dialog aria-label="Image viewer"><div class="row" dir="ltr"><button aria-label="Previous">←</button><output aria-live="polite"></output><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog></main>
+<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -120,6 +132,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -139,11 +152,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -164,16 +205,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/en/about/">Mehdi Noorzehi © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/en/contact/">Work with me ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

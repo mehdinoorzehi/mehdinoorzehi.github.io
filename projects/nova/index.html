@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/nova/", "name": "نوا بوتیک | ویترین دیجیتال پوشاک و مرور مجموعه‌ها | مهدی نورزهی", "description": "صفحهٔ نخست یک مجموعهٔ منتخب را معرفی می‌کند و به فهرست محصولات راه می‌دهد. در کاتالوگ، خریدار می‌تواند دسته‌های لباس را با کارت‌های تصویری مقایسه کند. تصاویر از نسخهٔ نمایشی فروشگاه تهیه شده‌اند.", "image": "https://mehdinoorzehi.ir/assets/work/nova.0.527034eaa3.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/nova/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / نوا بوتیک</a><h1>نوا بوتیک</h1><h2>ویترین دیجیتال پوشاک و مرور مجموعه‌ها</h2><p>صفحهٔ نخست یک مجموعهٔ منتخب را معرفی می‌کند و به فهرست محصولات راه می‌دهد. در کاتالوگ، خریدار می‌تواند دسته‌های لباس را با کارت‌های تصویری مقایسه کند. تصاویر از نسخهٔ نمایشی فروشگاه تهیه شده‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/nova.0.527034eaa3.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/nova.0.527034eaa3.webp" width="1380" height="887" alt="نوا بوتیک — ویترین دیجیتال پوشاک و مرور مجموعه‌ها · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/nova.1.37ebe981ae.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/nova.1.37ebe981ae.webp" width="1380" height="887" alt="نوا بوتیک — ویترین دیجیتال پوشاک و مرور مجموعه‌ها · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/sekanik-admin/">پروژه بعدی · اتاق فرمان سکانیک ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/nova/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/4/">پروژه‌ها / نوا بوتیک</a><h1>نوا بوتیک</h1><h2>ویترین دیجیتال پوشاک و مرور مجموعه‌ها</h2><p>صفحهٔ نخست یک مجموعهٔ منتخب را معرفی می‌کند و به فهرست محصولات راه می‌دهد. در کاتالوگ، خریدار می‌تواند دسته‌های لباس را با کارت‌های تصویری مقایسه کند. تصاویر از نسخهٔ نمایشی فروشگاه تهیه شده‌اند.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>Nuxt</span><span>Vue</span><span>TypeScript</span></div></div><h2>تصاویر پروژه</h2><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/nova.0.527034eaa3.webp"><img style="background-image:url(data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASogABUAPwlsrlArpaQit/VYAXAhCUAAFlVHytPIhRK5FkQzuO6ydugA/u4uFmZwaLTamm8d6244aR2NjTi/8JdPDgBhESzW/Sh7kecly+5P4rIlg+38sXOyzmQLJEVLehlX4fSPdnEAJtTLSfgmQLAPK/5rUBY3o+hC+PcFtZdTB8gAAAA=)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/nova.0.527034eaa3.webp" width="1380" height="887" alt="نوا بوتیک — ویترین دیجیتال پوشاک و مرور مجموعه‌ها · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/nova.1.37ebe981ae.webp"><img style="background-image:url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBQCdASogABUAPxF4t1KsJyWiqAqpgCIJZwDKtDNLQ/buMXyK/THzBVYrdDQjYMvlRYAA/u3s8kdA1+AEkULF9v5sE4cKYxOcHnndiFcGhwL8cRQJO9ypH6JWnRsV0FIjaTudHNgbP4vAWlVHtolrZs+3gUVaxqbcYBv2tP5NgKP5ETwAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/nova.1.37ebe981ae.webp" width="1380" height="887" alt="نوا بوتیک — ویترین دیجیتال پوشاک و مرور مجموعه‌ها · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/sekanik-admin/">پروژه بعدی · اتاق فرمان سکانیک ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;

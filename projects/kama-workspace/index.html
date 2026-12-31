@@ -110,9 +110,21 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
 #matches a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:var(--blue)}
 #matches p{margin:0;color:var(--dim)}
 @media(max-width:450px){.lookup input::placeholder{font-size:13px}.lookup input{padding-inline-end:78px}.lookup output{font-size:12px}}
+.logo{font-size:clamp(14px,3.8vw,19px);letter-spacing:.1px;gap:6px;white-space:nowrap}
+@media(max-width:400px){.logo svg{width:25px}.lang{padding:4px 8px;gap:5px}}
+.media img,.gallery img{background-size:100% 100%;background-repeat:no-repeat;background-position:center}
+.media:not(.phones){padding:3%;align-items:center}
+.media:not(.phones) img{object-fit:contain;border-radius:9px;background-size:contain}
+.phones img,.gallery img{background-size:contain}
+dialog{color:white}
+html[aria-busy]::after{content:"";position:fixed;inset:0 0 auto;height:3px;z-index:99;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+main:focus{outline:none}
+.media:not(.phones) img{width:auto;max-width:100%;height:auto;max-height:100%;box-shadow:none;filter:drop-shadow(0 5px 9px #07132255)}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "url": "https://mehdinoorzehi.ir/projects/kama-workspace/", "name": "فضای کاری کاما | از تعریف پروژه تا پیگیری وظایف دستیارها | مهدی نورزهی", "description": "کاربر نیازهای پروژه را در محیط ایجاد پروژه ثبت می‌کند. کارهای واگذارشده به دستیارها در نمای وظایف قابل مرورند و جزئیات هر کار در فضای پروژه دنبال می‌شود. این نسخه با پروژه‌ها و وظایف فرضی اجرا شده است.", "image": "https://mehdinoorzehi.ir/assets/work/kama-workspace.0.5f41f690c3.webp", "inLanguage": "fa", "author": {"name": "مهدی نورزهی", "alternateName": "Mehdi Noorzehi", "jobTitle": "توسعه‌دهنده نرم‌افزار و متخصص فلاتر", "url": "https://mehdinoorzehi.ir/", "image": "https://mehdinoorzehi.ir/assets/img/profile.fb919b215f04.webp", "sameAs": ["https://github.com/mehdinoorzehi", "https://www.linkedin.com/in/mehdi-noorzehi-b90419281/"], "@type": "Person"}}</script></head>
-<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>Mehdi<b>.dev</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/kama-workspace/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
-<main><div class="intro"><a class="more" href="/projects/page/5/">پروژه‌ها / فضای کاری کاما</a><h1>فضای کاری کاما</h1><h2>از تعریف پروژه تا پیگیری وظایف دستیارها</h2><p>کاربر نیازهای پروژه را در محیط ایجاد پروژه ثبت می‌کند. کارهای واگذارشده به دستیارها در نمای وظایف قابل مرورند و جزئیات هر کار در فضای پروژه دنبال می‌شود. این نسخه با پروژه‌ها و وظایف فرضی اجرا شده است.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a style="background:center/contain no-repeat url(data:image/webp;base64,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)" class="wide" href="https://mehdinoorzehi.ir/assets/work/kama-workspace.0.5f41f690c3.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kama-workspace.0.5f41f690c3.webp" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها · 1" loading="lazy"></a><a class="" href="https://mehdinoorzehi.ir/assets/work/kama-workspace.1.56731e1e9a.webp"><img decoding="async" src="https://mehdinoorzehi.ir/assets/work/kama-workspace.1.56731e1e9a.webp" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/azar-gold/">پروژه بعدی · آذر گلد ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog><script>(() => {
+<body><header><a class="logo" dir="ltr" href="/"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#57ddff" d="M2 18 17 3h10L12 18l5 5-5 5z"/><path fill="#459bff" d="M15 18 26 7l6 6-11 11z"/><path fill="#2766da" d="m15 25 6-6 12 12H21z"/></svg><span>MEHDI <b>NOORZEHI</b></span></a><nav><a href="/" >خانه</a><a href="/projects/" aria-current="page">پروژه‌ها</a><a href="/about/" >درباره من</a><a href="/contact/" >تماس</a></nav><a class="lang" lang="en" href="/en/projects/kama-workspace/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></header>
+<main><div class="intro"><a class="more" href="/projects/page/5/">پروژه‌ها / فضای کاری کاما</a><h1>فضای کاری کاما</h1><h2>از تعریف پروژه تا پیگیری وظایف دستیارها</h2><p>کاربر نیازهای پروژه را در محیط ایجاد پروژه ثبت می‌کند. کارهای واگذارشده به دستیارها در نمای وظایف قابل مرورند و جزئیات هر کار در فضای پروژه دنبال می‌شود. این نسخه با پروژه‌ها و وظایف فرضی اجرا شده است.</p><h3>فناوری‌ها</h3><div class="tags" dir="ltr"><span>React</span><span>TypeScript</span><span>Vite</span></div></div><h2>تصاویر پروژه</h2><small>نمایش آزمایشی با داده‌های ساختگی</small><div class="gallery"><a class="wide" href="https://mehdinoorzehi.github.io/assets/work/kama-workspace.0.5f41f690c3.webp"><img style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwBACdASogABUAPvVkqFAqpaQit+gBUB6JZwDHMD9ntk1+07nVSE0+AAAA/vCAax48q4pnFEVVyupFNOXZwtmGusXNsAHeIFj4QAK0IQAAAA==)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kama-workspace.0.5f41f690c3.webp" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها · 1" loading="eager"></a><a class="" href="https://mehdinoorzehi.github.io/assets/work/kama-workspace.1.56731e1e9a.webp"><img style="background-image:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASogABUAPxF4sVIsJySiqA1RgCIJZwDC+Bif7p9z6dAAAP7vaTg8l3WcJRu5dGVYHct2Ynlyun/0UIByZevAiuw8asvHY18ktZ3YAAAA)" decoding="async" src="https://mehdinoorzehi.github.io/assets/work/kama-workspace.1.56731e1e9a.webp" width="1380" height="887" alt="فضای کاری کاما — از تعریف پروژه تا پیگیری وظایف دستیارها · 2" loading="lazy"></a></div><article><a class="btn" href="/projects/azar-gold/">پروژه بعدی · آذر گلد ↗</a></article><dialog aria-label="نمایش تصاویر"><div class="row" dir="ltr"><button aria-label="قبلی">←</button><output aria-live="polite"></output><button aria-label="بعدی">→</button><button aria-label="بستن">×</button></div></dialog></main>
+<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+<script>function gallery(){
  const viewer=document.querySelector('dialog');
  const photos=[...document.querySelectorAll('.gallery a')];
  const image=new Image();
@@ -121,6 +133,7 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
  function show(n){
   index=(n+photos.length)%photos.length;
   if(!image.parentNode)viewer.prepend(image);
+  image.onerror=()=>{image.onerror=null;image.src='https://mehdinoorzehi.ir'+photos[index].pathname};
   image.alt=photos[index].firstElementChild.alt;
   const photo=photos[index].firstElementChild;
   image.src=photo.naturalWidth ? photo.src : photos[index].href;
@@ -140,11 +153,39 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
   if(e.key==='ArrowLeft') show(index-1);
  };
  viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
-})();
-</script><script>// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
-(() => {
+}
+function search(){
+ const box=document.querySelector('.lookup');
+ const input=box.querySelector('input');
+ const out=document.querySelector('#matches');
+ const listing=document.querySelector('#listing');
+ const data=JSON.parse(document.querySelector('#search-index').textContent);
+ const fa=document.documentElement.lang==='fa';
+ const normalize=text=>text.toLowerCase().replaceAll('ي','ی').replaceAll('ك','ک').replace(/[\s\u200c.-]+/g,'');
+ function render(){
+  const q=normalize(input.value);
+  listing.hidden=!!q;
+  out.replaceChildren();
+  const rows=q?data.filter(row=>normalize(row.join(' ')).includes(q)):[];
+  box.querySelector('output').textContent=q?rows.length+(fa?' نتیجه':' results'):'';
+  for(const [slug,title,,,summary] of rows){
+   const link=document.createElement('a');
+   link.href=(fa?'/':'/en/')+'projects/'+slug+'/';
+   link.textContent=title+' ↗';
+   const line=document.createElement('p');
+   line.textContent=summary;
+   link.append(line);
+   out.append(link);
+  }
+ }
+ box.hidden=false;
+ input.addEventListener('input',render);
+ render();
+}
+// Only retry a visible image if the CDN stalls or fails. Keep native lazy loading.
+function recover(){
  if (!('IntersectionObserver' in window)) return;
- const backup='https://mehdinoorzehi.github.io';
+ const backup='https://mehdinoorzehi.ir';
  const observer=new IntersectionObserver(entries=>{
   for(const {target:img,isIntersecting} of entries){
    if(!isIntersecting) continue;
@@ -165,16 +206,75 @@ header{flex-wrap:wrap;gap:8px;padding:14px 0 6px}header nav{order:3;width:100%;g
    else{
     img.addEventListener('error',retry);
     img.addEventListener('load',clear);
-    timer=setTimeout(retry,4500);
+    timer=setTimeout(retry,1700);
    }
   }
  });
  for(const img of document.images){
-  if(img.src.startsWith('https://mehdinoorzehi.ir/assets/')) observer.observe(img);
+  if(img.src.startsWith('https://mehdinoorzehi.github.io/assets/')) observer.observe(img);
  }
+}
+(() => {
+ const root=document.documentElement;
+ const mirror=location.hostname==='mehdinoorzehi.ir'?'https://mehdinoorzehi.github.io':location.origin;
+ const cache=new Map();
+ let pending;
+ history.scrollRestoration='manual';
+ function init(){
+  if(document.querySelector('.lookup')) search();
+  if(document.querySelector('dialog')) gallery();
+  recover();
+ }
+ init();
+ if(!window.AbortController || !window.fetch)return;
+ async function navigate(path,back=false){
+  if(!back) history.replaceState({y:scrollY,q:document.querySelector('.lookup input')?.value},'');
+  pending?.abort();
+  const request=pending=new AbortController();
+  const timeout=setTimeout(()=>request.abort(),3200);
+  root.setAttribute('aria-busy','true');
+  try{
+   let html=cache.get(path);
+   if(!html){
+    const response=await fetch(mirror+path,{signal:request.signal,credentials:'omit',redirect:'error'});
+    if(!response.ok)throw Error();
+    html=await response.text();
+   }
+   if(pending!==request)return;
+   const doc=new DOMParser().parseFromString(html,'text/html');
+   if(doc.querySelector('link[rel=canonical]')?.href!=='https://mehdinoorzehi.ir'+path || !doc.querySelector('main h1'))throw Error();
+   doc.querySelectorAll('script:not([type="application/json"]):not([type="application/ld+json"])').forEach(s=>s.remove());
+   if(cache.size>=8)cache.delete(cache.keys().next().value);
+   cache.set(path,html);
+   if(!back)history.pushState(null,'',path);
+   root.lang=doc.documentElement.lang;
+   root.dir=doc.documentElement.dir;
+   document.head.replaceWith(doc.head);
+   document.body.replaceWith(doc.body);
+   const input=document.querySelector('.lookup input');
+   if(input && back)input.value=history.state?.q||'';
+   init();
+   window.scrollTo({top:back?history.state?.y||0:0,behavior:'instant'});
+   const main=document.querySelector('main');
+   main.tabIndex=-1;
+   main.focus({preventScroll:true});
+  }catch{
+   if(pending===request)location.assign(path);
+  }finally{
+   clearTimeout(timeout);
+   if(pending===request)root.removeAttribute('aria-busy');
+  }
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+  if(a.origin!==location.origin||a.hash||a.search||!a.pathname.endsWith('/'))return;
+  e.preventDefault();
+  navigate(a.pathname);
+ });
+ window.addEventListener('popstate',()=>navigate(location.pathname,true));
 })();
-</script></main>
-<footer><a href="/about/">مهدی نورزهی © 2026</a><a href="https://github.com/mehdinoorzehi">GitHub</a><a href="https://t.me/mehdinoorzehi">Telegram</a><a href="/contact/">شروع همکاری ↗</a></footer>
+</script>
 <script>// Send timings only, once per visit. No cookies or visitor IDs.
 (() => {
   if (!['mehdinoorzehi.ir', 'mehdinoorzehi.github.io'].includes(location.hostname)) return;
